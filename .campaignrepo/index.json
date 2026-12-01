@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T15:00:56.074Z",
+  "generatedAt": "2026-12-01T19:23:40.539Z",
   "pages": [
     {
       "id": "character-0-31-Saichi-Maru-Annette",
@@ -12,6 +12,7 @@
         "robot"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-2-Masks-and-Markers",
@@ -39,6 +40,7 @@
         "character-Dan-Araujo-Josh"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-2-Masks-and-Markers",
@@ -526,6 +528,13 @@
         "lore"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "npc-Leo-Duprey",
+        "vehicle-Shadow-Trader",
+        "lore-Presidential-Investigation-Mandate",
+        "location-Krypton",
+        "lore-GL15",
         "game-Session-9-The-Doctors-Bargain",
         "organization-Transstar",
         "vehicle-HMS-Hank-Aaron",
@@ -605,6 +614,7 @@
         "event-Prime-Minister-Bombing",
         "organization-Undersea-Extremists",
         "item-Undersea-Suits",
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -685,6 +695,13 @@
         "unresolved:table-rules"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "npc-Leo-Duprey",
+        "vehicle-Shadow-Trader",
+        "lore-Presidential-Investigation-Mandate",
+        "location-Krypton",
+        "lore-GL15",
         "game-Session-9-The-Doctors-Bargain",
         "organization-Transstar",
         "vehicle-HMS-Hank-Aaron",
@@ -764,6 +781,7 @@
         "event-Prime-Minister-Bombing",
         "organization-Undersea-Extremists",
         "item-Undersea-Suits",
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -936,6 +954,7 @@
         "character"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -962,6 +981,7 @@
         "item-Mobile-Data-Tube"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -1032,6 +1052,7 @@
         "character"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "character-Judith-Dumont-Carla",
         "item-Secure-Burner-Comms",
@@ -1049,6 +1070,7 @@
         "location-Providence"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "character-Judith-Dumont-Carla",
         "item-Secure-Burner-Comms",
@@ -1569,6 +1591,8 @@
         "character"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "item-Grenade-Launcher-Drone",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -1590,6 +1614,8 @@
         "character-0-31-Saichi-Maru-Annette"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "item-Grenade-Launcher-Drone",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -1666,6 +1692,7 @@
         "session-8"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "location-Providence",
@@ -1680,6 +1707,7 @@
         "npc-Lieutenant-Baxter"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "location-Providence",
@@ -1939,11 +1967,13 @@
         "session-9"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "location-Free-Arden-Research-Facility",
         "game-Session-9-The-Doctors-Bargain",
         "organization-Social-Solidarity"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "location-Free-Arden-Research-Facility",
         "game-Session-9-The-Doctors-Bargain",
         "organization-Social-Solidarity"
@@ -2196,6 +2226,7 @@
         "character"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "npc-Director-Adrian-Beaumont",
@@ -2243,6 +2274,7 @@
         "event-Mercier-Genetic-Findings"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "npc-Director-Adrian-Beaumont",
@@ -2489,12 +2521,14 @@
         "location"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Admiral-Henri-Duval",
         "npc-General-Claire-Moreau",
         "npc-Colonel-Victor-Almeida",
         "npc-Commander-Lucien-Marchand"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Admiral-Henri-Duval",
         "npc-General-Claire-Moreau",
         "npc-Colonel-Victor-Almeida",
@@ -2670,16 +2704,24 @@
         "session-9"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "npc-Dr-Annalis-Bellinger",
         "location-Krypton"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "npc-Dr-Annalis-Bellinger",
         "location-Krypton"
       ],
-      "aliases": [],
+      "aliases": [
+        "G17",
+        "G-17",
+        "GL-15",
+        "G13",
+        "G-13"
+      ],
       "summary": "Krypton-derived material enabling stable cloning and implementation of precise genetic alterations.",
       "visibility": "players",
       "approvalStatus": "approved",
@@ -2714,6 +2756,52 @@
       ]
     },
     {
+      "id": "npc-General-Gruard",
+      "title": "General Gruard",
+      "path": "wiki/pages/General-Gruard.md",
+      "type": "npc",
+      "tags": [
+        "npc",
+        "session-10"
+      ],
+      "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "location-Fort-Robespierre-Naval-Annex",
+        "npc-Leo-Duprey"
+      ],
+      "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "location-Fort-Robespierre-Naval-Annex",
+        "npc-Leo-Duprey"
+      ],
+      "aliases": [],
+      "summary": "Robespierre general who summons the apparent SolSec ship for a secure pirate debrief and is suspected compromised by the president.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
+      "id": "item-Grenade-Launcher-Drone",
+      "title": "Grenade-Launcher Drone",
+      "path": "wiki/pages/Grenade-Launcher-Drone.md",
+      "type": "item",
+      "tags": [
+        "item",
+        "session-10"
+      ],
+      "links": [
+        "game-Session-10-Cleared-for-Shadow-Work"
+      ],
+      "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work"
+      ],
+      "aliases": [],
+      "summary": "Chapter-end remote weapon platform awarded to Dan, with exact vehicle statistics still pending.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
       "id": "vehicle-HMS-Hank-Aaron",
       "title": "HMS Hank Aaron",
       "path": "wiki/pages/HMS-Hank-Aaron.md",
@@ -2723,11 +2811,13 @@
         "session-9"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "location-Free-Arden",
         "vehicle-Snowball"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "location-Free-Arden",
         "vehicle-Snowball"
@@ -2899,6 +2989,31 @@
       ]
     },
     {
+      "id": "item-Human-Form-Holographic-Projector",
+      "title": "Human-Form Holographic Projector",
+      "path": "wiki/pages/Human-Form-Holographic-Projector.md",
+      "type": "item",
+      "tags": [
+        "item",
+        "session-10"
+      ],
+      "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "lore-Presidential-Investigation-Mandate",
+        "item-Identity-Veils"
+      ],
+      "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "lore-Presidential-Investigation-Mandate",
+        "item-Identity-Veils"
+      ],
+      "aliases": [],
+      "summary": "Visual human disguise awarded to Zoy for future covert operations.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
       "id": "item-Identity-Veils",
       "title": "Identity Veils",
       "path": "wiki/pages/Identity-Veils.md",
@@ -2909,6 +3024,8 @@
         "session-1"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "item-Human-Form-Holographic-Projector",
         "npc-Marcel-Delphine",
         "event-Mercier-Assassination",
         "character-0-31-Saichi-Maru-Annette",
@@ -2919,6 +3036,8 @@
         "game-Session-2-Masks-and-Markers"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "item-Human-Form-Holographic-Projector",
         "npc-Marcel-Delphine",
         "event-Mercier-Assassination",
         "character-0-31-Saichi-Maru-Annette",
@@ -3047,6 +3166,7 @@
         "session-2"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "organization-SolSec",
         "location-Hall-des-Futurs-Choisis",
         "game-Session-2-Masks-and-Markers",
@@ -3059,6 +3179,7 @@
         "item-Mobile-Data-Tube"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "organization-SolSec",
         "location-Hall-des-Futurs-Choisis",
         "game-Session-2-Masks-and-Markers",
@@ -3161,6 +3282,7 @@
         "session-4"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "location-Fort-Robespierre-Naval-Annex",
         "game-Session-4-Into-the-Hadal-Deep",
         "location-Hadal-Research-Site",
@@ -3169,6 +3291,7 @@
         "npc-Etienne-Valcourt"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "location-Fort-Robespierre-Naval-Annex",
         "game-Session-4-Into-the-Hadal-Deep",
         "location-Hadal-Research-Site",
@@ -3278,6 +3401,7 @@
         "character"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-7-Echoes-Beneath-the-Sea",
         "location-Hidden-Clone-Community",
@@ -3298,6 +3422,7 @@
         "npc-Lucin"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-7-Echoes-Beneath-the-Sea",
         "location-Hidden-Clone-Community",
@@ -3417,6 +3542,8 @@
         "session-7"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "lore-Presidential-Investigation-Mandate",
         "game-Session-9-The-Doctors-Bargain",
         "lore-GL15",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
@@ -3425,6 +3552,8 @@
         "lore-Clone-Rebirth-Program"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "lore-Presidential-Investigation-Mandate",
         "game-Session-9-The-Doctors-Bargain",
         "lore-GL15",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
@@ -3491,12 +3620,14 @@
         "location"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "location-Hall-des-Futurs-Choisis",
         "npc-Leo-Duprey",
         "npc-Chief-Helene-Marchand",
         "npc-Alain-Mercier"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "location-Hall-des-Futurs-Choisis",
         "npc-Leo-Duprey",
         "npc-Chief-Helene-Marchand",
@@ -3520,6 +3651,10 @@
         "head-of-state"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "location-Le-Palais-de-Continuit",
+        "lore-Presidential-Investigation-Mandate",
+        "vehicle-Shadow-Trader",
         "location-Le-Palais-de-Continuit",
         "npc-Alain-Mercier",
         "location-Le-Palais-de-Continuit",
@@ -3527,6 +3662,10 @@
         "organization-Social-Solidarity"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "location-Le-Palais-de-Continuit",
+        "lore-Presidential-Investigation-Mandate",
+        "vehicle-Shadow-Trader",
         "location-Le-Palais-de-Continuit",
         "npc-Alain-Mercier",
         "location-Le-Palais-de-Continuit",
@@ -3976,6 +4115,7 @@
         "assassination"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Alain-Mercier",
         "location-Hall-des-Futurs-Choisis",
         "character-Ciernan-Seanislav-Peter",
@@ -3992,6 +4132,7 @@
         "item-Mobile-Data-Tube"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Alain-Mercier",
         "location-Hall-des-Futurs-Choisis",
         "character-Ciernan-Seanislav-Peter",
@@ -4081,6 +4222,7 @@
         "propaganda"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Alain-Mercier",
         "character-Zoy-Damon",
         "npc-Marcel-Delphine",
@@ -4093,6 +4235,7 @@
         "event-Mercier-Genetic-Findings"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Alain-Mercier",
         "character-Zoy-Damon",
         "npc-Marcel-Delphine",
@@ -4588,6 +4731,7 @@
         "session-8"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "location-North-Meridian",
@@ -4595,6 +4739,7 @@
         "npc-Director-Adrian-Beaumont"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "location-North-Meridian",
@@ -4622,6 +4767,8 @@
         "session-6"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "vehicle-Shadow-Trader",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "location-Domirina",
@@ -4639,6 +4786,8 @@
         "character-Victor-Mendes-Steinbach"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "vehicle-Shadow-Trader",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "location-Domirina",
@@ -4656,6 +4805,8 @@
         "character-Victor-Mendes-Steinbach"
       ],
       "aliases": [
+        "Two-Ton Tony",
+        "Two Ton Tony",
         "The Oduya",
         "Sunken Ship-Boat",
         "Volante"
@@ -4740,12 +4891,14 @@
         "location"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Director-Luc-Beaumont",
         "npc-Commander-Sophie-Durand",
         "npc-Etienne-Marchand",
         "npc-Captain-Victor-Mendes"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Director-Luc-Beaumont",
         "npc-Commander-Sophie-Durand",
         "npc-Etienne-Marchand",
@@ -4757,6 +4910,37 @@
       "approvalStatus": "approved",
       "keyLinks": [],
       "parent": "Jardin"
+    },
+    {
+      "id": "lore-Presidential-Investigation-Mandate",
+      "title": "Presidential Investigation Mandate",
+      "path": "wiki/pages/Presidential-Investigation-Mandate.md",
+      "type": "lore",
+      "tags": [
+        "lore",
+        "session-10"
+      ],
+      "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "npc-Leo-Duprey",
+        "npc-Dr-Annalis-Bellinger",
+        "location-Krypton",
+        "lore-GL15",
+        "vehicle-Shadow-Trader"
+      ],
+      "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "npc-Leo-Duprey",
+        "npc-Dr-Annalis-Bellinger",
+        "location-Krypton",
+        "lore-GL15",
+        "vehicle-Shadow-Trader"
+      ],
+      "aliases": [],
+      "summary": "Independent investigation authorized by Jardin's president following the crew's exoneration settlement.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
     },
     {
       "id": "event-Prime-Minister-Bombing",
@@ -5463,6 +5647,149 @@
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": []
+    },
+    {
+      "id": "game-Session-10-Cleared-for-Shadow-Work",
+      "title": "Session 10 - Cleared for Shadow Work",
+      "path": "wiki/pages/Session-10-Cleared-for-Shadow-Work.md",
+      "type": "game",
+      "tags": [
+        "game",
+        "session-10",
+        "chapter-finale",
+        "jardin",
+        "naval-intelligence"
+      ],
+      "links": [
+        "game-Session-9-The-Doctors-Bargain",
+        "npc-Dr-Annalis-Bellinger",
+        "npc-Clary-Montfort",
+        "lore-GL15",
+        "location-Jardin",
+        "location-North-Meridian-Intelligence-Vault",
+        "item-Sunken-Ship-Boat",
+        "character-Dan-Araujo-Josh",
+        "character-Cass-Pien-Kolb",
+        "character-Victor-Mendes-Steinbach",
+        "character-Varian-Svazz-Allen",
+        "vehicle-HMS-Hank-Aaron",
+        "npc-General-Gruard",
+        "location-Fort-Robespierre-Naval-Annex",
+        "location-Port-Sainte-Jeanne-Downport",
+        "location-Le-Palais-de-Continuit",
+        "event-Mercier-Frame-Up",
+        "npc-Leo-Duprey",
+        "location-Krypton",
+        "vehicle-Shadow-Trader",
+        "item-Transponder-Swap-Box",
+        "location-Arcosphere-Rousseau",
+        "vehicle-Shadow-Trader",
+        "npc-Inspector-Marc-Valois",
+        "character-0-31-Saichi-Maru-Annette",
+        "character-Cass-Pien-Kolb",
+        "character-Victor-Mendes-Steinbach",
+        "character-Emma-Colbert-Laura",
+        "character-Varian-Svazz-Allen",
+        "character-Zoy-Damon",
+        "character-Dan-Araujo-Josh",
+        "character-Emma-Colbert-Laura",
+        "character-Victor-Mendes-Steinbach",
+        "character-Dan-Araujo-Josh",
+        "character-Varian-Svazz-Allen",
+        "character-Cass-Pien-Kolb",
+        "character-Zoy-Damon",
+        "character-0-31-Saichi-Maru-Annette",
+        "character-Judith-Dumont-Carla",
+        "character-Ciernan-Seanislav-Peter",
+        "npc-Leo-Duprey",
+        "npc-Dr-Annalis-Bellinger",
+        "npc-Director-Adrian-Beaumont",
+        "npc-General-Gruard",
+        "npc-Inspector-Marc-Valois",
+        "location-Jardin",
+        "location-Port-Sainte-Jeanne-Downport",
+        "location-Arcosphere-Rousseau",
+        "location-Le-Palais-de-Continuit",
+        "location-Fort-Robespierre-Naval-Annex",
+        "location-Krypton",
+        "organization-Transstar",
+        "organization-Jardin-Navy",
+        "organization-SolSec",
+        "organization-Social-Solidarity"
+      ],
+      "playerLinks": [
+        "game-Session-9-The-Doctors-Bargain",
+        "npc-Dr-Annalis-Bellinger",
+        "npc-Clary-Montfort",
+        "lore-GL15",
+        "location-Jardin",
+        "location-North-Meridian-Intelligence-Vault",
+        "item-Sunken-Ship-Boat",
+        "character-Dan-Araujo-Josh",
+        "character-Cass-Pien-Kolb",
+        "character-Victor-Mendes-Steinbach",
+        "character-Varian-Svazz-Allen",
+        "vehicle-HMS-Hank-Aaron",
+        "npc-General-Gruard",
+        "location-Fort-Robespierre-Naval-Annex",
+        "location-Port-Sainte-Jeanne-Downport",
+        "location-Le-Palais-de-Continuit",
+        "event-Mercier-Frame-Up",
+        "npc-Leo-Duprey",
+        "location-Krypton",
+        "vehicle-Shadow-Trader",
+        "item-Transponder-Swap-Box",
+        "location-Arcosphere-Rousseau",
+        "vehicle-Shadow-Trader",
+        "npc-Inspector-Marc-Valois",
+        "character-0-31-Saichi-Maru-Annette",
+        "character-Cass-Pien-Kolb",
+        "character-Victor-Mendes-Steinbach",
+        "character-Emma-Colbert-Laura",
+        "character-Varian-Svazz-Allen",
+        "character-Zoy-Damon",
+        "character-Dan-Araujo-Josh",
+        "character-Emma-Colbert-Laura",
+        "character-Victor-Mendes-Steinbach",
+        "character-Dan-Araujo-Josh",
+        "character-Varian-Svazz-Allen",
+        "character-Cass-Pien-Kolb",
+        "character-Zoy-Damon",
+        "character-0-31-Saichi-Maru-Annette",
+        "character-Judith-Dumont-Carla",
+        "character-Ciernan-Seanislav-Peter",
+        "npc-Leo-Duprey",
+        "npc-Dr-Annalis-Bellinger",
+        "npc-Director-Adrian-Beaumont",
+        "npc-General-Gruard",
+        "npc-Inspector-Marc-Valois",
+        "location-Jardin",
+        "location-Port-Sainte-Jeanne-Downport",
+        "location-Arcosphere-Rousseau",
+        "location-Le-Palais-de-Continuit",
+        "location-Fort-Robespierre-Naval-Annex",
+        "location-Krypton",
+        "organization-Transstar",
+        "organization-Jardin-Navy",
+        "organization-SolSec",
+        "organization-Social-Solidarity"
+      ],
+      "aliases": [
+        "Game 10",
+        "Chapter 1 Game 10",
+        "Cleared for Shadow Work"
+      ],
+      "summary": "The crew repairs its failing ship, evades a naval summons, reaches Jardin's president, and exchanges secrecy and independent service for exoneration and a stealth-capable Shadow Trader.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": [
+        "[[Leo Duprey]]",
+        "[[Shadow Trader]]",
+        "[[Presidential Investigation Mandate]]",
+        "[[Krypton]]",
+        "[[GL15]]",
+        "[[Oduya]]"
+      ]
     },
     {
       "id": "game-Session-2-Masks-and-Markers",
@@ -6567,6 +6894,33 @@
       ]
     },
     {
+      "id": "vehicle-Shadow-Trader",
+      "title": "Shadow Trader",
+      "path": "wiki/pages/Shadow-Trader.md",
+      "type": "vehicle",
+      "tags": [
+        "vehicle",
+        "session-10"
+      ],
+      "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "npc-Leo-Duprey",
+        "lore-Presidential-Investigation-Mandate",
+        "item-Sunken-Ship-Boat"
+      ],
+      "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "npc-Leo-Duprey",
+        "lore-Presidential-Investigation-Mandate",
+        "item-Sunken-Ship-Boat"
+      ],
+      "aliases": [],
+      "summary": "Jump-capable former Naval Intelligence vessel awarded for the crew's independent presidential investigation.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
       "id": "npc-Sister-Celeste-Moreau",
       "title": "Sister Celeste Moreau",
       "path": "wiki/pages/Sister-Celeste-Moreau.md",
@@ -6626,6 +6980,7 @@
         "organization"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-1-Official-Business",
         "npc-Elena-Verona",
@@ -6647,6 +7002,7 @@
         "npc-Inspector-General-Marc-Villeneuve"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-1-Official-Business",
         "npc-Elena-Verona",
@@ -6683,6 +7039,7 @@
         "security"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "npc-Director-Adrian-Beaumont",
         "npc-Lieutenant-Baxter",
@@ -6709,6 +7066,7 @@
         "lore-Psychic-Clone-Conspiracy"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "npc-Director-Adrian-Beaumont",
         "npc-Lieutenant-Baxter",
@@ -7129,6 +7487,7 @@
         "session-5"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "character-0-31-Saichi-Maru-Annette",
@@ -7137,6 +7496,7 @@
         "game-Session-6-Ghosts-in-the-Bloodline"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "character-0-31-Saichi-Maru-Annette",
@@ -7165,6 +7525,7 @@
         "organization"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-7-Echoes-Beneath-the-Sea",
         "npc-Etienne-Valcourt",
@@ -7196,6 +7557,7 @@
         "item-Sunken-Ship-Boat"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-7-Echoes-Beneath-the-Sea",
         "npc-Etienne-Valcourt",
@@ -7244,6 +7606,7 @@
         "session-3"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-3-Transstar-Day",
         "location-Transstar-Sector-Exchange",
@@ -7255,6 +7618,7 @@
         "game-Session-3-Transstar-Day"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-3-Transstar-Day",
         "location-Transstar-Sector-Exchange",
@@ -7495,6 +7859,7 @@
         "character"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -7513,6 +7878,7 @@
         "character-0-31-Saichi-Maru-Annette"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -7545,6 +7911,7 @@
         "character"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -7571,6 +7938,7 @@
         "organization-SolSec"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -7611,6 +7979,8 @@
         "character"
       ],
       "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "item-Human-Form-Holographic-Projector",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "location-North-Meridian-Intelligence-Vault",
@@ -7636,6 +8006,8 @@
         "location-Providence"
       ],
       "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "item-Human-Form-Holographic-Projector",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "location-North-Meridian-Intelligence-Vault",
