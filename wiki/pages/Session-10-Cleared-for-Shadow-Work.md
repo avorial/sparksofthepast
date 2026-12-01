@@ -2,14 +2,30 @@
 category: game
 type: game
 name: Session 10 - Cleared for Shadow Work
-summary: The crew repairs its failing ship, evades a naval summons, reaches Jardin's president, and exchanges secrecy and independent service for exoneration and a stealth-capable Shadow Trader.
-tags: [game, session-10, chapter-finale, jardin, naval-intelligence]
+summary: The crew repairs its failing ship, evades a naval summons, reaches
+  Jardin's president, and exchanges secrecy and independent service for
+  exoneration and a stealth-capable Shadow Trader.
+tags:
+  - game
+  - session-10
+  - chapter-finale
+  - jardin
+  - naval-intelligence
 visibility: players
-approvalStatus: approved
+approvalStatus: unapproved
 knownToPlayers: true
-aliases: [Game 10, Chapter 1 Game 10, Cleared for Shadow Work]
-keyLinks: ["[[Leo Duprey]]", "[[Shadow Trader]]", "[[Presidential Investigation Mandate]]", "[[Krypton]]", "[[GL15]]", "[[Oduya]]"]
-lastEditedBy: Codex
+keyLinks:
+  - "[[Leo Duprey]]"
+  - "[[Shadow Trader]]"
+  - "[[Presidential Investigation Mandate]]"
+  - "[[Krypton]]"
+  - "[[GL15]]"
+  - "[[Oduya]]"
+aliases:
+  - Game 10
+  - Chapter 1 Game 10
+  - Cleared for Shadow Work
+lastEditedBy: AI via MCP
 ---
 
 # Session 10 - Cleared for Shadow Work
