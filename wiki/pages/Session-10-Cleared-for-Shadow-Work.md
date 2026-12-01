@@ -12,7 +12,7 @@ tags:
   - jardin
   - naval-intelligence
 visibility: players
-approvalStatus: unapproved
+approvalStatus: approved
 knownToPlayers: true
 keyLinks:
   - "[[Leo Duprey]]"
@@ -25,7 +25,7 @@ aliases:
   - Game 10
   - Chapter 1 Game 10
   - Cleared for Shadow Work
-lastEditedBy: AI via MCP
+lastEditedBy: GM review via MCP
 ---
 
 # Session 10 - Cleared for Shadow Work
