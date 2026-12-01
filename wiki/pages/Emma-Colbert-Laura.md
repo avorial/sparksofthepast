@@ -15,6 +15,16 @@ lastEditedBy: patricthomas
 
 # Emma Colbert (Laura)
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+- Helps correct suit problems during the external repair.
+- Detects the palace elevator's abnormal handling of Bellanger's identity, then notices the guns being primed with Dan and calls for disarmament.
+- Explains the conspiracy to Duprey and accepts the secrecy/independent-service arrangement.
+- Receives the final discussed award of a boarding vacc suit at Protection 16. Basic combat armor at 13 was only an intermediate option.
+- Is offered appearance changes and pool identity veils; no permanent face change is performed on screen.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]

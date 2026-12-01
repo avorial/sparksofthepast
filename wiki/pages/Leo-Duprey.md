@@ -24,6 +24,12 @@ allegiance: "Supreme Presidency of Jardin"
 
 # Leo Duprey
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+Receives the Travellers and Bellanger at [[Le Palais de Continuité]] after Beaumont's warning. Palace magnetic security defeats renewed weapon manipulation. He accepts their evidence, offers public exoneration with a controlled SolSec-investigation narrative, and recruits a team independent of the compromised agencies. The [[Presidential Investigation Mandate]] covers Krypton's material operations and the luxury-cruiser lead. He provisions a [[Shadow Trader]], emergency credentials, mail support, equipment awards, and a preparation month. Bellanger's detailed personal amnesty is not separately settled.
+
 *Supreme President of Jardin*
 
 ## Overview

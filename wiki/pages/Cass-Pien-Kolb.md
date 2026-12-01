@@ -15,6 +15,16 @@ lastEditedBy: patricthomas
 
 # Cass Pien (Kolb)
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+- Encourages Varian's power assessment and is asked to organize tether safety during the EVA.
+- Provides leadership for the successful drive in the Transstar vehicle.
+- Supports the state-service negotiation and requests a wafer jack as the chapter-end award.
+- The device level and any particular installed skill chips remain unspecified.
+- The earlier extra dossiers and disclosure arrangements are not all surrendered or activated during the audience.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]

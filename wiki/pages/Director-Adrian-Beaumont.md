@@ -13,6 +13,12 @@ lastEditedBy: Codex
 
 # Director Adrian Beaumont
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+Duprey confirms receiving Beaumont's report warning that the crew might return with evidence. This helps explain the presidential audience and validates his referral. His present location, exact rank after the earlier demotion threat, and personal safety remain unknown. He is not physically present at the audience.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]

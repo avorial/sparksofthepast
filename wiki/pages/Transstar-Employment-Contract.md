@@ -22,6 +22,12 @@ lastEditedBy: Codex
 
 # Transstar Employment Contract
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+The Game 9 resignation stands. Retained uniforms/badges are used as cover, not a new contract. Duprey agrees to tell Transstar the crew is serving Naval Intelligence and request return of belongings and settlement of its accounts. No new subcontracting terms or completed final balance is recorded.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]

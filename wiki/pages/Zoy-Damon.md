@@ -15,6 +15,16 @@ lastEditedBy: patricthomas via GM review
 
 # Zoy (Damon)
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+- Provides exceptional spaceworking guidance in the external repair sequence.
+- Supports retaining SolSec cover on approach and is identified by the GM as the successful driver of the borrowed/stolen Transstar vehicle.
+- Accepts the [[Human-Form Holographic Projector]], which supplies a visual short-human disguise without physical interaction as that apparent body.
+- Jokes about his lieutenant status; the firm result is emergency Naval Intelligence cover credentials.
+- The extra North Meridian dossiers remain in large cases aboard the ship, not in his head.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]

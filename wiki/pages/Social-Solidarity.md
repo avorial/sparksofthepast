@@ -15,6 +15,12 @@ lastEditedBy: patricthomas
 
 # Ministère de la Solidarité Sociale
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+Duprey separates the official continuity program from psychic replication and family-genetics blackmail and cites competing agency interests as a reason to recruit independent investigators. No blanket purge, public exposure of all ministry staff, or proof that every member is a conspirator occurs. The independent mission will investigate Krypton's material distribution.
+
 ## Session 8 - The Price of Clearing Your Name
 
 [[Session 8 - The Price of Clearing Your Name]]

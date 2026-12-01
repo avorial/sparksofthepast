@@ -21,6 +21,12 @@ lastEditedBy: Codex
 
 # Identity Veils
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+Duprey offers ten fresh veils to the group for future cover work. The old depleted units are not recharged, and a machine to manufacture fresh disguises is not granted. Permanent appearance changes are also offered but not carried out on screen. Zoy's [[Human-Form Holographic Projector]] is a separate personal visual-disguise award, not proof that all the old veils have that device's touch limitations.
+
 ## Overview
 
 The identity veils are electronic masks or overlays provided by [[Marcel Delphine]] after the group escaped the [[Mercier Assassination]]. Marcel described them as masks that prevent camera systems from registering the wearer's normal identity.

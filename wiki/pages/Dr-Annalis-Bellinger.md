@@ -14,6 +14,12 @@ cover: wiki/media/Anais-Bellanger.jpg
 
 # Dr. Anaïs Bellanger
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+Remains the extracted passenger returning to Jardin; the user/GM confirms references to Claire Montfort in the Game 10 recap are naming slips. She is informed of the fuel emergency, reaches the palace, and offers decrypted files to authenticate the crew's account. The party's false presidential-amnesty promise is not converted into an expressly documented full pardon for her research crimes. Her detailed legal disposition and future role remain to be determined.
+
 ![Dr. Anaïs Bellanger portrait](/wiki/media/Anais-Bellanger.jpg)
 
 *Molecular Biologist*

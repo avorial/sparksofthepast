@@ -15,6 +15,16 @@ lastEditedBy: patricthomas via GM review
 
 # Dan Araujo (Josh)
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+- Diagnoses contaminated fuel and proposes controlled engine pulsing as a fallback.
+- Helps perform the successful external tank purge and repair; the pulsing fallback is not needed after the repair works.
+- Advocates diplomatic handling of palace security and detects involuntary weapon priming with Emma.
+- Receives the [[Grenade-Launcher Drone]] arrangement; exact count, vehicle statistics, and loadout are still pending GM implementation.
+- No free +1 INT or invisibility suit is granted.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]

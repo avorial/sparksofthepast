@@ -23,6 +23,12 @@ lastEditedBy: Codex
 
 # Jardin Navy
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+The crew's pirate relay under a SolSec identity generates a real military report and an unwanted summons at Robespierre. Later the president supplies emergency Naval Intelligence lieutenant identities and a former intelligence vessel for independent service. These covers do not establish each character's permanent new service career rank.
+
 ## Overview
 
 The Jardin Navy is the planetary naval force operating from facilities such as [[Fort Robespierre Naval Annex]]. It becomes newly important in [[Session 4 - Into the Hadal Deep]] when the party finds Jardin Navy personnel trapped inside a Transstar undersea research facility.

@@ -23,6 +23,12 @@ eventDate: "143-1105"
 
 # Mercier Assassination
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+A similar attempt to prime and pull the crew's weapons occurs in the palace elevator. Dan and Emma recognize the pattern, and magnetic security prevents the intended armed outcome. The unseen actor is not identified. Duprey accepts an exoneration narrative involving rogue psychics and altered recordings, but no full forensic reconstruction or arrest of every original conspirator occurs.
+
 ## Overview
 
 On 143-1105, Minister [[Alain Mercier]] was killed inside the [[Hall des Futurs Choisis]] shortly after the player characters were summoned there for official review. A news broadcast immediately beforehand reported that Mercier intended to reveal corruption in the genetic files at the coming Party Congress.

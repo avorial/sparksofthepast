@@ -15,6 +15,12 @@ lastEditedBy: patricthomas via GM review
 
 # Ciernan Seanislav (Peter)
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+No individual action occurs in the recording. The table says Peter is no longer in the active lineup, but does not establish Ciernan's death, exact whereabouts, or a transfer of his equipment. Do not treat the absence as an invented in-world casualty.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]

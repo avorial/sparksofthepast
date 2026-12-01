@@ -16,6 +16,12 @@ parent: Jardin
 
 # Port Sainte-Jeanne Downport
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+The craft lands under Two-Ton Tony cover after concealing an identity change in traffic. It requests fuel and is quoted Cr600 per day for storage, with the ship moved into a warehouse area. The total bill/payment is not shown. The crew leaves using retained Transstar uniforms and a corporate vehicle.
+
 *"Gateway to the Frontier."*
 
 **Location:** Western Nouvelle Sainte-Jeanne

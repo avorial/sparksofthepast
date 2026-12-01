@@ -23,6 +23,12 @@ allegiance: "SolSec"
 
 # Inspector Marc Valois
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+The crew speaks in his favor to the president, explicitly distinguishing the original on-world investigator from Beaumont. The GM grants him a promotion. The new rank, posting, and details of a formal ceremony are not stated.
+
 ## Overview
 
 Inspector Marc Valois is a [[SolSec]] investigator seen outside the [[Hall des Futurs Choisis]] during [[Session 2 - Masks and Markers]]. [[Emma Colbert (Laura)]] recognized him from prior SolSec circles, though he was not in her direct chain of command.

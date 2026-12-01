@@ -15,6 +15,15 @@ lastEditedBy: patricthomas via GM review
 
 # Varian Svazz (Allen)
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+- Makes the strong power assessment with Cass's leadership, then acts as the advised principal mechanic in the combined EVA repair.
+- Participates in the exoneration/service agreement and celebrates the new Shadow Trader.
+- Receives a shotgun built as a playable guitar. Its shape does not create a separate full axe profile; improvised club use remains possible.
+- No automatic mechanic skill increase or jump undertaken in the new ship is recorded.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]

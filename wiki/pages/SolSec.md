@@ -20,6 +20,12 @@ lastEditedBy: Codex
 
 # SolSec
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+Duprey says Beaumont's warning reached him and that agency rivalries/compromise justify an independent team. Palace SolSec guards use a magnetic disarmament approach and electronically acknowledge Emma's implant without a demonstrated data intrusion. The official exoneration story will credit a SolSec investigation. The extra dossiers remain withheld.
+
 ## Session 8 - The Price of Clearing Your Name
 
 [[Session 8 - The Price of Clearing Your Name]]

@@ -16,6 +16,12 @@ parent: Jardin
 
 # Fort Robespierre Naval Annex
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+Orbital authorities summon the apparent SolSec ship to the fort for a secure pirate-data upload under General Gruard's order. The crew avoids the visit by masking a transponder switch in traffic and landing at the civilian downport. Duprey later says he believes the Robespierre general is compromised. No actual debrief, battle at the fort, or conviction of the general is played.
+
 *"Vigilance, Duty, Victory."*
 
 **Location:** Southern Coastal Military Zone, Jardin

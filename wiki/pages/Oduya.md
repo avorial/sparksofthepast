@@ -17,6 +17,8 @@ keyLinks:
   - "[[Transponder Swap Box]]"
   - "[[Jardin Syndicate]]"
 aliases:
+  - Two-Ton Tony
+  - Two Ton Tony
   - The Oduya
   - Sunken Ship-Boat
   - Volante
@@ -24,6 +26,12 @@ lastEditedBy: Codex
 ---
 
 # Oduya
+
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+During the return to Jardin, contaminated near-empty fuel causes violent shaking. The crew completes an eleven-success EVA purge, seals and reinstalls the tank, and resumes normal running without identifying the contamination's cause. It then hides a transponder change among four Transstar ships and emerges as the hauler Two-Ton Tony. The craft lands on fumes at the civilian downport, orders fuel, and receives a Cr600/day storage quote. It remains owned by the party, and the new [[Shadow Trader]] can carry it. No sale, crash, or installation of a jump drive is played.
 
 ## Session 9 - The Doctor's Bargain
 

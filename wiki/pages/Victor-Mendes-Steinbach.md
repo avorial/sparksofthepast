@@ -15,6 +15,16 @@ lastEditedBy: patricthomas via GM review
 
 # Victor Mendes (Steinbach)
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+- Proposes the outside-tank filtering plan, supports Dan's M-drive check through leadership, and joins the successful collective repair.
+- Suggests changing the ship identity and considers ways to reach the president without surrendering to the fort.
+- His negative-four social result at the palace becomes a hostage threat against Bellanger; no shot or resulting injury is recorded.
+- Negotiates practical ship/operating terms and accepts the independent investigation.
+- Declines a wafer jack and selects a Protection 16 boarding suit.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]

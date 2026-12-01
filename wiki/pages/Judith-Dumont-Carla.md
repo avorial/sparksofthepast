@@ -15,6 +15,12 @@ lastEditedBy: patricthomas via GM review
 
 # Judith Dumont (Carla)
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+No confidently attributable individual action or personal equipment award occurs in this recording. The crew-level result is an accepted exoneration/service settlement and a month of preparation before the Krypton mission. No new event involving Judith's clone counterpart is played.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]

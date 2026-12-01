@@ -22,6 +22,12 @@ eventDate: "143-1105"
 
 # Mercier Frame-Up
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+The chapter reaches an accepted presidential resolution. After renewed weapon manipulation and presentation of the evidence, Duprey agrees to publicly blame rogue criminal psychics and tampered recordings, saying a SolSec investigation has proved the crew innocent. The supposed last two weeks in custody/cooperation are the public cover narrative. The exact broadcast and paperwork are not acted out. The party accepts secrecy and further investigation work; the settlement does not establish that every perpetrator has been caught.
+
 ## Overview
 
 After [[Alain Mercier]] was killed, the official narrative rapidly reframed the event as a terrorist action by genetic "half-breeds" whose genetic identities were supposedly insecure. The news story included fabricated or edited footage, including a false image of [[Zoy (Damon)]] throwing a grenade at Mercier.

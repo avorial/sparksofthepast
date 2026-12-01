@@ -13,6 +13,12 @@ lastEditedBy: Codex
 
 # North Meridian Intelligence Vault
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+Relevant personnel evidence is delivered to the president in Game 10. The additional presidential, vice-presidential, and dolphin/criminal-network files remain aboard the ship in large cases. They are not all surrendered, publicly released, or compacted into Zoy's implant.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]

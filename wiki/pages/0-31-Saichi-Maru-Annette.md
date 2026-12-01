@@ -17,6 +17,16 @@ lastEditedBy: patricthomas
 
 # 0-31 Saichi Maru (Annette)
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+- Uses magnetic attachment during the external fuel-tank work.
+- Finds four Transstar ships at a fueling depot with five sensor successes, enabling the identity switch to Two-Ton Tony.
+- Resists the palace elevator's magnetic field and claws free after weapons and metal armor are pinned.
+- Removes weapon power packs at Duprey's request; resupply is included in the upcoming preparation month.
+- Receives Computers 3 as the final upgrade. The embedded character sheet now records Electronics (Computers) 3; the earlier Investigate suggestion is not an additional award.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]
@@ -111,7 +121,7 @@ skills:
   - { name: "Drive", speciality: "Wheel" }
   - { name: "Electronics", level: 0 }
   - { name: "Electronics", speciality: "Comms"}
-  - { name: "Electronics", speciality: "Computers", }
+  - { name: "Electronics", speciality: "Computers", level: 3 }
   - { name: "Electronics", speciality: "Remote Ops", }
   - { name: "Electronics", speciality: "Sensors" }
   - { name: "Engineer" }

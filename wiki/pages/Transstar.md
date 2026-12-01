@@ -16,6 +16,12 @@ cover: wiki/media/Transstar-Logo.png
 
 # Transstar
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+The crew uses retained uniforms and badges for one last corporate-access ruse, takes a vehicle, and conceals it near the palace. It does not formally resume employment. Duprey later agrees to notify Transstar of its intelligence service and seek return of personal effects and account settlement. A vehicle return scene, item-by-item handover, final bill, or corporate forgiveness is not played.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]

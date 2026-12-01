@@ -16,6 +16,12 @@ parent: Jardin
 
 # Le Palais de Continuité
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+The crew enters using retained Transstar uniforms and badges. Security flags Bellanger in the elevator; a social failure leads to a hostage threat before mysterious weapon priming repeats the frame-up pattern. A magnetic floor disarms the party, and Saichi claws free. Duprey and four SolSec guards receive them and move to a meeting room. The president says the building has no entirely psychic-proof room; security counters effects instead. The audience yields the exoneration/service settlement.
+
 *The Palace of Continuity*
 
 **Location:** Nouvelle Sainte-Jeanne, Jardin

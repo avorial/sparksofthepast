@@ -22,6 +22,12 @@ lastEditedBy: Codex
 
 # Transponder Swap Box
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+The old SolSec rescue identity attracts a naval debrief summons after Hank Aaron's report. This recording calls it ship 652, while Game 9 rendered S42; the discrepancy does not establish a newly acquired identity. Traffic masks a switch to the existing hauler profile Two-Ton Tony. The box cannot simply copy the four nearby ships' identities. Merchant and unknown profiles remain available but are not used here.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]

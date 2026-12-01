@@ -30,6 +30,12 @@ lastEditedBy: Codex
 
 # Sparks From the Past
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+The opening chapter ends with [[Session 10 - Cleared for Shadow Work]]. The crew repairs contaminated fuel, evades a naval debrief using the Two-Ton Tony identity, and reaches [[Leo Duprey]] with Bellanger and the vault evidence. Duprey agrees to public exoneration under secrecy and independent service. He provisions a [[Shadow Trader]] and a [[Presidential Investigation Mandate]] to investigate [[Krypton]], [[GL15]]/G17, and the unidentified luxury cruiser. Roughly one month of preparation on Jardin is next; no interstellar departure has yet occurred.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]
@@ -127,6 +133,7 @@ The party's first Transstar assignment places them aboard the [[TSS Profondeur]]
 
 ## Session Index
 
+* [[Session 10 - Cleared for Shadow Work]]
 * [[Session 9 - The Doctor's Bargain]]
 * [[Session 8 - The Price of Clearing Your Name]]
 * [[Session 7 - Echoes Beneath the Sea]]

@@ -13,6 +13,12 @@ lastEditedBy: Codex
 
 # Krypton
 
+## Session 10 - Cleared for Shadow Work
+
+[[Session 10 - Cleared for Shadow Work]]
+
+Becomes the next authorized mission under the [[Presidential Investigation Mandate]]. Duprey says the moon was surveyed about eighty-two years before the discovery and that the material's low-light emissions should have been noticed if present. His account suggests officials investigated the luxury cruiser's landing site; Beaumont's earlier excavation-refuse account differs. The crew must investigate origin, production loyalties, depletion versus diversion, and possible additional sites, then advise whether to preserve or destroy the remainder. The final map briefing describes Krypton as two jumps away on the Imperial border, refining earlier rough distance talk; no trip occurs yet.
+
 ## Session 9 - The Doctor's Bargain
 
 [[Session 9 - The Doctor's Bargain]]
