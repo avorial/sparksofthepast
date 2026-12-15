@@ -1,14 +1,21 @@
 ---
 category: vehicle
 type: vehicle
-name: "Moriarty's Maelstrom"
-summary: "Moriarty's Maelstrom, the crew's former Naval Intelligence Jump-2 home and investigative vessel."
-tags: [vehicle, session-10]
+name: Moriarty's Maelstrom
+summary: Moriarty's Maelstrom, the crew's former Naval Intelligence Jump-2 home
+  and investigative vessel.
+tags:
+  - vehicle
+  - session-10
 visibility: players
-approvalStatus: approved
+approvalStatus: unapproved
 knownToPlayers: true
-aliases: [Shadow Trader, Moriartys Maelstrom, Raven]
-lastEditedBy: Codex
+keyLinks: []
+aliases:
+  - Shadow Trader
+  - Moriartys Maelstrom
+  - Raven
+lastEditedBy: AI via MCP
 ---
 
 # Moriarty's Maelstrom
