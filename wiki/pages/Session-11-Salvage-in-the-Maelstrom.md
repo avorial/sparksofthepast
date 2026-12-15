@@ -2,14 +2,31 @@
 category: game
 type: game
 name: Session 11 - Salvage in the Maelstrom
-summary: Chapter 2 begins with a mail contract, a disastrous salvage approach, emergency hull repairs, and the rescue of a Transstar auditor carrying a decades-old fraud allegation.
-tags: [game, session-11, chapter-2, salvage, transstar]
+summary: Chapter 2 begins with a mail contract, a disastrous salvage approach,
+  emergency hull repairs, and the rescue of a Transstar auditor carrying a
+  decades-old fraud allegation.
+tags:
+  - game
+  - session-11
+  - chapter-2
+  - salvage
+  - transstar
 visibility: players
-approvalStatus: approved
+approvalStatus: unapproved
 knownToPlayers: true
-aliases: [Game 11, Chapter 2 Game 1, Salvage in the Maelstrom]
-keyLinks: ["[[Shadow Trader]]", "[[Pilgrim]]", "[[Film]]", "[[Edmund Price]]", "[[Umbrella Bird]]", "[[Emile Voltron]]", "[[Transstar Ghost-Ship Fuel Fraud]]"]
-lastEditedBy: Codex
+keyLinks:
+  - "[[Shadow Trader]]"
+  - "[[Pilgrim]]"
+  - "[[Film]]"
+  - "[[Edmund Price]]"
+  - "[[Umbrella Bird]]"
+  - "[[Emile Voltron]]"
+  - "[[Transstar Ghost-Ship Fuel Fraud]]"
+aliases:
+  - Game 11
+  - Chapter 2 Game 1
+  - Salvage in the Maelstrom
+lastEditedBy: AI via MCP
 ---
 
 # Session 11 - Salvage in the Maelstrom
