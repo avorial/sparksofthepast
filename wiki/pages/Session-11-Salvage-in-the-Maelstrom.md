@@ -12,7 +12,7 @@ tags:
   - salvage
   - transstar
 visibility: players
-approvalStatus: unapproved
+approvalStatus: approved
 knownToPlayers: true
 keyLinks:
   - "[[Shadow Trader]]"
@@ -26,7 +26,7 @@ aliases:
   - Game 11
   - Chapter 2 Game 1
   - Salvage in the Maelstrom
-lastEditedBy: AI via MCP
+lastEditedBy: GM review via MCP
 ---
 
 # Session 11 - Salvage in the Maelstrom
