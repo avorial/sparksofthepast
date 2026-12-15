@@ -8,14 +8,14 @@ tags:
   - vehicle
   - session-10
 visibility: players
-approvalStatus: unapproved
+approvalStatus: approved
 knownToPlayers: true
 keyLinks: []
 aliases:
   - Shadow Trader
   - Moriartys Maelstrom
   - Raven
-lastEditedBy: AI via MCP
+lastEditedBy: GM review via MCP
 ---
 
 # Moriarty's Maelstrom
