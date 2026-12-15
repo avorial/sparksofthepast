@@ -15,6 +15,17 @@ lastEditedBy: patricthomas
 
 # Emma Colbert (Laura)
 
+## Session 11 - Salvage in the Maelstrom
+
+[[Session 11 - Salvage in the Maelstrom]]
+
+- Registers for electronics and learns the communications/console layout of [[Shadow Trader|Moriarty's Maelstrom]].
+- Her naval/social contribution helps secure the five-ton [[Jardin-Onward Mail Contract]]; its Cr250,000 payment remains conditional on delivery.
+- Answers [[Edmund Price]]'s hail and obtains the salvage request with Cass's approval.
+- Scans the wrecks for radiation, then maps their motion for Saichi's route planning.
+- Successfully dons her Protection 16 boarding suit during decompression and remains on the main ship while the away team boards.
+- Uses Broker to assess the separate Terran antiques and jump-drive components, sold for Cr600,000 combined.
+
 ## Session 10 - Cleared for Shadow Work
 
 [[Session 10 - Cleared for Shadow Work]]

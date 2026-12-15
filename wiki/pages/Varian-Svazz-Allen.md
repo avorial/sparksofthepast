@@ -15,6 +15,16 @@ lastEditedBy: patricthomas via GM review
 
 # Varian Svazz (Allen)
 
+## Session 11 - Salvage in the Maelstrom
+
+[[Session 11 - Salvage in the Maelstrom]]
+
+- Registers as pilot of [[Shadow Trader|Moriarty's Maelstrom]], flies a clean Jardin departure, and succeeds at the fast slingshot approach to the salvage field.
+- Two failed wreck-field maneuvers cause collisions, 39 Hull damage, decompression, and loss of artificial gravity; the crew survives.
+- Suits up, joins the coordinated hull repairs, and subsequently pilots [[Oduya|Two-Ton Tony]] safely along Saichi's boarding route and back.
+- Successfully pilots the main ship out of the debris after the partial salvage.
+- Starts guitar study during the jump. The shotgun-guitar actor assignment is corrected from Peter's old actor to Varian; this is not an in-world transfer of unrelated equipment.
+
 ## Session 10 - Cleared for Shadow Work
 
 [[Session 10 - Cleared for Shadow Work]]

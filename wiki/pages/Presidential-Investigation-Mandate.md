@@ -13,6 +13,12 @@ lastEditedBy: Codex
 
 # Presidential Investigation Mandate
 
+## Session 11 - Salvage in the Maelstrom
+
+[[Session 11 - Salvage in the Maelstrom]]
+
+Thirty days after the audience, the crew boards the [[Shadow Trader]], begins independent operations, and reaches [[Pilgrim]]. Paid mail/salvage work funds its travel. [[Emile Voltron]] brings a corporate fuel-fraud lead, but no connection to [[GL15]] or psychic operations is proved. [[Krypton]] and possible Imperial travel remain future objectives; the session closes before either.
+
 ## Agreement
 
 In [[Session 10 - Cleared for Shadow Work]], [[Leo Duprey]] accepts evidence from the Travellers and [[Dr. Anaïs Bellanger]], agrees to clear the crew's names, and recruits them for independent investigation beyond the ordinary SolSec/Social Solidarity chains of command.

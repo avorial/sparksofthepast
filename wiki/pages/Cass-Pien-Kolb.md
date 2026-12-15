@@ -15,6 +15,17 @@ lastEditedBy: patricthomas
 
 # Cass Pien (Kolb)
 
+## Session 11 - Salvage in the Maelstrom
+
+[[Session 11 - Salvage in the Maelstrom]]
+
+- Receives unanimous crew approval as captain of [[Shadow Trader|Moriarty's Maelstrom]].
+- Approves Price's salvage detour, uses Belter experience, and provides leadership for critical crew actions.
+- Helps the incapacitated Dan into a vacc suit before decompression finishes.
+- Boards [[Umbrella Bird]] with Saichi and retrieves the coded captain's box and contracted salvage.
+- Supports the recovery, repair exchange, and voluntary welcome of [[Emile Voltron]].
+- Works toward sensors training and considers an Admin wafer; no completed skill increase or confirmed wafer purchase occurs.
+
 ## Session 10 - Cleared for Shadow Work
 
 [[Session 10 - Cleared for Shadow Work]]

@@ -15,6 +15,18 @@ lastEditedBy: patricthomas via GM review
 
 # Dan Araujo (Josh)
 
+## Session 11 - Salvage in the Maelstrom
+
+[[Session 11 - Salvage in the Maelstrom]]
+
+- Performs the successful astrogation and jump activation for the first passage to [[Pilgrim]].
+- Begins studying power during the week in jump; no completed new skill level is awarded.
+- Is knocked down during the collision crisis; Cass helps him into a vacc suit.
+- Restores the magnetic floor locks with a power roll, allowing the crew to work safely despite the uncontrolled spin.
+- Joins the coordinated repair and Umbrella Bird boarding; finds usable plating, valuable salvage, the healing-centre signal, and the occupied low berth.
+- Recognizes that the hull patches do not restore stealth and that proper dock work is required.
+- Discusses taking engineering/jump-drive responsibility while Zoy handles chief-mechanic duties; backup roles remain possible.
+
 ## Session 10 - Cleared for Shadow Work
 
 [[Session 10 - Cleared for Shadow Work]]

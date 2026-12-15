@@ -27,6 +27,12 @@ lastEditedBy: Codex
 
 # Oduya
 
+## Session 11 - Salvage in the Maelstrom
+
+[[Session 11 - Salvage in the Maelstrom]]
+
+[[Oduya|Two-Ton Tony]] begins the chapter secured in [[Shadow Trader|Moriarty's Maelstrom]]'s cargo bay. It is the same Oduya/Volante ship-boat, not a new craft. After the main ship is damaged, Varian flies it along Saichi's route to [[Umbrella Bird]] and back, carrying the boarding team, salvage, and [[Emile Voltron]]'s powered low berth. No separate boat damage, sale, or new jump capability is recorded.
+
 ## Session 10 - Cleared for Shadow Work
 
 [[Session 10 - Cleared for Shadow Work]]

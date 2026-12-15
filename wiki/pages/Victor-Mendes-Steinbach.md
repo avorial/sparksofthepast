@@ -15,6 +15,16 @@ lastEditedBy: patricthomas via GM review
 
 # Victor Mendes (Steinbach)
 
+## Session 11 - Salvage in the Maelstrom
+
+[[Session 11 - Salvage in the Maelstrom]]
+
+- Registers as astronavigator and performs the Pilgrim arrival sensor sweep; Dan's astrogation roll is the one actually used on departure.
+- Suffers severe acceleration sickness, vomiting and passing out; Zoy's medical help brings him around.
+- Contributes leadership support during the salvage crisis and suits up successfully before decompression.
+- Remains aboard [[Shadow Trader|Moriarty's Maelstrom]] with Emma during the Umbrella Bird boarding.
+- No new completed skill level, permanent injury, or personal cash split is recorded.
+
 ## Session 10 - Cleared for Shadow Work
 
 [[Session 10 - Cleared for Shadow Work]]

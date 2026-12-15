@@ -15,6 +15,12 @@ lastEditedBy: patricthomas via GM review
 
 # Judith Dumont (Carla)
 
+## Session 11 - Salvage in the Maelstrom
+
+[[Session 11 - Salvage in the Maelstrom]]
+
+No individual participation is recorded in [[Session 11 - Salvage in the Maelstrom]]. No new actions, possessions, injuries, or skill changes are inferred.
+
 ## Session 10 - Cleared for Shadow Work
 
 [[Session 10 - Cleared for Shadow Work]]

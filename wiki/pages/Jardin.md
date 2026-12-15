@@ -24,6 +24,12 @@ techLevel: ""
 ---
 
 # Jardin
+
+## Session 11 - Salvage in the Maelstrom
+
+[[Session 11 - Salvage in the Maelstrom]]
+
+Thirty days after [[Session 10 - Cleared for Shadow Work]], the crew takes possession of the [[Shadow Trader]] at a naval yard away from the capital, loads the [[Jardin-Onward Mail Contract]], and departs on its first successful Jump-2 passage to [[Pilgrim]]. The old ship-boat travels in the cargo bay. No new presidential meeting or payment for completed mail delivery occurs.
 ![Jarin Jump Map](/wiki/media/Jarin-Jump-Map.png)
 
 *Capital World of the Jardin Subsector*

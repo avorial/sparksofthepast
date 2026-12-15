@@ -30,6 +30,12 @@ lastEditedBy: Codex
 
 # Sparks From the Past
 
+## Session 11 - Salvage in the Maelstrom
+
+[[Session 11 - Salvage in the Maelstrom]]
+
+Chapter 2 begins thirty days after the presidential audience. In [[Session 11 - Salvage in the Maelstrom]], the crew boards [[Shadow Trader|Moriarty's Maelstrom]], accepts an outstanding [[Jardin-Onward Mail Contract]], and jumps to [[Pilgrim]]. A salvage job for [[Edmund Price]] nearly destroys the new ship, but emergency teamwork and a yard repair restore Hull 80 and improved stealth. Separate salvage sells for Cr600,000. [[Emile Voltron]] is rescued from [[Umbrella Bird]] after 22 years in stasis and brings a [[Transstar Ghost-Ship Fuel Fraud|fuel-fraud allegation]]. He accompanies the party voluntarily; Krypton and the onward mail delivery remain ahead.
+
 ## Session 10 - Cleared for Shadow Work
 
 [[Session 10 - Cleared for Shadow Work]]

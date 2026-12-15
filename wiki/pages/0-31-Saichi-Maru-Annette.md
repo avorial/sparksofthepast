@@ -17,6 +17,17 @@ lastEditedBy: patricthomas
 
 # 0-31 Saichi Maru (Annette)
 
+## Session 11 - Salvage in the Maelstrom
+
+[[Session 11 - Salvage in the Maelstrom]]
+
+- Registers as gunner of [[Shadow Trader|Moriarty's Maelstrom]], which currently has no installed weapons; her sleepless watch/security role remains useful.
+- Uses Recon with a boon after the sensor survey to identify a safe boarding route through the wreck field.
+- Guides Varian's successful [[Oduya|Two-Ton Tony]] approach to [[Umbrella Bird]].
+- Anchors the away team magnetically in the wreck and joins Cass in retrieving the captain's box.
+- Acts as a portable power source while [[Emile Voltron]]'s low berth is moved, then the pod is plugged into the boat.
+- The player's temporary absence is not an established in-world battery failure. No new skill level beyond the prior Computers 3 award is recorded.
+
 ## Session 10 - Cleared for Shadow Work
 
 [[Session 10 - Cleared for Shadow Work]]

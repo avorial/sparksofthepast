@@ -15,6 +15,17 @@ lastEditedBy: patricthomas via GM review
 
 # Zoy (Damon)
 
+## Session 11 - Salvage in the Maelstrom
+
+[[Session 11 - Salvage in the Maelstrom]]
+
+- Registers as mechanic and discusses being chief mechanic while Dan handles engineering/jump-drive duties.
+- Suffers disabling dizziness during the high-G approach; later helps revive Victor with medical care.
+- Contributes to emergency mechanical repairs and joins the [[Umbrella Bird]] boarding/salvage team.
+- Makes a medical assessment of [[Emile Voltron]] with leadership support. The result reveals serious injuries requiring a proper emergency team; it does not establish that Zoy harmed or woke him.
+- The group transfers the intact low berth under power and obtains professional medical treatment.
+- No new permanent injury, completed training increase, or independent salvage payout is recorded.
+
 ## Session 10 - Cleared for Shadow Work
 
 [[Session 10 - Cleared for Shadow Work]]

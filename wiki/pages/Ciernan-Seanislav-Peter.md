@@ -15,6 +15,12 @@ lastEditedBy: patricthomas via GM review
 
 # Ciernan Seanislav (Peter)
 
+## Session 11 - Salvage in the Maelstrom
+
+[[Session 11 - Salvage in the Maelstrom]]
+
+No individual participation is recorded in [[Session 11 - Salvage in the Maelstrom]]. The GM moves Peter's old actor out of the active list while correcting Varian's shotgun-guitar assignment. This is table administration, not a narrated death or transfer of Peter's other possessions.
+
 ## Session 10 - Cleared for Shadow Work
 
 [[Session 10 - Cleared for Shadow Work]]
