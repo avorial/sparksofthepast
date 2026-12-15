@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T19:23:40.539Z",
+  "generatedAt": "2026-12-15T14:38:56.712Z",
   "pages": [
     {
       "id": "character-0-31-Saichi-Maru-Annette",
@@ -12,6 +12,11 @@
         "robot"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "item-Sunken-Ship-Boat",
+        "vehicle-Umbrella-Bird",
+        "npc-Emile-Voltron",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
@@ -40,6 +45,11 @@
         "character-Dan-Araujo-Josh"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "item-Sunken-Ship-Boat",
+        "vehicle-Umbrella-Bird",
+        "npc-Emile-Voltron",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
@@ -235,6 +245,42 @@
       ],
       "aliases": [],
       "summary": "",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
+      "id": "location-Alizarin",
+      "title": "Alizarin",
+      "path": "wiki/pages/Alizarin.md",
+      "type": "location",
+      "tags": [
+        "location",
+        "session-11"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Pilgrim",
+        "location-Krypton",
+        "item-Jardin-Onward-Mail-Contract",
+        "npc-Emile-Voltron",
+        "location-Twylo"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Pilgrim",
+        "location-Krypton",
+        "item-Jardin-Onward-Mail-Contract",
+        "npc-Emile-Voltron",
+        "location-Twylo"
+      ],
+      "aliases": [
+        "Alcazar",
+        "Alcazarin",
+        "Azarian",
+        "Elizarin"
+      ],
+      "summary": "Proposed high-technology onward system with a Class A port, discussed on the route to Krypton.",
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": []
@@ -467,6 +513,35 @@
       ]
     },
     {
+      "id": "location-Atlas",
+      "title": "Atlas",
+      "path": "wiki/pages/Atlas.md",
+      "type": "location",
+      "tags": [
+        "location",
+        "session-11"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Pilgrim",
+        "location-Film",
+        "npc-Edmund-Price",
+        "location-Transstar-Ship-Graveyard"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Pilgrim",
+        "location-Film",
+        "npc-Edmund-Price",
+        "location-Transstar-Ship-Graveyard"
+      ],
+      "aliases": [],
+      "summary": "Pilgrim-system world associated with industrial facilities and a distant Transstar ship graveyard.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
       "id": "npc-Camille-Dufour",
       "title": "Camille Dufour",
       "path": "wiki/pages/Camille-Dufour.md",
@@ -528,6 +603,15 @@
         "lore"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "item-Jardin-Onward-Mail-Contract",
+        "location-Pilgrim",
+        "npc-Edmund-Price",
+        "npc-Emile-Voltron",
+        "vehicle-Umbrella-Bird",
+        "lore-Transstar-Ghost-Ship-Fuel-Fraud",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Leo-Duprey",
@@ -695,6 +779,15 @@
         "unresolved:table-rules"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "item-Jardin-Onward-Mail-Contract",
+        "location-Pilgrim",
+        "npc-Edmund-Price",
+        "npc-Emile-Voltron",
+        "vehicle-Umbrella-Bird",
+        "lore-Transstar-Ghost-Ship-Fuel-Fraud",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Leo-Duprey",
@@ -954,6 +1047,10 @@
         "character"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "vehicle-Umbrella-Bird",
+        "npc-Emile-Voltron",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
@@ -981,6 +1078,10 @@
         "item-Mobile-Data-Tube"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "vehicle-Umbrella-Bird",
+        "npc-Emile-Voltron",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
@@ -1052,6 +1153,8 @@
         "character"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "game-Session-11-Salvage-in-the-Maelstrom",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "character-Judith-Dumont-Carla",
@@ -1070,6 +1173,8 @@
         "location-Providence"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "game-Session-11-Salvage-in-the-Maelstrom",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "character-Judith-Dumont-Carla",
@@ -1591,6 +1696,8 @@
         "character"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Pilgrim",
         "game-Session-10-Cleared-for-Shadow-Work",
         "item-Grenade-Launcher-Drone",
         "game-Session-9-The-Doctors-Bargain",
@@ -1614,6 +1721,8 @@
         "character-0-31-Saichi-Maru-Annette"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Pilgrim",
         "game-Session-10-Cleared-for-Shadow-Work",
         "item-Grenade-Launcher-Drone",
         "game-Session-9-The-Doctors-Bargain",
@@ -2151,6 +2260,44 @@
       "cover": "wiki/media/Elodie-Vasseur.jpg"
     },
     {
+      "id": "npc-Edmund-Price",
+      "title": "Edmund Price",
+      "path": "wiki/pages/Edmund-Price.md",
+      "type": "npc",
+      "tags": [
+        "npc",
+        "session-11",
+        "salvage"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Film",
+        "location-Pilgrim",
+        "location-Transstar-Ship-Graveyard",
+        "location-Atlas",
+        "vehicle-Umbrella-Bird",
+        "vehicle-Shadow-Trader"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Film",
+        "location-Pilgrim",
+        "location-Transstar-Ship-Graveyard",
+        "location-Atlas",
+        "vehicle-Umbrella-Bird",
+        "vehicle-Shadow-Trader"
+      ],
+      "aliases": [
+        "Edmunds Price",
+        "We Price for Less",
+        "Price's Repair Shop"
+      ],
+      "summary": "Pilgrim-area salvage and refit operator who hires the crew and repairs their stealth ship.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
       "id": "npc-Elena-Kovacs",
       "title": "Elena Kovacs",
       "path": "wiki/pages/Elena-Kovacs.md",
@@ -2218,6 +2365,51 @@
       ]
     },
     {
+      "id": "npc-Emile-Voltron",
+      "title": "Emile Voltron",
+      "path": "wiki/pages/Emile-Voltron.md",
+      "type": "npc",
+      "tags": [
+        "npc",
+        "session-11",
+        "transstar",
+        "passenger"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "character-Dan-Araujo-Josh",
+        "vehicle-Umbrella-Bird",
+        "location-Transstar-Ship-Graveyard",
+        "character-0-31-Saichi-Maru-Annette",
+        "item-Sunken-Ship-Boat",
+        "character-Zoy-Damon",
+        "location-Film",
+        "lore-Transstar-Ghost-Ship-Fuel-Fraud",
+        "location-Twylo",
+        "location-Alizarin",
+        "location-Krypton"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "character-Dan-Araujo-Josh",
+        "vehicle-Umbrella-Bird",
+        "location-Transstar-Ship-Graveyard",
+        "character-0-31-Saichi-Maru-Annette",
+        "item-Sunken-Ship-Boat",
+        "character-Zoy-Damon",
+        "location-Film",
+        "lore-Transstar-Ghost-Ship-Fuel-Fraud",
+        "location-Twylo",
+        "location-Alizarin",
+        "location-Krypton"
+      ],
+      "aliases": [],
+      "summary": "Transstar auditor rescued after 22 years in a failing low berth, carrying an allegation of fraudulent fuel allocations.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
       "id": "character-Emma-Colbert-Laura",
       "title": "Emma Colbert (Laura)",
       "path": "wiki/pages/Emma-Colbert-Laura.md",
@@ -2226,6 +2418,10 @@
         "character"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "item-Jardin-Onward-Mail-Contract",
+        "npc-Edmund-Price",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
@@ -2274,6 +2470,10 @@
         "event-Mercier-Genetic-Findings"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "item-Jardin-Onward-Mail-Contract",
+        "npc-Edmund-Price",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
@@ -2511,6 +2711,36 @@
         "[[Mercier Frame-Up]]",
         "[[Zoy (Damon)]]"
       ]
+    },
+    {
+      "id": "location-Film",
+      "title": "Film",
+      "path": "wiki/pages/Film.md",
+      "type": "location",
+      "tags": [
+        "location",
+        "session-11",
+        "starport"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Pilgrim",
+        "npc-Edmund-Price",
+        "vehicle-Shadow-Trader",
+        "npc-Emile-Voltron"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Pilgrim",
+        "npc-Edmund-Price",
+        "vehicle-Shadow-Trader",
+        "npc-Emile-Voltron"
+      ],
+      "aliases": [],
+      "summary": "Pilgrim's chosen port world, where the crew finds salvage work, repair access, and medical treatment for Emile.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
     },
     {
       "id": "location-Fort-Robespierre-Naval-Annex",
@@ -3245,6 +3475,11 @@
         "world"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "vehicle-Shadow-Trader",
+        "item-Jardin-Onward-Mail-Contract",
+        "location-Pilgrim",
         "location-Le-Palais-de-Continuit",
         "location-Fort-Robespierre-Naval-Annex",
         "location-Transstar-Sector-Exchange",
@@ -3254,6 +3489,11 @@
         "npc-Keith-Morris"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "vehicle-Shadow-Trader",
+        "item-Jardin-Onward-Mail-Contract",
+        "location-Pilgrim",
         "location-Le-Palais-de-Continuit",
         "location-Fort-Robespierre-Naval-Annex",
         "location-Transstar-Sector-Exchange",
@@ -3311,6 +3551,39 @@
         "[[Hadal Research Site]]",
         "[[Mercier Lookalike Survivor]]"
       ]
+    },
+    {
+      "id": "item-Jardin-Onward-Mail-Contract",
+      "title": "Jardin-Onward Mail Contract",
+      "path": "wiki/pages/Jardin-Onward-Mail-Contract.md",
+      "type": "item",
+      "tags": [
+        "item",
+        "contract",
+        "session-11",
+        "mail"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "location-Jardin",
+        "location-Pilgrim",
+        "location-Krypton",
+        "location-Luzon"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "location-Jardin",
+        "location-Pilgrim",
+        "location-Krypton",
+        "location-Luzon"
+      ],
+      "aliases": [],
+      "summary": "Five-ton mail job accepted at Jardin for Cr250,000 on delivery within one month; delivery remains outstanding.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
     },
     {
       "id": "organization-Jardin-Syndicate",
@@ -3401,6 +3674,8 @@
         "character"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "game-Session-11-Salvage-in-the-Maelstrom",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -3422,6 +3697,8 @@
         "npc-Lucin"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "game-Session-11-Salvage-in-the-Maelstrom",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -3542,6 +3819,10 @@
         "session-7"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "location-Pilgrim",
+        "location-Alizarin",
         "game-Session-10-Cleared-for-Shadow-Work",
         "lore-Presidential-Investigation-Mandate",
         "game-Session-9-The-Doctors-Bargain",
@@ -3552,6 +3833,10 @@
         "lore-Clone-Rebirth-Program"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "location-Pilgrim",
+        "location-Alizarin",
         "game-Session-10-Cleared-for-Shadow-Work",
         "lore-Presidential-Investigation-Mandate",
         "game-Session-9-The-Doctors-Bargain",
@@ -3896,6 +4181,37 @@
         "[[Jardin Syndicate]]",
         "[[Chief Helene Marchand]]"
       ]
+    },
+    {
+      "id": "location-Luzon",
+      "title": "Luzon",
+      "path": "wiki/pages/Luzon.md",
+      "type": "location",
+      "tags": [
+        "location",
+        "session-11"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Pilgrim",
+        "location-Jardin",
+        "location-Krypton",
+        "location-Alizarin",
+        "item-Jardin-Onward-Mail-Contract"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Pilgrim",
+        "location-Jardin",
+        "location-Krypton",
+        "location-Alizarin",
+        "item-Jardin-Onward-Mail-Contract"
+      ],
+      "aliases": [],
+      "summary": "Alternative Jump-2 route option discussed before the crew chooses Pilgrim.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
     },
     {
       "id": "npc-Maelle-Fournier",
@@ -4767,6 +5083,11 @@
         "session-6"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "item-Sunken-Ship-Boat",
+        "vehicle-Shadow-Trader",
+        "vehicle-Umbrella-Bird",
+        "npc-Emile-Voltron",
         "game-Session-10-Cleared-for-Shadow-Work",
         "vehicle-Shadow-Trader",
         "game-Session-9-The-Doctors-Bargain",
@@ -4786,6 +5107,11 @@
         "character-Victor-Mendes-Steinbach"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "item-Sunken-Ship-Boat",
+        "vehicle-Shadow-Trader",
+        "vehicle-Umbrella-Bird",
+        "npc-Emile-Voltron",
         "game-Session-10-Cleared-for-Shadow-Work",
         "vehicle-Shadow-Trader",
         "game-Session-9-The-Doctors-Bargain",
@@ -4819,6 +5145,36 @@
         "[[Transponder Swap Box]]",
         "[[Jardin Syndicate]]"
       ]
+    },
+    {
+      "id": "location-Phantom-Healing-Centre",
+      "title": "Phantom Healing Centre",
+      "path": "wiki/pages/Phantom-Healing-Centre.md",
+      "type": "location",
+      "tags": [
+        "location",
+        "clue",
+        "session-11"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Umbrella-Bird",
+        "npc-Emile-Voltron",
+        "lore-GL15"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Umbrella-Bird",
+        "npc-Emile-Voltron",
+        "lore-GL15"
+      ],
+      "aliases": [
+        "Phantom Healing Center"
+      ],
+      "summary": "Off-chart healing-centre lead encountered through a radio signal during the Umbrella Bird salvage.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
     },
     {
       "id": "npc-Philippe-Laurent",
@@ -4883,6 +5239,46 @@
       ]
     },
     {
+      "id": "location-Pilgrim",
+      "title": "Pilgrim",
+      "path": "wiki/pages/Pilgrim.md",
+      "type": "location",
+      "tags": [
+        "location",
+        "system",
+        "session-11"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Jardin",
+        "vehicle-Shadow-Trader",
+        "location-Krypton",
+        "location-Luzon",
+        "location-Film",
+        "location-Atlas",
+        "location-Transstar-Ship-Graveyard",
+        "npc-Edmund-Price",
+        "npc-Emile-Voltron"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Jardin",
+        "vehicle-Shadow-Trader",
+        "location-Krypton",
+        "location-Luzon",
+        "location-Film",
+        "location-Atlas",
+        "location-Transstar-Ship-Graveyard",
+        "npc-Edmund-Price",
+        "npc-Emile-Voltron"
+      ],
+      "aliases": [],
+      "summary": "First system reached in Chapter 2, containing Film's port and a distant Transstar wreck field near Atlas.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
       "id": "location-Port-Sainte-Jeanne-Downport",
       "title": "Port Sainte-Jeanne Downport",
       "path": "wiki/pages/Port-Sainte-Jeanne-Downport.md",
@@ -4921,6 +5317,12 @@
         "session-10"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "location-Pilgrim",
+        "npc-Emile-Voltron",
+        "lore-GL15",
+        "location-Krypton",
         "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Leo-Duprey",
         "npc-Dr-Annalis-Bellinger",
@@ -4929,6 +5331,12 @@
         "vehicle-Shadow-Trader"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "location-Pilgrim",
+        "npc-Emile-Voltron",
+        "lore-GL15",
+        "location-Krypton",
         "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Leo-Duprey",
         "npc-Dr-Annalis-Bellinger",
@@ -5789,6 +6197,144 @@
         "[[Krypton]]",
         "[[GL15]]",
         "[[Oduya]]"
+      ]
+    },
+    {
+      "id": "game-Session-11-Salvage-in-the-Maelstrom",
+      "title": "Session 11 - Salvage in the Maelstrom",
+      "path": "wiki/pages/Session-11-Salvage-in-the-Maelstrom.md",
+      "type": "game",
+      "tags": [
+        "game",
+        "session-11",
+        "chapter-2",
+        "salvage",
+        "transstar"
+      ],
+      "links": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "location-Jardin",
+        "vehicle-Shadow-Trader",
+        "lore-Presidential-Investigation-Mandate",
+        "item-Sunken-Ship-Boat",
+        "character-Cass-Pien-Kolb",
+        "character-Varian-Svazz-Allen",
+        "character-Victor-Mendes-Steinbach",
+        "character-0-31-Saichi-Maru-Annette",
+        "character-Emma-Colbert-Laura",
+        "character-Zoy-Damon",
+        "character-Dan-Araujo-Josh",
+        "location-Pilgrim",
+        "location-Krypton",
+        "location-Film",
+        "npc-Edmund-Price",
+        "location-Atlas",
+        "vehicle-Umbrella-Bird",
+        "location-Phantom-Healing-Centre",
+        "npc-Emile-Voltron",
+        "location-Twylo",
+        "character-Cass-Pien-Kolb",
+        "character-Varian-Svazz-Allen",
+        "character-Victor-Mendes-Steinbach",
+        "character-Emma-Colbert-Laura",
+        "character-Dan-Araujo-Josh",
+        "character-Zoy-Damon",
+        "character-0-31-Saichi-Maru-Annette",
+        "character-Judith-Dumont-Carla",
+        "character-Ciernan-Seanislav-Peter",
+        "npc-Edmund-Price",
+        "npc-Emile-Voltron",
+        "location-Twylo",
+        "location-Jardin",
+        "location-Pilgrim",
+        "location-Film",
+        "location-Atlas",
+        "location-Transstar-Ship-Graveyard",
+        "vehicle-Umbrella-Bird",
+        "location-Alizarin",
+        "location-Luzon",
+        "location-Krypton",
+        "location-Twylo",
+        "location-Phantom-Healing-Centre",
+        "organization-Transstar",
+        "organization-SolSec",
+        "organization-Social-Solidarity",
+        "lore-Transstar-Ghost-Ship-Fuel-Fraud",
+        "location-Phantom-Healing-Centre",
+        "vehicle-Shadow-Trader",
+        "item-Sunken-Ship-Boat",
+        "item-Jardin-Onward-Mail-Contract"
+      ],
+      "playerLinks": [
+        "game-Session-10-Cleared-for-Shadow-Work",
+        "location-Jardin",
+        "vehicle-Shadow-Trader",
+        "lore-Presidential-Investigation-Mandate",
+        "item-Sunken-Ship-Boat",
+        "character-Cass-Pien-Kolb",
+        "character-Varian-Svazz-Allen",
+        "character-Victor-Mendes-Steinbach",
+        "character-0-31-Saichi-Maru-Annette",
+        "character-Emma-Colbert-Laura",
+        "character-Zoy-Damon",
+        "character-Dan-Araujo-Josh",
+        "location-Pilgrim",
+        "location-Krypton",
+        "location-Film",
+        "npc-Edmund-Price",
+        "location-Atlas",
+        "vehicle-Umbrella-Bird",
+        "location-Phantom-Healing-Centre",
+        "npc-Emile-Voltron",
+        "location-Twylo",
+        "character-Cass-Pien-Kolb",
+        "character-Varian-Svazz-Allen",
+        "character-Victor-Mendes-Steinbach",
+        "character-Emma-Colbert-Laura",
+        "character-Dan-Araujo-Josh",
+        "character-Zoy-Damon",
+        "character-0-31-Saichi-Maru-Annette",
+        "character-Judith-Dumont-Carla",
+        "character-Ciernan-Seanislav-Peter",
+        "npc-Edmund-Price",
+        "npc-Emile-Voltron",
+        "location-Twylo",
+        "location-Jardin",
+        "location-Pilgrim",
+        "location-Film",
+        "location-Atlas",
+        "location-Transstar-Ship-Graveyard",
+        "vehicle-Umbrella-Bird",
+        "location-Alizarin",
+        "location-Luzon",
+        "location-Krypton",
+        "location-Twylo",
+        "location-Phantom-Healing-Centre",
+        "organization-Transstar",
+        "organization-SolSec",
+        "organization-Social-Solidarity",
+        "lore-Transstar-Ghost-Ship-Fuel-Fraud",
+        "location-Phantom-Healing-Centre",
+        "vehicle-Shadow-Trader",
+        "item-Sunken-Ship-Boat",
+        "item-Jardin-Onward-Mail-Contract"
+      ],
+      "aliases": [
+        "Game 11",
+        "Chapter 2 Game 1",
+        "Salvage in the Maelstrom"
+      ],
+      "summary": "Chapter 2 begins with a mail contract, a disastrous salvage approach, emergency hull repairs, and the rescue of a Transstar auditor carrying a decades-old fraud allegation.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": [
+        "[[Shadow Trader]]",
+        "[[Pilgrim]]",
+        "[[Film]]",
+        "[[Edmund Price]]",
+        "[[Umbrella Bird]]",
+        "[[Emile Voltron]]",
+        "[[Transstar Ghost-Ship Fuel Fraud]]"
       ]
     },
     {
@@ -6895,7 +7441,7 @@
     },
     {
       "id": "vehicle-Shadow-Trader",
-      "title": "Shadow Trader",
+      "title": "Moriarty's Maelstrom",
       "path": "wiki/pages/Shadow-Trader.md",
       "type": "vehicle",
       "tags": [
@@ -6903,19 +7449,39 @@
         "session-10"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Jardin",
+        "item-Sunken-Ship-Boat",
+        "location-Transstar-Ship-Graveyard",
+        "npc-Edmund-Price",
+        "item-Jardin-Onward-Mail-Contract",
+        "npc-Emile-Voltron",
+        "location-Pilgrim",
         "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Leo-Duprey",
         "lore-Presidential-Investigation-Mandate",
         "item-Sunken-Ship-Boat"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Jardin",
+        "item-Sunken-Ship-Boat",
+        "location-Transstar-Ship-Graveyard",
+        "npc-Edmund-Price",
+        "item-Jardin-Onward-Mail-Contract",
+        "npc-Emile-Voltron",
+        "location-Pilgrim",
         "game-Session-10-Cleared-for-Shadow-Work",
         "npc-Leo-Duprey",
         "lore-Presidential-Investigation-Mandate",
         "item-Sunken-Ship-Boat"
       ],
-      "aliases": [],
-      "summary": "Jump-capable former Naval Intelligence vessel awarded for the crew's independent presidential investigation.",
+      "aliases": [
+        "Shadow Trader",
+        "Moriartys Maelstrom",
+        "Raven"
+      ],
+      "summary": "Former Naval Intelligence Shadow Trader, now the crew's Jump-2 home and investigative vessel.",
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": []
@@ -7321,6 +7887,12 @@
         "event"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "location-Pilgrim",
+        "npc-Edmund-Price",
+        "npc-Emile-Voltron",
+        "lore-Transstar-Ghost-Ship-Fuel-Fraud",
         "location-Hall-des-Futurs-Choisis",
         "npc-Alain-Mercier",
         "npc-Elena-Verona",
@@ -7393,6 +7965,12 @@
         "event-Prime-Minister-Bombing"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "location-Pilgrim",
+        "npc-Edmund-Price",
+        "npc-Emile-Voltron",
+        "lore-Transstar-Ghost-Ship-Fuel-Fraud",
         "location-Hall-des-Futurs-Choisis",
         "npc-Alain-Mercier",
         "npc-Elena-Verona",
@@ -7525,6 +8103,13 @@
         "organization"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Transstar-Ship-Graveyard",
+        "location-Atlas",
+        "location-Pilgrim",
+        "npc-Emile-Voltron",
+        "vehicle-Umbrella-Bird",
+        "lore-Transstar-Ghost-Ship-Fuel-Fraud",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -7557,6 +8142,13 @@
         "item-Sunken-Ship-Boat"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "location-Transstar-Ship-Graveyard",
+        "location-Atlas",
+        "location-Pilgrim",
+        "npc-Emile-Voltron",
+        "vehicle-Umbrella-Bird",
+        "lore-Transstar-Ghost-Ship-Fuel-Fraud",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -7643,6 +8235,41 @@
       ]
     },
     {
+      "id": "lore-Transstar-Ghost-Ship-Fuel-Fraud",
+      "title": "Transstar Ghost-Ship Fuel Fraud",
+      "path": "wiki/pages/Transstar-Ghost-Ship-Fuel-Fraud.md",
+      "type": "lore",
+      "tags": [
+        "lore",
+        "clue",
+        "session-11",
+        "transstar"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "npc-Emile-Voltron",
+        "organization-Transstar",
+        "location-Transstar-Ship-Graveyard",
+        "lore-Presidential-Investigation-Mandate",
+        "lore-GL15"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "npc-Emile-Voltron",
+        "organization-Transstar",
+        "location-Transstar-Ship-Graveyard",
+        "lore-Presidential-Investigation-Mandate",
+        "lore-GL15"
+      ],
+      "aliases": [
+        "Ghost-Ship Fuel Scheme"
+      ],
+      "summary": "Emile Voltron's allegation that destroyed vessels continued drawing fuel allocations billed to the Solomani state.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
       "id": "organization-Transstar-Peacekeepers",
       "title": "Transstar Peacekeepers",
       "path": "wiki/pages/Transstar-Peacekeepers.md",
@@ -7716,6 +8343,121 @@
       "approvalStatus": "approved",
       "keyLinks": [],
       "parent": "Jardin"
+    },
+    {
+      "id": "location-Transstar-Ship-Graveyard",
+      "title": "Transstar Ship Graveyard",
+      "path": "wiki/pages/Transstar-Ship-Graveyard.md",
+      "type": "location",
+      "tags": [
+        "location",
+        "session-11",
+        "salvage",
+        "transstar"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "npc-Edmund-Price",
+        "location-Atlas",
+        "location-Pilgrim",
+        "organization-Transstar",
+        "vehicle-Shadow-Trader",
+        "character-0-31-Saichi-Maru-Annette",
+        "item-Sunken-Ship-Boat",
+        "vehicle-Umbrella-Bird",
+        "npc-Emile-Voltron"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "npc-Edmund-Price",
+        "location-Atlas",
+        "location-Pilgrim",
+        "organization-Transstar",
+        "vehicle-Shadow-Trader",
+        "character-0-31-Saichi-Maru-Annette",
+        "item-Sunken-Ship-Boat",
+        "vehicle-Umbrella-Bird",
+        "npc-Emile-Voltron"
+      ],
+      "aliases": [
+        "Atlas Wreck Field"
+      ],
+      "summary": "Seven destroyed cargo ships near Atlas, visited for a hazardous partial salvage and a low-berth rescue.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
+      "id": "location-Twylo",
+      "title": "Twylo",
+      "path": "wiki/pages/Twylo.md",
+      "type": "location",
+      "tags": [
+        "location",
+        "session-11"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "npc-Emile-Voltron",
+        "location-Alizarin",
+        "location-Krypton"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "npc-Emile-Voltron",
+        "location-Alizarin",
+        "location-Krypton"
+      ],
+      "aliases": [],
+      "summary": "Reported home of rescued auditor Emile Voltron's adult daughter.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
+      "id": "vehicle-Umbrella-Bird",
+      "title": "Umbrella Bird",
+      "path": "wiki/pages/Umbrella-Bird.md",
+      "type": "vehicle",
+      "tags": [
+        "vehicle",
+        "session-11",
+        "wreck",
+        "transstar"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "character-Varian-Svazz-Allen",
+        "item-Sunken-Ship-Boat",
+        "location-Transstar-Ship-Graveyard",
+        "character-0-31-Saichi-Maru-Annette",
+        "character-Cass-Pien-Kolb",
+        "npc-Edmund-Price",
+        "character-Dan-Araujo-Josh",
+        "character-Zoy-Damon",
+        "location-Phantom-Healing-Centre",
+        "npc-Emile-Voltron"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "character-Varian-Svazz-Allen",
+        "item-Sunken-Ship-Boat",
+        "location-Transstar-Ship-Graveyard",
+        "character-0-31-Saichi-Maru-Annette",
+        "character-Cass-Pien-Kolb",
+        "npc-Edmund-Price",
+        "character-Dan-Araujo-Josh",
+        "character-Zoy-Damon",
+        "location-Phantom-Healing-Centre",
+        "npc-Emile-Voltron"
+      ],
+      "aliases": [
+        "Umbrellabird"
+      ],
+      "summary": "Wrecked Transstar transport boarded for salvage and containing Emile Voltron's surviving low berth.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
     },
     {
       "id": "location-Undersea-Base-Elyon",
@@ -7859,6 +8601,9 @@
         "character"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "item-Sunken-Ship-Boat",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
@@ -7878,6 +8623,9 @@
         "character-0-31-Saichi-Maru-Annette"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
+        "item-Sunken-Ship-Boat",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
@@ -7911,6 +8659,8 @@
         "character"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
@@ -7938,6 +8688,8 @@
         "organization-SolSec"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Shadow-Trader",
         "game-Session-10-Cleared-for-Shadow-Work",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
@@ -7979,6 +8731,9 @@
         "character"
       ],
       "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Umbrella-Bird",
+        "npc-Emile-Voltron",
         "game-Session-10-Cleared-for-Shadow-Work",
         "item-Human-Form-Holographic-Projector",
         "game-Session-9-The-Doctors-Bargain",
@@ -8006,6 +8761,9 @@
         "location-Providence"
       ],
       "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "vehicle-Umbrella-Bird",
+        "npc-Emile-Voltron",
         "game-Session-10-Cleared-for-Shadow-Work",
         "item-Human-Form-Holographic-Projector",
         "game-Session-9-The-Doctors-Bargain",

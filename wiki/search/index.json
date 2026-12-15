@@ -19,6 +19,11 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Oduya",
+      "Umbrella Bird",
+      "Emile Voltron",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 8 - The Price of Clearing Your Name",
@@ -47,6 +52,11 @@
       "Dan Araujo (Josh)"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Oduya",
+      "Umbrella Bird",
+      "Emile Voltron",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 8 - The Price of Clearing Your Name",
@@ -78,6 +88,7 @@
       "Campaign",
       "Dan-Araujo-Josh",
       "Dan-Araujo-Josh",
+      "Emile-Voltron",
       "Home-Guard",
       "Identity-Veils",
       "Mercier-Penthouse",
@@ -87,6 +98,8 @@
       "Session-1-Official-Business",
       "Session-10-Cleared-for-Shadow-Work",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
@@ -107,11 +120,13 @@
       "Timeline",
       "Transponder-Swap-Box",
       "Transstar",
+      "Transstar-Ship-Graveyard",
+      "Umbrella-Bird",
       "Varian-Svazz-Allen",
       "Victor-Mendes-Steinbach"
     ],
     "keyLinks": [],
-    "excerpt": "# 0-31 Saichi Maru (Annette) ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] - Uses magnetic attachment during the external fuel-tank work. - Finds four Transstar ships at a fueling depot with five sensor successes, enabling the identity switch to Two-Ton Tony. - Res"
+    "excerpt": "# 0-31 Saichi Maru (Annette) ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] - Registers as gunner of [[Shadow Trader|Moriarty's Maelstrom]], which currently has no installed weapons; her sleepless watch/security role remains useful. - Uses Recon with a boon after "
   },
   {
     "id": "3:Admiral-Henri-Duval",
@@ -397,6 +412,54 @@
     ],
     "keyLinks": [],
     "excerpt": "# Alain Mercier ## Basic Information **Full Name:** Alain Étienne Mercier **Species:** Human (Solomani) **Citizenship:** Solomani Confederation (Jardin) **Birth Year:** 1061 **Birthplace:** Nouvelle Sainte-Jeanne, Jardin **Occupation:** Minister of Genetics, Government of Jardin **Political Affiliat"
+  },
+  {
+    "id": "3:Alizarin",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Alizarin",
+    "title": "Alizarin",
+    "category": "location",
+    "summary": "Proposed high-technology onward system with a Class A port, discussed on the route to Krypton.",
+    "tags": [
+      "location",
+      "session-11"
+    ],
+    "aliases": [
+      "Alcazar",
+      "Alcazarin",
+      "Azarian",
+      "Elizarin"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Pilgrim",
+      "Krypton",
+      "Jardin-Onward Mail Contract",
+      "Emile Voltron",
+      "Twylo"
+    ],
+    "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Pilgrim",
+      "Krypton",
+      "Jardin-Onward Mail Contract",
+      "Emile Voltron",
+      "Twylo"
+    ],
+    "backlinks": [
+      "Emile-Voltron",
+      "Krypton",
+      "Luzon",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Twylo"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Alizarin In [[Session 11 - Salvage in the Maelstrom]], the group discusses Alizarin as an onward destination after [[Pilgrim]] and before [[Krypton]]. The GM describes a binary pair of red dwarfs and a high-population, high-technology area; its Class A port is expected to support refits and onward"
   },
   {
     "id": "3:Amelia-Torres",
@@ -711,6 +774,48 @@
     "excerpt": "# Armand Rousselet *Senior Customs Liaison* ## Overview Armand Rousselet is [[Transstar]]'s Senior Customs Liaison, working the seam between the company and Jardin's customs authorities. Thirty years of finding legal solutions to impossible problems have earned him the hatred of many smugglers and t"
   },
   {
+    "id": "3:Atlas",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Atlas",
+    "title": "Atlas",
+    "category": "location",
+    "summary": "Pilgrim-system world associated with industrial facilities and a distant Transstar ship graveyard.",
+    "tags": [
+      "location",
+      "session-11"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Pilgrim",
+      "Film",
+      "Edmund Price",
+      "Transstar Ship Graveyard"
+    ],
+    "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Pilgrim",
+      "Film",
+      "Edmund Price",
+      "Transstar Ship Graveyard"
+    ],
+    "backlinks": [
+      "Edmund-Price",
+      "Pilgrim",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Transstar",
+      "Transstar-Ship-Graveyard"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Atlas Discussed in [[Session 11 - Salvage in the Maelstrom]] as a world in [[Pilgrim]] surrounded by manufacturing and maintenance facilities. The crew instead heads toward [[Film]], then takes [[Edmund Price]]'s detour to the [[Transstar Ship Graveyard]] at a deep rotational distance from Atlas. "
+  },
+  {
     "id": "3:Camille-Dufour",
     "campaignId": 3,
     "campaignName": "Sparks of the Past",
@@ -810,6 +915,15 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Jardin-Onward Mail Contract",
+      "Pilgrim",
+      "Edmund Price",
+      "Emile Voltron",
+      "Umbrella Bird",
+      "Transstar Ghost-Ship Fuel Fraud",
       "Session 10 - Cleared for Shadow Work",
       "Session 10 - Cleared for Shadow Work",
       "Leo Duprey",
@@ -977,6 +1091,15 @@
       "Table Rules"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Jardin-Onward Mail Contract",
+      "Pilgrim",
+      "Edmund Price",
+      "Emile Voltron",
+      "Umbrella Bird",
+      "Transstar Ghost-Ship Fuel Fraud",
       "Session 10 - Cleared for Shadow Work",
       "Session 10 - Cleared for Shadow Work",
       "Leo Duprey",
@@ -1161,7 +1284,7 @@
       "[[Remi Beauchamp]]",
       "[[Sabine Caron]]"
     ],
-    "excerpt": "# Sparks From the Past ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] The opening chapter ends with [[Session 10 - Cleared for Shadow Work]]. The crew repairs contaminated fuel, evades a naval debrief using the Two-Ton Tony identity, and reaches [[Leo Duprey]] with "
+    "excerpt": "# Sparks From the Past ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] Chapter 2 begins thirty days after the presidential audience. In [[Session 11 - Salvage in the Maelstrom]], the crew boards [[Shadow Trader|Moriarty's Maelstrom]], accepts an outstanding [[Jardi"
   },
   {
     "id": "3:Captain-Victor-Mendes",
@@ -1260,6 +1383,10 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Umbrella Bird",
+      "Emile Voltron",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 8 - The Price of Clearing Your Name",
@@ -1287,6 +1414,10 @@
       "Mobile Data Tube"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Umbrella Bird",
+      "Emile Voltron",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 8 - The Price of Clearing Your Name",
@@ -1328,6 +1459,8 @@
       "Session-10-Cleared-for-Shadow-Work",
       "Session-10-Cleared-for-Shadow-Work",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
@@ -1345,10 +1478,11 @@
       "Session-9-The-Doctors-Bargain",
       "Sunken-Ship-Boat",
       "Sunken-Ship-Boat",
+      "Umbrella-Bird",
       "Victor-Mendes-Steinbach"
     ],
     "keyLinks": [],
-    "excerpt": "# Cass Pien (Kolb) ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] - Encourages Varian's power assessment and is asked to organize tether safety during the EVA. - Provides leadership for the successful drive in the Transstar vehicle. - Supports the state-service nego"
+    "excerpt": "# Cass Pien (Kolb) ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] - Receives unanimous crew approval as captain of [[Shadow Trader|Moriarty's Maelstrom]]. - Approves Price's salvage detour, uses Belter experience, and provides leadership for critical crew actions."
   },
   {
     "id": "3:Chief-Helene-Marchand",
@@ -1416,6 +1550,8 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Session 11 - Salvage in the Maelstrom",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Judith Dumont (Carla)",
@@ -1434,6 +1570,8 @@
       "Providence"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Session 11 - Salvage in the Maelstrom",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Judith Dumont (Carla)",
@@ -1457,6 +1595,7 @@
       "Session-1-Official-Business",
       "Session-1-Official-Business",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
       "Session-3-Transstar-Day",
@@ -1469,7 +1608,7 @@
       "Session-9-The-Doctors-Bargain"
     ],
     "keyLinks": [],
-    "excerpt": "# Ciernan Seanislav (Peter) ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] No individual action occurs in the recording. The table says Peter is no longer in the active lineup, but does not establish Ciernan's death, exact whereabouts, or a transfer of his equipment"
+    "excerpt": "# Ciernan Seanislav (Peter) ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] No individual participation is recorded in [[Session 11 - Salvage in the Maelstrom]]. The GM moves Peter's old actor out of the active list while correcting Varian's shotgun-guitar assignme"
   },
   {
     "id": "3:Claire-Bouchard",
@@ -2148,6 +2287,8 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Pilgrim",
       "Session 10 - Cleared for Shadow Work",
       "Grenade-Launcher Drone",
       "Session 9 - The Doctor's Bargain",
@@ -2171,6 +2312,8 @@
       "0-31 Saichi Maru (Annette)"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Pilgrim",
       "Session 10 - Cleared for Shadow Work",
       "Grenade-Launcher Drone",
       "Session 9 - The Doctor's Bargain",
@@ -2198,11 +2341,14 @@
       "0-31-Saichi-Maru-Annette",
       "Campaign",
       "Deep-Trench-Minisub",
+      "Emile-Voltron",
       "Mercier-Penthouse",
       "Session-1-Official-Business",
       "Session-10-Cleared-for-Shadow-Work",
       "Session-10-Cleared-for-Shadow-Work",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
       "Session-3-Transstar-Day",
@@ -2215,10 +2361,11 @@
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-9-The-Doctors-Bargain",
+      "Umbrella-Bird",
       "Victor-Mendes-Steinbach"
     ],
     "keyLinks": [],
-    "excerpt": "# Dan Araujo (Josh) ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] - Diagnoses contaminated fuel and proposes controlled engine pulsing as a fallback. - Helps perform the successful external tank purge and repair; the pulsing fallback is not needed after the repair "
+    "excerpt": "# Dan Araujo (Josh) ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] - Performs the successful astrogation and jump activation for the first passage to [[Pilgrim]]. - Begins studying power during the week in jump; no completed new skill level is awarded. - Is knocke"
   },
   {
     "id": "3:Deep-Trench-Minisub",
@@ -2906,6 +3053,62 @@
     "excerpt": "# Dr. Élodie Vasseur ![Dr. Élodie Vasseur portrait](/wiki/media/Elodie-Vasseur.jpg) *Director of Research* In [[Session 9 - The Doctor's Bargain]], staff records identify Vassar as research chief of the [[Free Arden Research Facility]]. Her age and CV suggest involvement in the original advanced-clo"
   },
   {
+    "id": "3:Edmund-Price",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Edmund-Price",
+    "title": "Edmund Price",
+    "category": "npc",
+    "summary": "Pilgrim-area salvage and refit operator who hires the crew and repairs their stealth ship.",
+    "tags": [
+      "npc",
+      "session-11",
+      "salvage"
+    ],
+    "aliases": [
+      "Edmunds Price",
+      "We Price for Less",
+      "Price's Repair Shop"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Film",
+      "Pilgrim",
+      "Transstar Ship Graveyard",
+      "Atlas",
+      "Umbrella Bird",
+      "Shadow Trader"
+    ],
+    "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Film",
+      "Pilgrim",
+      "Transstar Ship Graveyard",
+      "Atlas",
+      "Umbrella Bird",
+      "Shadow Trader"
+    ],
+    "backlinks": [
+      "Atlas",
+      "Campaign",
+      "Emma-Colbert-Laura",
+      "Film",
+      "Pilgrim",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Shadow-Trader",
+      "Timeline",
+      "Transstar-Ship-Graveyard",
+      "Umbrella-Bird"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Edmund Price ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] Price hails the crew while they approach [[Film]] in the [[Pilgrim]] system. His business, **We Price for Less**, specializes in refurbishing obsolete starships and undocumented vessels. He supplies coo"
+  },
+  {
     "id": "3:Elena-Kovacs",
     "campaignId": 3,
     "campaignName": "Sparks of the Past",
@@ -2997,6 +3200,77 @@
     "excerpt": "# Elena Verona ## Overview Elena Verona is a commissar of [[Social Solidarity]] who arrived at the [[Hall des Futurs Choisis]] after the [[Mercier Assassination]]. The transcript first presents her over the speakers as \"Elena Verona, Commissar of Social Solidarity,\" though later table speech also ca"
   },
   {
+    "id": "3:Emile-Voltron",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Emile-Voltron",
+    "title": "Emile Voltron",
+    "category": "npc",
+    "summary": "Transstar auditor rescued after 22 years in a failing low berth, carrying an allegation of fraudulent fuel allocations.",
+    "tags": [
+      "npc",
+      "session-11",
+      "transstar",
+      "passenger"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Dan Araujo (Josh)",
+      "Umbrella Bird",
+      "Transstar Ship Graveyard",
+      "0-31 Saichi Maru (Annette)",
+      "Oduya",
+      "Zoy (Damon)",
+      "Film",
+      "Transstar Ghost-Ship Fuel Fraud",
+      "Twylo",
+      "Alizarin",
+      "Krypton"
+    ],
+    "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Dan Araujo (Josh)",
+      "Umbrella Bird",
+      "Transstar Ship Graveyard",
+      "0-31 Saichi Maru (Annette)",
+      "Oduya",
+      "Zoy (Damon)",
+      "Film",
+      "Transstar Ghost-Ship Fuel Fraud",
+      "Twylo",
+      "Alizarin",
+      "Krypton"
+    ],
+    "backlinks": [
+      "0-31-Saichi-Maru-Annette",
+      "Alizarin",
+      "Campaign",
+      "Cass-Pien-Kolb",
+      "Film",
+      "Oduya",
+      "Phantom-Healing-Centre",
+      "Pilgrim",
+      "Presidential-Investigation-Mandate",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Shadow-Trader",
+      "Timeline",
+      "Transstar",
+      "Transstar-Ghost-Ship-Fuel-Fraud",
+      "Transstar-Ship-Graveyard",
+      "Twylo",
+      "Umbrella-Bird",
+      "Zoy-Damon"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Emile Voltron ## Rescue In [[Session 11 - Salvage in the Maelstrom]], [[Dan Araujo (Josh)]] finds a still-powered low berth aboard [[Umbrella Bird]] in the [[Transstar Ship Graveyard]]. Its power has fluctuated, and its occupant has serious decompression-related injuries. [[0-31 Saichi Maru (Annet"
+  },
+  {
     "id": "3:Emma-Colbert-Laura",
     "campaignId": 3,
     "campaignName": "Sparks of the Past",
@@ -3013,6 +3287,10 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Jardin-Onward Mail Contract",
+      "Edmund Price",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 8 - The Price of Clearing Your Name",
@@ -3061,6 +3339,10 @@
       "Mercier Genetic Findings"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Jardin-Onward Mail Contract",
+      "Edmund Price",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 8 - The Price of Clearing Your Name",
@@ -3131,6 +3413,8 @@
       "Session-1-Official-Business",
       "Session-10-Cleared-for-Shadow-Work",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
@@ -3159,7 +3443,7 @@
       "Zoy-Damon"
     ],
     "keyLinks": [],
-    "excerpt": "# Emma Colbert (Laura) ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] - Helps correct suit problems during the external repair. - Detects the palace elevator's abnormal handling of Bellanger's identity, then notices the guns being primed with Dan and calls for disar"
+    "excerpt": "# Emma Colbert (Laura) ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] - Registers for electronics and learns the communications/console layout of [[Shadow Trader|Moriarty's Maelstrom]]. - Her naval/social contribution helps secure the five-ton [[Jardin-Onward Mail"
   },
   {
     "id": "3:Etienne-Marchand",
@@ -3408,6 +3692,49 @@
       "[[Zoy (Damon)]]"
     ],
     "excerpt": "# False News Broadcast ## Overview Within hours of the [[Mercier Assassination]], public news reported a terrorist attack at the Hall of Continuity and claimed that Minister [[Alain Mercier]] had been killed by genetic \"half-breeds.\" The report showed fake footage of [[Zoy (Damon)]] throwing a grena"
+  },
+  {
+    "id": "3:Film",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Film",
+    "title": "Film",
+    "category": "location",
+    "summary": "Pilgrim's chosen port world, where the crew finds salvage work, repair access, and medical treatment for Emile.",
+    "tags": [
+      "location",
+      "session-11",
+      "starport"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Pilgrim",
+      "Edmund Price",
+      "Shadow Trader",
+      "Emile Voltron"
+    ],
+    "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Pilgrim",
+      "Edmund Price",
+      "Shadow Trader",
+      "Emile Voltron"
+    ],
+    "backlinks": [
+      "Atlas",
+      "Edmund-Price",
+      "Emile-Voltron",
+      "Pilgrim",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Film [[Session 11 - Salvage in the Maelstrom]] identifies Film as the port destination within [[Pilgrim]], not a second interstellar jump. The approach from the arrival area is estimated at eight to ten hours before the [[Edmund Price]] detour. The party favors its Class B port and services over o"
   },
   {
     "id": "3:Fort-Robespierre-Naval-Annex",
@@ -3714,9 +4041,12 @@
       "Campaign",
       "Clone-Rebirth-Program",
       "Krypton",
+      "Phantom-Healing-Centre",
+      "Presidential-Investigation-Mandate",
       "Presidential-Investigation-Mandate",
       "Session-10-Cleared-for-Shadow-Work",
-      "Session-9-The-Doctors-Bargain"
+      "Session-9-The-Doctors-Bargain",
+      "Transstar-Ghost-Ship-Fuel-Fraud"
     ],
     "keyLinks": [],
     "excerpt": "# GL15 ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] Duprey's discussion uses GL15 initially, then G17/G-17, with an isolated G13 rendering; these are recorded as variants of the same discussed stabilizer pending a formal terminology correction. He hypothesizes tha"
@@ -4499,6 +4829,11 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Session 10 - Cleared for Shadow Work",
+      "Shadow Trader",
+      "Jardin-Onward Mail Contract",
+      "Pilgrim",
       "Le Palais de Continuité",
       "Fort Robespierre Naval Annex",
       "Transstar Sector Exchange",
@@ -4508,6 +4843,11 @@
       "Keith Morris"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Session 10 - Cleared for Shadow Work",
+      "Shadow Trader",
+      "Jardin-Onward Mail Contract",
+      "Pilgrim",
       "Le Palais de Continuité",
       "Fort Robespierre Naval Annex",
       "Transstar Sector Exchange",
@@ -4519,17 +4859,23 @@
     "backlinks": [
       "Domirina",
       "Free-Arden",
+      "Jardin-Onward-Mail-Contract",
+      "Luzon",
       "Miasma",
       "North-Meridian",
+      "Pilgrim",
       "Session-10-Cleared-for-Shadow-Work",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-8-The-Price-of-Clearing-Your-Name",
-      "Session-9-The-Doctors-Bargain"
+      "Session-9-The-Doctors-Bargain",
+      "Shadow-Trader"
     ],
     "keyLinks": [
       "https://travellermap.com/?p=0.433%21-113%217&options=58175&ew=milieu&qz=1&as=milieu&mains=1"
     ],
-    "excerpt": "# Jardin ![Jarin Jump Map](/wiki/media/Jarin-Jump-Map.png) *Capital World of the Jardin Subsector* **UWP:** A5679BC-D **Allegiance:** SoCf (Solomani Confederation) **Trade Codes:** Hi, Cp, Pr, Pz, Ht **Subsector:** Jardin **Tech Level:** 13 ## Contents - [Overview](#overview) - [Major Cities](#major"
+    "excerpt": "# Jardin ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] Thirty days after [[Session 10 - Cleared for Shadow Work]], the crew takes possession of the [[Shadow Trader]] at a naval yard away from the capital, loads the [[Jardin-Onward Mail Contract]], and departs on "
   },
   {
     "id": "3:Jardin-Navy",
@@ -4583,6 +4929,53 @@
       "[[Mercier Lookalike Survivor]]"
     ],
     "excerpt": "# Jardin Navy ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] The crew's pirate relay under a SolSec identity generates a real military report and an unwanted summons at Robespierre. Later the president supplies emergency Naval Intelligence lieutenant identities and "
+  },
+  {
+    "id": "3:Jardin-Onward-Mail-Contract",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Jardin-Onward-Mail-Contract",
+    "title": "Jardin-Onward Mail Contract",
+    "category": "item",
+    "summary": "Five-ton mail job accepted at Jardin for Cr250,000 on delivery within one month; delivery remains outstanding.",
+    "tags": [
+      "item",
+      "contract",
+      "session-11",
+      "mail"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Jardin",
+      "Pilgrim",
+      "Krypton",
+      "Luzon"
+    ],
+    "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Jardin",
+      "Pilgrim",
+      "Krypton",
+      "Luzon"
+    ],
+    "backlinks": [
+      "Alizarin",
+      "Campaign",
+      "Emma-Colbert-Laura",
+      "Jardin",
+      "Luzon",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Shadow-Trader"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Jardin-Onward Mail Contract In [[Session 11 - Salvage in the Maelstrom]], a mail-search total of 13 yields a consignment loaded aboard the [[Shadow Trader]] before leaving [[Jardin]]. The GM explicitly corrects the size to **five tons** and fee to **Cr250,000**, payable for transport with a **one-"
   },
   {
     "id": "3:Jardin-Syndicate",
@@ -4732,6 +5125,8 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Session 11 - Salvage in the Maelstrom",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 7 - Echoes Beneath the Sea",
@@ -4753,6 +5148,8 @@
       "Lucin"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Session 11 - Salvage in the Maelstrom",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 7 - Echoes Beneath the Sea",
@@ -4782,6 +5179,7 @@
       "Miasma",
       "Session-1-Official-Business",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
       "Session-3-Transstar-Day",
@@ -4795,7 +5193,7 @@
       "Session-9-The-Doctors-Bargain"
     ],
     "keyLinks": [],
-    "excerpt": "# Judith Dumont (Carla) ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] No confidently attributable individual action or personal equipment award occurs in this recording. The crew-level result is an accepted exoneration/service settlement and a month of preparation "
+    "excerpt": "# Judith Dumont (Carla) ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] No individual participation is recorded in [[Session 11 - Salvage in the Maelstrom]]. No new actions, possessions, injuries, or skill changes are inferred. ## Session 10 - Cleared for Shadow Wo"
   },
   {
     "id": "3:Julien-Arnaud",
@@ -4930,6 +5328,10 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Pilgrim",
+      "Alizarin",
       "Session 10 - Cleared for Shadow Work",
       "Presidential Investigation Mandate",
       "Session 9 - The Doctor's Bargain",
@@ -4940,6 +5342,10 @@
       "Clone Rebirth Program"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Pilgrim",
+      "Alizarin",
       "Session 10 - Cleared for Shadow Work",
       "Presidential Investigation Mandate",
       "Session 9 - The Doctor's Bargain",
@@ -4950,23 +5356,32 @@
       "Clone Rebirth Program"
     ],
     "backlinks": [
+      "Alizarin",
       "Campaign",
       "Campaign",
       "Clone-Rebirth-Program",
       "Director-Adrian-Beaumont",
+      "Emile-Voltron",
       "Emma-Colbert-Laura",
       "Francis-Adams",
       "GL15",
+      "Jardin-Onward-Mail-Contract",
+      "Luzon",
+      "Pilgrim",
+      "Presidential-Investigation-Mandate",
       "Presidential-Investigation-Mandate",
       "Session-10-Cleared-for-Shadow-Work",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-7-Echoes-Beneath-the-Sea",
       "Session-7-Echoes-Beneath-the-Sea",
       "Session-8-The-Price-of-Clearing-Your-Name",
-      "Session-9-The-Doctors-Bargain"
+      "Session-9-The-Doctors-Bargain",
+      "Twylo"
     ],
     "keyLinks": [],
-    "excerpt": "# Krypton ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] Becomes the next authorized mission under the [[Presidential Investigation Mandate]]. Duprey says the moon was surveyed about eighty-two years before the discovery and that the material's low-light emissions s"
+    "excerpt": "# Krypton ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] The crew starts the onward journey aboard its Jump-2 [[Shadow Trader]]. It chooses [[Pilgrim]] as the first stop and discusses [[Alizarin]] on the way. The session's route discussion describes Krypton as fou"
   },
   {
     "id": "3:La-Porte-Fiel",
@@ -5442,6 +5857,47 @@
       "[[Chief Helene Marchand]]"
     ],
     "excerpt": "# Lucin ## Overview Lucin is an armored data broker encountered in [[Quartier Sainte-Liberté]] during [[Session 2 - Masks and Markers]]. He operated from a dark alley market where credits were exchanged for data chips. Lucin wore armor and had a cybernetic third arm emerging from his back. He was ca"
+  },
+  {
+    "id": "3:Luzon",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Luzon",
+    "title": "Luzon",
+    "category": "location",
+    "summary": "Alternative Jump-2 route option discussed before the crew chooses Pilgrim.",
+    "tags": [
+      "location",
+      "session-11"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Pilgrim",
+      "Jardin",
+      "Krypton",
+      "Alizarin",
+      "Jardin-Onward Mail Contract"
+    ],
+    "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Pilgrim",
+      "Jardin",
+      "Krypton",
+      "Alizarin",
+      "Jardin-Onward Mail Contract"
+    ],
+    "backlinks": [
+      "Jardin-Onward-Mail-Contract",
+      "Pilgrim",
+      "Session-11-Salvage-in-the-Maelstrom"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Luzon In [[Session 11 - Salvage in the Maelstrom]], Luzon and [[Pilgrim]] are compared as reachable first legs from [[Jardin]] toward [[Krypton]]. Luzon's Class D port and lower industrial development make Pilgrim the preferred service stop. The crew visits Pilgrim, not Luzon. Later dialogue gives"
   },
   {
     "id": "3:Maelle-Fournier",
@@ -6709,6 +7165,11 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Oduya",
+      "Shadow Trader",
+      "Umbrella Bird",
+      "Emile Voltron",
       "Session 10 - Cleared for Shadow Work",
       "Shadow Trader",
       "Session 9 - The Doctor's Bargain",
@@ -6728,6 +7189,11 @@
       "Victor Mendes (Steinbach)"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Oduya",
+      "Shadow Trader",
+      "Umbrella Bird",
+      "Emile Voltron",
       "Session 10 - Cleared for Shadow Work",
       "Shadow Trader",
       "Session 9 - The Doctor's Bargain",
@@ -6752,7 +7218,48 @@
       "[[Transponder Swap Box]]",
       "[[Jardin Syndicate]]"
     ],
-    "excerpt": "# Oduya ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] During the return to Jardin, contaminated near-empty fuel causes violent shaking. The crew completes an eleven-success EVA purge, seals and reinstalls the tank, and resumes normal running without identifying the"
+    "excerpt": "# Oduya ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] [[Oduya|Two-Ton Tony]] begins the chapter secured in [[Shadow Trader|Moriarty's Maelstrom]]'s cargo bay. It is the same Oduya/Volante ship-boat, not a new craft. After the main ship is damaged, Varian flies it"
+  },
+  {
+    "id": "3:Phantom-Healing-Centre",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Phantom-Healing-Centre",
+    "title": "Phantom Healing Centre",
+    "category": "location",
+    "summary": "Off-chart healing-centre lead encountered through a radio signal during the Umbrella Bird salvage.",
+    "tags": [
+      "location",
+      "clue",
+      "session-11"
+    ],
+    "aliases": [
+      "Phantom Healing Center"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Umbrella Bird",
+      "Emile Voltron",
+      "GL15"
+    ],
+    "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Umbrella Bird",
+      "Emile Voltron",
+      "GL15"
+    ],
+    "backlinks": [
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Umbrella-Bird"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Phantom Healing Centre During [[Session 11 - Salvage in the Maelstrom]], salvage aboard [[Umbrella Bird]] reveals a radio signal associated with a \"phantom healing centre\" off the jump charts. This is a lead only: the crew does not visit it, authenticate its claims, establish its coordinates, or o"
   },
   {
     "id": "3:Philippe-Laurent",
@@ -6835,6 +7342,70 @@
     "excerpt": "# Pierre Gauthier *Student Activist* ## Overview Pierre Gauthier is a student activist and rising political figure in [[Quartier Danton]], closely watched by [[Social Solidarity]]. In a district built around the University of Jardin and the Party academies, a charismatic organizer who draws crowds i"
   },
   {
+    "id": "3:Pilgrim",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Pilgrim",
+    "title": "Pilgrim",
+    "category": "location",
+    "summary": "First system reached in Chapter 2, containing Film's port and a distant Transstar wreck field near Atlas.",
+    "tags": [
+      "location",
+      "system",
+      "session-11"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Jardin",
+      "Shadow Trader",
+      "Krypton",
+      "Luzon",
+      "Film",
+      "Atlas",
+      "Transstar Ship Graveyard",
+      "Edmund Price",
+      "Emile Voltron"
+    ],
+    "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Jardin",
+      "Shadow Trader",
+      "Krypton",
+      "Luzon",
+      "Film",
+      "Atlas",
+      "Transstar Ship Graveyard",
+      "Edmund Price",
+      "Emile Voltron"
+    ],
+    "backlinks": [
+      "Alizarin",
+      "Atlas",
+      "Campaign",
+      "Dan-Araujo-Josh",
+      "Edmund-Price",
+      "Film",
+      "Jardin",
+      "Jardin-Onward-Mail-Contract",
+      "Krypton",
+      "Luzon",
+      "Presidential-Investigation-Mandate",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Shadow-Trader",
+      "Timeline",
+      "Transstar",
+      "Transstar-Ship-Graveyard"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Pilgrim In [[Session 11 - Salvage in the Maelstrom]], the crew makes a successful Jump-2 passage from [[Jardin]] and spends its first week aboard the [[Shadow Trader]]. Pilgrim is selected as the initial staging system toward [[Krypton]], with a better port than the discussed [[Luzon]] alternative"
+  },
+  {
     "id": "3:Port-Sainte-Jeanne-Downport",
     "campaignId": 3,
     "campaignName": "Sparks of the Past",
@@ -6900,6 +7471,12 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Pilgrim",
+      "Emile Voltron",
+      "GL15",
+      "Krypton",
       "Session 10 - Cleared for Shadow Work",
       "Leo Duprey",
       "Dr. Anaïs Bellanger",
@@ -6908,6 +7485,12 @@
       "Shadow Trader"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Pilgrim",
+      "Emile Voltron",
+      "GL15",
+      "Krypton",
       "Session 10 - Cleared for Shadow Work",
       "Leo Duprey",
       "Dr. Anaïs Bellanger",
@@ -6920,10 +7503,12 @@
       "Human-Form-Holographic-Projector",
       "Krypton",
       "Leo-Duprey",
-      "Shadow-Trader"
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Shadow-Trader",
+      "Transstar-Ghost-Ship-Fuel-Fraud"
     ],
     "keyLinks": [],
-    "excerpt": "# Presidential Investigation Mandate ## Agreement In [[Session 10 - Cleared for Shadow Work]], [[Leo Duprey]] accepts evidence from the Travellers and [[Dr. Anaïs Bellanger]], agrees to clear the crew's names, and recruits them for independent investigation beyond the ordinary SolSec/Social Solidari"
+    "excerpt": "# Presidential Investigation Mandate ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] Thirty days after the audience, the crew boards the [[Shadow Trader]], begins independent operations, and reaches [[Pilgrim]]. Paid mail/salvage work funds its travel. [[Emile Volt"
   },
   {
     "id": "3:Prime-Minister-Bombing",
@@ -8051,6 +8636,7 @@
       "Human-Form-Holographic-Projector",
       "Identity-Veils",
       "Inspector-Marc-Valois",
+      "Jardin",
       "Jardin-Navy",
       "Judith-Dumont-Carla",
       "Krypton",
@@ -8062,6 +8648,7 @@
       "Oduya",
       "Port-Sainte-Jeanne-Downport",
       "Presidential-Investigation-Mandate",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Shadow-Trader",
       "Social-Solidarity",
       "SolSec",
@@ -8081,6 +8668,184 @@
       "[[Oduya]]"
     ],
     "excerpt": "# Session 10 - Cleared for Shadow Work **Source:** `transcript_2026-12-01T19_13_29.238Z.json`. **Session identification:** The introduction briefly says Game 9, then explicitly identifies this as Session 10 and the transition to the next chapter. The opening recap describes [[Session 9 - The Doctor'"
+  },
+  {
+    "id": "3:Session-11-Salvage-in-the-Maelstrom",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Session-11-Salvage-in-the-Maelstrom",
+    "title": "Session 11 - Salvage in the Maelstrom",
+    "category": "game",
+    "summary": "Chapter 2 begins with a mail contract, a disastrous salvage approach, emergency hull repairs, and the rescue of a Transstar auditor carrying a decades-old fraud allegation.",
+    "tags": [
+      "game",
+      "session-11",
+      "chapter-2",
+      "salvage",
+      "transstar"
+    ],
+    "aliases": [
+      "Game 11",
+      "Chapter 2 Game 1",
+      "Salvage in the Maelstrom"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 10 - Cleared for Shadow Work",
+      "Jardin",
+      "Shadow Trader",
+      "Presidential Investigation Mandate",
+      "Oduya",
+      "Cass Pien (Kolb)",
+      "Varian Svazz (Allen)",
+      "Victor Mendes (Steinbach)",
+      "0-31 Saichi Maru (Annette)",
+      "Emma Colbert (Laura)",
+      "Zoy (Damon)",
+      "Dan Araujo (Josh)",
+      "Pilgrim",
+      "Krypton",
+      "Film",
+      "Edmund Price",
+      "Atlas",
+      "Umbrella Bird",
+      "Phantom Healing Centre",
+      "Emile Voltron",
+      "Twylo",
+      "Cass Pien (Kolb)",
+      "Varian Svazz (Allen)",
+      "Victor Mendes (Steinbach)",
+      "Emma Colbert (Laura)",
+      "Dan Araujo (Josh)",
+      "Zoy (Damon)",
+      "0-31 Saichi Maru (Annette)",
+      "Judith Dumont (Carla)",
+      "Ciernan Seanislav (Peter)",
+      "Edmund Price",
+      "Emile Voltron",
+      "Twylo",
+      "Jardin",
+      "Pilgrim",
+      "Film",
+      "Atlas",
+      "Transstar Ship Graveyard",
+      "Umbrella Bird",
+      "Alizarin",
+      "Luzon",
+      "Krypton",
+      "Twylo",
+      "Phantom Healing Centre",
+      "Transstar",
+      "SolSec",
+      "Social Solidarity",
+      "Transstar Ghost-Ship Fuel Fraud",
+      "Phantom Healing Centre",
+      "Shadow Trader",
+      "Oduya",
+      "Jardin-Onward Mail Contract"
+    ],
+    "playerLinks": [
+      "Session 10 - Cleared for Shadow Work",
+      "Jardin",
+      "Shadow Trader",
+      "Presidential Investigation Mandate",
+      "Oduya",
+      "Cass Pien (Kolb)",
+      "Varian Svazz (Allen)",
+      "Victor Mendes (Steinbach)",
+      "0-31 Saichi Maru (Annette)",
+      "Emma Colbert (Laura)",
+      "Zoy (Damon)",
+      "Dan Araujo (Josh)",
+      "Pilgrim",
+      "Krypton",
+      "Film",
+      "Edmund Price",
+      "Atlas",
+      "Umbrella Bird",
+      "Phantom Healing Centre",
+      "Emile Voltron",
+      "Twylo",
+      "Cass Pien (Kolb)",
+      "Varian Svazz (Allen)",
+      "Victor Mendes (Steinbach)",
+      "Emma Colbert (Laura)",
+      "Dan Araujo (Josh)",
+      "Zoy (Damon)",
+      "0-31 Saichi Maru (Annette)",
+      "Judith Dumont (Carla)",
+      "Ciernan Seanislav (Peter)",
+      "Edmund Price",
+      "Emile Voltron",
+      "Twylo",
+      "Jardin",
+      "Pilgrim",
+      "Film",
+      "Atlas",
+      "Transstar Ship Graveyard",
+      "Umbrella Bird",
+      "Alizarin",
+      "Luzon",
+      "Krypton",
+      "Twylo",
+      "Phantom Healing Centre",
+      "Transstar",
+      "SolSec",
+      "Social Solidarity",
+      "Transstar Ghost-Ship Fuel Fraud",
+      "Phantom Healing Centre",
+      "Shadow Trader",
+      "Oduya",
+      "Jardin-Onward Mail Contract"
+    ],
+    "backlinks": [
+      "0-31-Saichi-Maru-Annette",
+      "Alizarin",
+      "Atlas",
+      "Campaign",
+      "Campaign",
+      "Cass-Pien-Kolb",
+      "Ciernan-Seanislav-Peter",
+      "Ciernan-Seanislav-Peter",
+      "Dan-Araujo-Josh",
+      "Edmund-Price",
+      "Emile-Voltron",
+      "Emma-Colbert-Laura",
+      "Film",
+      "Jardin",
+      "Jardin-Onward-Mail-Contract",
+      "Judith-Dumont-Carla",
+      "Judith-Dumont-Carla",
+      "Krypton",
+      "Luzon",
+      "Oduya",
+      "Phantom-Healing-Centre",
+      "Pilgrim",
+      "Presidential-Investigation-Mandate",
+      "Shadow-Trader",
+      "Timeline",
+      "Transstar",
+      "Transstar-Ghost-Ship-Fuel-Fraud",
+      "Transstar-Ship-Graveyard",
+      "Twylo",
+      "Umbrella-Bird",
+      "Varian-Svazz-Allen",
+      "Victor-Mendes-Steinbach",
+      "Zoy-Damon"
+    ],
+    "keyLinks": [
+      "[[Shadow Trader]]",
+      "[[Pilgrim]]",
+      "[[Film]]",
+      "[[Edmund Price]]",
+      "[[Umbrella Bird]]",
+      "[[Emile Voltron]]",
+      "[[Transstar Ghost-Ship Fuel Fraud]]"
+    ],
+    "excerpt": "# Session 11 - Salvage in the Maelstrom **Source:** `transcript_2026-12-15T14_30_27.502Z.json`. Chapter 2, Game 11; play starts thirty days after [[Session 10 - Cleared for Shadow Work]]. No absolute in-world date is supplied. ## Synopsis The crew reunites at a naval shipyard on the far side of [[Ja"
   },
   {
     "id": "3:Session-2-Masks-and-Markers",
@@ -9416,40 +10181,78 @@
     "campaignId": 3,
     "campaignName": "Sparks of the Past",
     "slug": "Shadow-Trader",
-    "title": "Shadow Trader",
+    "title": "Moriarty's Maelstrom",
     "category": "vehicle",
-    "summary": "Jump-capable former Naval Intelligence vessel awarded for the crew's independent presidential investigation.",
+    "summary": "Former Naval Intelligence Shadow Trader, now the crew's Jump-2 home and investigative vessel.",
     "tags": [
       "vehicle",
       "session-10"
     ],
-    "aliases": [],
+    "aliases": [
+      "Shadow Trader",
+      "Moriartys Maelstrom",
+      "Raven"
+    ],
     "visibility": "players",
     "approvalStatus": "approved",
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Jardin",
+      "Oduya",
+      "Transstar Ship Graveyard",
+      "Edmund Price",
+      "Jardin-Onward Mail Contract",
+      "Emile Voltron",
+      "Pilgrim",
       "Session 10 - Cleared for Shadow Work",
       "Leo Duprey",
       "Presidential Investigation Mandate",
       "Oduya"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Jardin",
+      "Oduya",
+      "Transstar Ship Graveyard",
+      "Edmund Price",
+      "Jardin-Onward Mail Contract",
+      "Emile Voltron",
+      "Pilgrim",
       "Session 10 - Cleared for Shadow Work",
       "Leo Duprey",
       "Presidential Investigation Mandate",
       "Oduya"
     ],
     "backlinks": [
+      "0-31-Saichi-Maru-Annette",
       "Campaign",
+      "Campaign",
+      "Cass-Pien-Kolb",
+      "Edmund-Price",
+      "Emma-Colbert-Laura",
+      "Film",
+      "Jardin",
+      "Jardin-Onward-Mail-Contract",
+      "Krypton",
       "Leo-Duprey",
       "Oduya",
+      "Oduya",
+      "Pilgrim",
+      "Presidential-Investigation-Mandate",
       "Presidential-Investigation-Mandate",
       "Session-10-Cleared-for-Shadow-Work",
-      "Session-10-Cleared-for-Shadow-Work"
+      "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Timeline",
+      "Transstar-Ship-Graveyard",
+      "Varian-Svazz-Allen",
+      "Victor-Mendes-Steinbach"
     ],
     "keyLinks": [],
-    "excerpt": "# Shadow Trader ## Acquisition In [[Session 10 - Cleared for Shadow Work]], [[Leo Duprey]] agrees to provide this previous-generation Naval Intelligence ship for the crew's new [[Presidential Investigation Mandate]]. The public account will describe an auction purchase funded by compensation for fal"
+    "excerpt": "# Moriarty's Maelstrom ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] Thirty days after the award, the crew boards at a naval yard on [[Jardin]]. [[Oduya|Two-Ton Tony]] is already secured in the cargo bay. The operational ship actor is **Moriarty's Maelstrom**; it"
   },
   {
     "id": "3:Sister-Celeste-Moreau",
@@ -9624,6 +10427,7 @@
       "Sabine-Delaroy",
       "Session-1-Official-Business",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
       "Session-6-Ghosts-in-the-Bloodline",
@@ -9731,6 +10535,7 @@
       "Sarah-Chen",
       "Sarah-Chen",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
@@ -9912,6 +10717,7 @@
     "backlinks": [
       "0-31-Saichi-Maru-Annette",
       "0-31-Saichi-Maru-Annette",
+      "0-31-Saichi-Maru-Annette",
       "Anita-Singh",
       "Aquatic-Salvage-Project",
       "Aquatic-Salvage-Project",
@@ -9930,6 +10736,7 @@
       "Crew-of-TSS-Profondeur",
       "Dan-Araujo-Josh",
       "Dolphin-Extremists",
+      "Emile-Voltron",
       "Emma-Colbert-Laura",
       "Emma-Colbert-Laura",
       "Emma-Colbert-Laura",
@@ -9938,9 +10745,12 @@
       "Etienne-Valcourt",
       "Judith-Dumont-Carla",
       "Oduya",
+      "Oduya",
       "Sergey-Sun",
       "Session-1-Official-Business",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-5-The-Oduya",
       "Session-5-The-Oduya",
       "Session-5-The-Oduya",
@@ -9953,6 +10763,7 @@
       "Session-7-Echoes-Beneath-the-Sea",
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-9-The-Doctors-Bargain",
+      "Shadow-Trader",
       "Shadow-Trader",
       "Sunken-Ship-Boat",
       "Sunken-Ship-Boat",
@@ -9969,7 +10780,10 @@
       "Timeline",
       "Transponder-Swap-Box",
       "Transstar",
+      "Transstar-Ship-Graveyard",
+      "Umbrella-Bird",
       "Undersea-Extremists",
+      "Varian-Svazz-Allen",
       "Varian-Svazz-Allen",
       "Varian-Svazz-Allen",
       "Victor-Mendes-Steinbach",
@@ -10140,6 +10954,12 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Pilgrim",
+      "Edmund Price",
+      "Emile Voltron",
+      "Transstar Ghost-Ship Fuel Fraud",
       "Hall des Futurs Choisis",
       "Alain Mercier",
       "Elena Verona",
@@ -10212,6 +11032,12 @@
       "Prime Minister Bombing"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Pilgrim",
+      "Edmund Price",
+      "Emile Voltron",
+      "Transstar Ghost-Ship Fuel Fraud",
       "Hall des Futurs Choisis",
       "Alain Mercier",
       "Elena Verona",
@@ -10288,7 +11114,7 @@
       "[[Session 1 - Official Business]]",
       "[[Session 2 - Masks and Markers]]"
     ],
-    "excerpt": "# Timeline ## 143-1105 - Official Business ### Summons to the Hall The player characters are summoned to the [[Hall des Futurs Choisis]] in Nouvelle Sainte-Jeanne for official genetic, military, financial, or AI-status review. Their military IDs allow many of them to enter armed, but the grouping is"
+    "excerpt": "# Timeline ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] Chapter 2 opens thirty days after the Game 10 audience; no absolute calendar date is supplied. The crew boards [[Shadow Trader|Moriarty's Maelstrom]], jumps to [[Pilgrim]], survives severe salvage collision"
   },
   {
     "id": "3:Transponder-Swap-Box",
@@ -10375,6 +11201,13 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Transstar Ship Graveyard",
+      "Atlas",
+      "Pilgrim",
+      "Emile Voltron",
+      "Umbrella Bird",
+      "Transstar Ghost-Ship Fuel Fraud",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 7 - Echoes Beneath the Sea",
@@ -10407,6 +11240,13 @@
       "Oduya"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Transstar Ship Graveyard",
+      "Atlas",
+      "Pilgrim",
+      "Emile Voltron",
+      "Umbrella Bird",
+      "Transstar Ghost-Ship Fuel Fraud",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 7 - Echoes Beneath the Sea",
@@ -10468,6 +11308,7 @@
       "Sarah-Chen",
       "Sarah-Chen",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-4-Into-the-Hadal-Deep",
       "Session-5-The-Oduya",
       "Session-6-Ghosts-in-the-Bloodline",
@@ -10478,13 +11319,15 @@
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-9-The-Doctors-Bargain",
       "TSS-Profondeur",
+      "Transstar-Ghost-Ship-Fuel-Fraud",
       "Transstar-Peacekeepers",
+      "Transstar-Ship-Graveyard",
       "Undersea-Extremists",
       "Varian-Svazz-Allen"
     ],
     "keyLinks": [],
     "cover": "wiki/media/Transstar-Logo.png",
-    "excerpt": "# Transstar ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] The crew uses retained uniforms and badges for one last corporate-access ruse, takes a vehicle, and conceals it near the palace. It does not formally resume employment. Duprey later agrees to notify Transsta"
+    "excerpt": "# Transstar ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] The crew visits a seven-ship [[Transstar Ship Graveyard]] near [[Atlas]] in [[Pilgrim]] and rescues corporate auditor [[Emile Voltron]] from [[Umbrella Bird]]. He alleges [[Transstar Ghost-Ship Fuel Fraud]"
   },
   {
     "id": "3:Transstar-Employment-Contract",
@@ -10545,6 +11388,53 @@
       "[[Claire Bouchard]]"
     ],
     "excerpt": "# Transstar Employment Contract ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] The Game 9 resignation stands. Retained uniforms/badges are used as cover, not a new contract. Duprey agrees to tell Transstar the crew is serving Naval Intelligence and request return of"
+  },
+  {
+    "id": "3:Transstar-Ghost-Ship-Fuel-Fraud",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Transstar-Ghost-Ship-Fuel-Fraud",
+    "title": "Transstar Ghost-Ship Fuel Fraud",
+    "category": "lore",
+    "summary": "Emile Voltron's allegation that destroyed vessels continued drawing fuel allocations billed to the Solomani state.",
+    "tags": [
+      "lore",
+      "clue",
+      "session-11",
+      "transstar"
+    ],
+    "aliases": [
+      "Ghost-Ship Fuel Scheme"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Emile Voltron",
+      "Transstar",
+      "Transstar Ship Graveyard",
+      "Presidential Investigation Mandate",
+      "GL15"
+    ],
+    "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Emile Voltron",
+      "Transstar",
+      "Transstar Ship Graveyard",
+      "Presidential Investigation Mandate",
+      "GL15"
+    ],
+    "backlinks": [
+      "Campaign",
+      "Emile-Voltron",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Timeline",
+      "Transstar"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Transstar Ghost-Ship Fuel Fraud ## Witness Account After his rescue in [[Session 11 - Salvage in the Maelstrom]], [[Emile Voltron]] says he discovered altered regional [[Transstar]] shipping records. Vessels marked scrapped or destroyed still received fuel allotments charged to the Solomani state."
   },
   {
     "id": "3:Transstar-Peacekeepers",
@@ -10671,6 +11561,168 @@
     "keyLinks": [],
     "parent": "Jardin",
     "excerpt": "# Transstar Sector Exchange *Secteur d'Échange Transstar* *\"The Market Never Sleeps.\"* **Location:** Grand Axis District, Nouvelle Sainte-Jeanne, Jardin **Type:** Special Economic Zone **Administrative Authority:** Transstar Economic Directorate **Status:** Semi-Autonomous Economic District **Popula"
+  },
+  {
+    "id": "3:Transstar-Ship-Graveyard",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Transstar-Ship-Graveyard",
+    "title": "Transstar Ship Graveyard",
+    "category": "location",
+    "summary": "Seven destroyed cargo ships near Atlas, visited for a hazardous partial salvage and a low-berth rescue.",
+    "tags": [
+      "location",
+      "session-11",
+      "salvage",
+      "transstar"
+    ],
+    "aliases": [
+      "Atlas Wreck Field"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Edmund Price",
+      "Atlas",
+      "Pilgrim",
+      "Transstar",
+      "Shadow Trader",
+      "0-31 Saichi Maru (Annette)",
+      "Oduya",
+      "Umbrella Bird",
+      "Emile Voltron"
+    ],
+    "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Edmund Price",
+      "Atlas",
+      "Pilgrim",
+      "Transstar",
+      "Shadow Trader",
+      "0-31 Saichi Maru (Annette)",
+      "Oduya",
+      "Umbrella Bird",
+      "Emile Voltron"
+    ],
+    "backlinks": [
+      "Atlas",
+      "Edmund-Price",
+      "Emile-Voltron",
+      "Pilgrim",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Shadow-Trader",
+      "Transstar",
+      "Transstar-Ghost-Ship-Fuel-Fraud",
+      "Umbrella-Bird"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Transstar Ship Graveyard ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] [[Edmund Price]] supplies coordinates to a distant wreck cluster near [[Atlas]] in [[Pilgrim]]. The GM describes seven [[Transstar]] ships destroyed when an antimatter missile detonated duri"
+  },
+  {
+    "id": "3:Twylo",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Twylo",
+    "title": "Twylo",
+    "category": "location",
+    "summary": "Reported home of rescued auditor Emile Voltron's adult daughter.",
+    "tags": [
+      "location",
+      "session-11"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Emile Voltron",
+      "Alizarin",
+      "Krypton"
+    ],
+    "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Emile Voltron",
+      "Alizarin",
+      "Krypton"
+    ],
+    "backlinks": [
+      "Alizarin",
+      "Emile-Voltron",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Twylo In [[Session 11 - Salvage in the Maelstrom]], [[Emile Voltron]] learns his daughter, now 51, is on Twylo. His wife remarried and later died during his 22-year absence. He considers arranging passage to his daughter while traveling with the crew toward [[Alizarin]] and [[Krypton]]. The GM say"
+  },
+  {
+    "id": "3:Umbrella-Bird",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Umbrella-Bird",
+    "title": "Umbrella Bird",
+    "category": "vehicle",
+    "summary": "Wrecked Transstar transport boarded for salvage and containing Emile Voltron's surviving low berth.",
+    "tags": [
+      "vehicle",
+      "session-11",
+      "wreck",
+      "transstar"
+    ],
+    "aliases": [
+      "Umbrellabird"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Varian Svazz (Allen)",
+      "Oduya",
+      "Transstar Ship Graveyard",
+      "0-31 Saichi Maru (Annette)",
+      "Cass Pien (Kolb)",
+      "Edmund Price",
+      "Dan Araujo (Josh)",
+      "Zoy (Damon)",
+      "Phantom Healing Centre",
+      "Emile Voltron"
+    ],
+    "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Varian Svazz (Allen)",
+      "Oduya",
+      "Transstar Ship Graveyard",
+      "0-31 Saichi Maru (Annette)",
+      "Cass Pien (Kolb)",
+      "Edmund Price",
+      "Dan Araujo (Josh)",
+      "Zoy (Damon)",
+      "Phantom Healing Centre",
+      "Emile Voltron"
+    ],
+    "backlinks": [
+      "0-31-Saichi-Maru-Annette",
+      "Campaign",
+      "Cass-Pien-Kolb",
+      "Edmund-Price",
+      "Emile-Voltron",
+      "Oduya",
+      "Phantom-Healing-Centre",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Transstar",
+      "Transstar-Ship-Graveyard",
+      "Zoy-Damon"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Umbrella Bird In [[Session 11 - Salvage in the Maelstrom]], [[Varian Svazz (Allen)]] flies [[Oduya|Two-Ton Tony]] to this wreck in the [[Transstar Ship Graveyard]]. [[0-31 Saichi Maru (Annette)]] anchors the boarding party magnetically while the others move through its airless interior. [[Cass Pie"
   },
   {
     "id": "3:Undersea-Base-Elyon",
@@ -10886,6 +11938,9 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Oduya",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 8 - The Price of Clearing Your Name",
@@ -10905,6 +11960,9 @@
       "0-31 Saichi Maru (Annette)"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
+      "Oduya",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 8 - The Price of Clearing Your Name",
@@ -10933,6 +11991,8 @@
       "Session-10-Cleared-for-Shadow-Work",
       "Session-10-Cleared-for-Shadow-Work",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
@@ -10946,11 +12006,12 @@
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-9-The-Doctors-Bargain",
+      "Umbrella-Bird",
       "Victor-Mendes-Steinbach",
       "Zoy-Damon"
     ],
     "keyLinks": [],
-    "excerpt": "# Varian Svazz (Allen) ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] - Makes the strong power assessment with Cass's leadership, then acts as the advised principal mechanic in the combined EVA repair. - Participates in the exoneration/service agreement and celebrat"
+    "excerpt": "# Varian Svazz (Allen) ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] - Registers as pilot of [[Shadow Trader|Moriarty's Maelstrom]], flies a clean Jardin departure, and succeeds at the fast slingshot approach to the salvage field. - Two failed wreck-field maneuve"
   },
   {
     "id": "3:Victor-Mendes-Steinbach",
@@ -10969,6 +12030,8 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 8 - The Price of Clearing Your Name",
@@ -10996,6 +12059,8 @@
       "SolSec"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Shadow Trader",
       "Session 10 - Cleared for Shadow Work",
       "Session 9 - The Doctor's Bargain",
       "Session 8 - The Price of Clearing Your Name",
@@ -11037,6 +12102,8 @@
       "Session-10-Cleared-for-Shadow-Work",
       "Session-10-Cleared-for-Shadow-Work",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
       "Session-3-Transstar-Day",
@@ -11056,7 +12123,7 @@
       "Varian-Svazz-Allen"
     ],
     "keyLinks": [],
-    "excerpt": "# Victor Mendes (Steinbach) ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] - Proposes the outside-tank filtering plan, supports Dan's M-drive check through leadership, and joins the successful collective repair. - Suggests changing the ship identity and considers wa"
+    "excerpt": "# Victor Mendes (Steinbach) ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] - Registers as astronavigator and performs the Pilgrim arrival sensor sweep; Dan's astrogation roll is the one actually used on departure. - Suffers severe acceleration sickness, vomiting a"
   },
   {
     "id": "3:Zoy-Damon",
@@ -11075,6 +12142,9 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Umbrella Bird",
+      "Emile Voltron",
       "Session 10 - Cleared for Shadow Work",
       "Human-Form Holographic Projector",
       "Session 9 - The Doctor's Bargain",
@@ -11102,6 +12172,9 @@
       "Providence"
     ],
     "playerLinks": [
+      "Session 11 - Salvage in the Maelstrom",
+      "Umbrella Bird",
+      "Emile Voltron",
       "Session 10 - Cleared for Shadow Work",
       "Human-Form Holographic Projector",
       "Session 9 - The Doctor's Bargain",
@@ -11131,12 +12204,15 @@
     "backlinks": [
       "Campaign",
       "Cass-Pien-Kolb",
+      "Emile-Voltron",
       "False-News-Broadcast",
       "Mercier-Frame-Up",
       "Session-1-Official-Business",
       "Session-1-Official-Business",
       "Session-10-Cleared-for-Shadow-Work",
       "Session-10-Cleared-for-Shadow-Work",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
@@ -11151,10 +12227,11 @@
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-9-The-Doctors-Bargain",
       "Session-9-The-Doctors-Bargain",
-      "Timeline"
+      "Timeline",
+      "Umbrella-Bird"
     ],
     "keyLinks": [],
-    "excerpt": "# Zoy (Damon) ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] - Provides exceptional spaceworking guidance in the external repair sequence. - Supports retaining SolSec cover on approach and is identified by the GM as the successful driver of the borrowed/stolen Trans"
+    "excerpt": "# Zoy (Damon) ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] - Registers as mechanic and discusses being chief mechanic while Dan handles engineering/jump-drive duties. - Suffers disabling dizziness during the high-G approach; later helps revive Victor with medica"
   },
   {
     "id": "3:media:wiki/media/Alain-Mercier-Hall-of-Genetics-News.png",
