@@ -2,7 +2,7 @@
 category: vehicle
 type: vehicle
 name: "Moriarty's Maelstrom"
-summary: "Former Naval Intelligence Shadow Trader, now the crew's Jump-2 home and investigative vessel."
+summary: "Moriarty's Maelstrom, the crew's former Naval Intelligence Jump-2 home and investigative vessel."
 tags: [vehicle, session-10]
 visibility: players
 approvalStatus: approved
@@ -39,7 +39,7 @@ The outstanding [[Jardin-Onward Mail Contract]] occupies five tons and promises 
 
 In [[Session 10 - Cleared for Shadow Work]], [[Leo Duprey]] agrees to provide this previous-generation Naval Intelligence ship for the crew's new [[Presidential Investigation Mandate]]. The public account will describe an auction purchase funded by compensation for false arrest and reputational harm. It is not a new Cr100 million cash payment to spend freely.
 
-The group accepts the offer. Around a month of preparation on Jardin follows before the next chapter; the ship is not boarded or flown on screen during Game 10. Shadow Trader is the presented ship/model label. No distinct personal name is chosen at that audience; see the Game 11 update above for the operational name.
+The group accepts the offer. Around a month of preparation on Jardin follows before the next chapter; the ship is not boarded or flown on screen during Game 10. It is now known as **Moriarty's Maelstrom**. See the Game 11 update above for its first boarding and operational details.
 
 ## Established Capabilities
 

@@ -15,6 +15,6 @@ lastEditedBy: Codex
 
 [[Session 11 - Salvage in the Maelstrom]] identifies Film as the port destination within [[Pilgrim]], not a second interstellar jump. The approach from the arrival area is estimated at eight to ten hours before the [[Edmund Price]] detour. The party favors its Class B port and services over other stops.
 
-Price's yard repairs the [[Shadow Trader]]. The local medical group successfully stabilizes [[Emile Voltron]] and allows him to speak after time in a recovery tank. A level-1 Admin wafer is available locally; the proposed level-2 version is not. About Cr1,000 is suggested for the level-1 chip, pending checking, but no purchase is confirmed.
+Price's yard repairs the [[Moriarty's Maelstrom]]. The local medical group successfully stabilizes [[Emile Voltron]] and allows him to speak after time in a recovery tank. A level-1 Admin wafer is available locally; the proposed level-2 version is not. About Cr1,000 is suggested for the level-1 chip, pending checking, but no purchase is confirmed.
 
 **Spelling:** Film is a provisional transcript rendering; verify against the GM's planetary list before renaming. Do not confuse the system name Pilgrim with this port world.

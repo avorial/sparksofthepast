@@ -13,7 +13,7 @@ lastEditedBy: Codex
 
 # Jardin-Onward Mail Contract
 
-In [[Session 11 - Salvage in the Maelstrom]], a mail-search total of 13 yields a consignment loaded aboard the [[Shadow Trader]] before leaving [[Jardin]]. The GM explicitly corrects the size to **five tons** and fee to **Cr250,000**, payable for transport with a **one-month deadline**.
+In [[Session 11 - Salvage in the Maelstrom]], a mail-search total of 13 yields a consignment loaded aboard the [[Moriarty's Maelstrom]] before leaving [[Jardin]]. The GM explicitly corrects the size to **five tons** and fee to **Cr250,000**, payable for transport with a **one-month deadline**.
 
 The destination is initially pronounced/transcribed as Alcazar/Alizarin, consistent with the proposed onward route through [[Pilgrim]] toward [[Krypton]]. Later dialogue calls it [[Luzon]], so the actual booking must be checked against GM notes before recording delivery. This page does not invent a second contract or claim both destinations are owed.
 

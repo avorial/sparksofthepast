@@ -31,13 +31,13 @@ lastEditedBy: Codex
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-[[Oduya|Two-Ton Tony]] begins the chapter secured in [[Shadow Trader|Moriarty's Maelstrom]]'s cargo bay. It is the same Oduya/Volante ship-boat, not a new craft. After the main ship is damaged, Varian flies it along Saichi's route to [[Umbrella Bird]] and back, carrying the boarding team, salvage, and [[Emile Voltron]]'s powered low berth. No separate boat damage, sale, or new jump capability is recorded.
+[[Oduya|Two-Ton Tony]] begins the chapter secured in [[Moriarty's Maelstrom]]'s cargo bay. It is the same Oduya/Volante ship-boat, not a new craft. After the main ship is damaged, Varian flies it along Saichi's route to [[Umbrella Bird]] and back, carrying the boarding team, salvage, and [[Emile Voltron]]'s powered low berth. No separate boat damage, sale, or new jump capability is recorded.
 
 ## Session 10 - Cleared for Shadow Work
 
 [[Session 10 - Cleared for Shadow Work]]
 
-During the return to Jardin, contaminated near-empty fuel causes violent shaking. The crew completes an eleven-success EVA purge, seals and reinstalls the tank, and resumes normal running without identifying the contamination's cause. It then hides a transponder change among four Transstar ships and emerges as the hauler Two-Ton Tony. The craft lands on fumes at the civilian downport, orders fuel, and receives a Cr600/day storage quote. It remains owned by the party, and the new [[Shadow Trader]] can carry it. No sale, crash, or installation of a jump drive is played.
+During the return to Jardin, contaminated near-empty fuel causes violent shaking. The crew completes an eleven-success EVA purge, seals and reinstalls the tank, and resumes normal running without identifying the contamination's cause. It then hides a transponder change among four Transstar ships and emerges as the hauler Two-Ton Tony. The craft lands on fumes at the civilian downport, orders fuel, and receives a Cr600/day storage quote. It remains owned by the party, and the new [[Moriarty's Maelstrom]] can carry it. No sale, crash, or installation of a jump drive is played.
 
 ## Session 9 - The Doctor's Bargain
 

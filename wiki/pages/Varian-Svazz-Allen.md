@@ -19,7 +19,7 @@ lastEditedBy: patricthomas via GM review
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-- Registers as pilot of [[Shadow Trader|Moriarty's Maelstrom]], flies a clean Jardin departure, and succeeds at the fast slingshot approach to the salvage field.
+- Registers as pilot of [[Moriarty's Maelstrom]], flies a clean Jardin departure, and succeeds at the fast slingshot approach to the salvage field.
 - Two failed wreck-field maneuvers cause collisions, 39 Hull damage, decompression, and loss of artificial gravity; the crew survives.
 - Suits up, joins the coordinated hull repairs, and subsequently pilots [[Oduya|Two-Ton Tony]] safely along Saichi's boarding route and back.
 - Successfully pilots the main ship out of the debris after the partial salvage.
@@ -30,7 +30,7 @@ lastEditedBy: patricthomas via GM review
 [[Session 10 - Cleared for Shadow Work]]
 
 - Makes the strong power assessment with Cass's leadership, then acts as the advised principal mechanic in the combined EVA repair.
-- Participates in the exoneration/service agreement and celebrates the new Shadow Trader.
+- Participates in the exoneration/service agreement and celebrates the acquisition of [[Moriarty's Maelstrom]].
 - Receives a shotgun built as a playable guitar. Its shape does not create a separate full axe profile; improvised club use remains possible.
 - No automatic mechanic skill increase or jump undertaken in the new ship is recorded.
 

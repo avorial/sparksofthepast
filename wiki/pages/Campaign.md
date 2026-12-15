@@ -34,13 +34,13 @@ lastEditedBy: Codex
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-Chapter 2 begins thirty days after the presidential audience. In [[Session 11 - Salvage in the Maelstrom]], the crew boards [[Shadow Trader|Moriarty's Maelstrom]], accepts an outstanding [[Jardin-Onward Mail Contract]], and jumps to [[Pilgrim]]. A salvage job for [[Edmund Price]] nearly destroys the new ship, but emergency teamwork and a yard repair restore Hull 80 and improved stealth. Separate salvage sells for Cr600,000. [[Emile Voltron]] is rescued from [[Umbrella Bird]] after 22 years in stasis and brings a [[Transstar Ghost-Ship Fuel Fraud|fuel-fraud allegation]]. He accompanies the party voluntarily; Krypton and the onward mail delivery remain ahead.
+Chapter 2 begins thirty days after the presidential audience. In [[Session 11 - Salvage in the Maelstrom]], the crew boards [[Moriarty's Maelstrom]], accepts an outstanding [[Jardin-Onward Mail Contract]], and jumps to [[Pilgrim]]. A salvage job for [[Edmund Price]] nearly destroys the new ship, but emergency teamwork and a yard repair restore Hull 80 and improved stealth. Separate salvage sells for Cr600,000. [[Emile Voltron]] is rescued from [[Umbrella Bird]] after 22 years in stasis and brings a [[Transstar Ghost-Ship Fuel Fraud|fuel-fraud allegation]]. He accompanies the party voluntarily; Krypton and the onward mail delivery remain ahead.
 
 ## Session 10 - Cleared for Shadow Work
 
 [[Session 10 - Cleared for Shadow Work]]
 
-The opening chapter ends with [[Session 10 - Cleared for Shadow Work]]. The crew repairs contaminated fuel, evades a naval debrief using the Two-Ton Tony identity, and reaches [[Leo Duprey]] with Bellanger and the vault evidence. Duprey agrees to public exoneration under secrecy and independent service. He provisions a [[Shadow Trader]] and a [[Presidential Investigation Mandate]] to investigate [[Krypton]], [[GL15]]/G17, and the unidentified luxury cruiser. Roughly one month of preparation on Jardin is next; no interstellar departure has yet occurred.
+The opening chapter ends with [[Session 10 - Cleared for Shadow Work]]. The crew repairs contaminated fuel, evades a naval debrief using the Two-Ton Tony identity, and reaches [[Leo Duprey]] with Bellanger and the vault evidence. Duprey agrees to public exoneration under secrecy and independent service. He provisions [[Moriarty's Maelstrom]] and a [[Presidential Investigation Mandate]] to investigate [[Krypton]], [[GL15]]/G17, and the unidentified luxury cruiser. Roughly one month of preparation on Jardin is next; no interstellar departure has yet occurred.
 
 ## Session 9 - The Doctor's Bargain
 

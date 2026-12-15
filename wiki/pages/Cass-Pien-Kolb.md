@@ -19,7 +19,7 @@ lastEditedBy: patricthomas
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-- Receives unanimous crew approval as captain of [[Shadow Trader|Moriarty's Maelstrom]].
+- Receives unanimous crew approval as captain of [[Moriarty's Maelstrom]].
 - Approves Price's salvage detour, uses Belter experience, and provides leadership for critical crew actions.
 - Helps the incapacitated Dan into a vacc suit before decompression finishes.
 - Boards [[Umbrella Bird]] with Saichi and retrieves the coded captain's box and contracted salvage.

@@ -15,7 +15,7 @@ visibility: players
 approvalStatus: approved
 knownToPlayers: true
 keyLinks:
-  - "[[Shadow Trader]]"
+  - "[[Moriarty's Maelstrom]]"
   - "[[Pilgrim]]"
   - "[[Film]]"
   - "[[Edmund Price]]"
@@ -35,7 +35,7 @@ lastEditedBy: GM review via MCP
 
 ## Synopsis
 
-The crew reunites at a naval shipyard on the far side of [[Jardin]], carrying its belongings and preparing to live aboard its new [[Shadow Trader]] full-time. The government-backed [[Presidential Investigation Mandate]] remains the larger purpose: investigate the mysterious crystals and related activity in northern Solomani space, with possible travel into the Imperium. The ship is mortgage-free, but the Travellers must still meet its operating costs. Their old ship-boat, [[Oduya|Two-Ton Tony]], is already secured in the cargo bay.
+The crew reunites at a naval shipyard on the far side of [[Jardin]], carrying its belongings and preparing to live aboard its new [[Moriarty's Maelstrom]] full-time. The government-backed [[Presidential Investigation Mandate]] remains the larger purpose: investigate the mysterious crystals and related activity in northern Solomani space, with possible travel into the Imperium. The ship is mortgage-free, but the Travellers must still meet its operating costs. Their old ship-boat, [[Oduya|Two-Ton Tony]], is already secured in the cargo bay.
 
 The ship's computer registers the crew, and everyone agrees that [[Cass Pien (Kolb)]] will be captain. [[Varian Svazz (Allen)]] registers as pilot, [[Victor Mendes (Steinbach)]] as astronavigator, [[0-31 Saichi Maru (Annette)]] as gunner, [[Emma Colbert (Laura)]] for electronics, and [[Zoy (Damon)]] as mechanic. [[Dan Araujo (Josh)]] initially offers the joking title "general"; later discussion settles toward Dan handling engineering/jump-drive duties and Zoy being chief mechanic, with overlap and backup roles still welcome. Saichi is an especially useful watchkeeper despite having no installed ship weapon to operate.
 
@@ -154,7 +154,7 @@ Emile's return notice is only Cr50,000; the crew does not collect it or hand him
 ## Loot and Assets
 | Asset | End-of-game status |
 | --- | --- |
-| Moriarty's Maelstrom / [[Shadow Trader]] | Hull 80 restored; improved stealth repaired; bunk beds and coffee maker installed; still unarmed. |
+| [[Moriarty's Maelstrom]] | Hull 80 restored; improved stealth repaired; bunk beds and coffee maker installed; still unarmed. |
 | [[Oduya|Two-Ton Tony]] | Carried the boarding party, salvage, and rescue pod; no separate damage recorded. |
 | Contract salvage | Partial recovery traded for repairs, in place of Cr500,000 cash. |
 | Terran antiques + jump-drive components | Sold for Cr600,000 combined; not a second sale of the contracted captain's box. |

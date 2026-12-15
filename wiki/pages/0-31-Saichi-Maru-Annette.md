@@ -21,7 +21,7 @@ lastEditedBy: patricthomas
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-- Registers as gunner of [[Shadow Trader|Moriarty's Maelstrom]], which currently has no installed weapons; her sleepless watch/security role remains useful.
+- Registers as gunner of [[Moriarty's Maelstrom]], which currently has no installed weapons; her sleepless watch/security role remains useful.
 - Uses Recon with a boon after the sensor survey to identify a safe boarding route through the wreck field.
 - Guides Varian's successful [[Oduya|Two-Ton Tony]] approach to [[Umbrella Bird]].
 - Anchors the away team magnetically in the wreck and joins Cass in retrieving the captain's box.

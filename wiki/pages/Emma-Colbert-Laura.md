@@ -19,7 +19,7 @@ lastEditedBy: patricthomas
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-- Registers for electronics and learns the communications/console layout of [[Shadow Trader|Moriarty's Maelstrom]].
+- Registers for electronics and learns the communications/console layout of [[Moriarty's Maelstrom]].
 - Her naval/social contribution helps secure the five-ton [[Jardin-Onward Mail Contract]]; its Cr250,000 payment remains conditional on delivery.
 - Answers [[Edmund Price]]'s hail and obtains the salvage request with Cass's approval.
 - Scans the wrecks for radiation, then maps their motion for Saichi's route planning.

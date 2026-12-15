@@ -4,7 +4,7 @@ type: game
 name: Session 10 - Cleared for Shadow Work
 summary: The crew repairs its failing ship, evades a naval summons, reaches
   Jardin's president, and exchanges secrecy and independent service for
-  exoneration and a stealth-capable Shadow Trader.
+  exoneration and a stealth-capable Moriarty's Maelstrom.
 tags:
   - game
   - session-10
@@ -16,7 +16,7 @@ approvalStatus: approved
 knownToPlayers: true
 keyLinks:
   - "[[Leo Duprey]]"
-  - "[[Shadow Trader]]"
+  - "[[Moriarty's Maelstrom]]"
   - "[[Presidential Investigation Mandate]]"
   - "[[Krypton]]"
   - "[[GL15]]"
@@ -56,7 +56,7 @@ The crew lays out its findings. Bellanger offers decrypted files to authenticate
 
 Clearing their names also becomes an offer of employment on a much longer leash. Duprey wants a small independent investigative team because he distrusts the competing interests of both SolSec and Social Solidarity. He asks them to investigate [[Krypton]], determine whether its GL15 operations serve a faction, establish whether the shortage reflects theft or genuine depletion, and advise him whether to preserve, develop, or destroy the remaining supply. He suspects an unidentified luxury cruiser may have caused the material to appear, and wants its route followed toward Imperial space if necessary. These are hypotheses and objectives, not discoveries already proved by the party.
 
-The group accepts. Duprey arranges a jump-capable [[Shadow Trader]], nominally purchased at auction with compensation for the crew's false arrest and reputational harm. The vessel has 61 tons of cargo space, can carry their existing ship-boat, and offers improved stealth and a special arrival-side stealth-jump chance, but no installed ship weapons. He permits commercial work as cover and funding, offers emergency Naval Intelligence identities, and allows extended operations without constant reports. The crew is to have roughly a month on Jardin to prepare before the Krypton mission.
+The group accepts. Duprey arranges the jump-capable vessel [[Moriarty's Maelstrom]], nominally purchased at auction with compensation for the crew's false arrest and reputational harm. The vessel has 61 tons of cargo space, can carry their existing ship-boat, and offers improved stealth and a special arrival-side stealth-jump chance, but no installed ship weapons. He permits commercial work as cover and funding, offers emergency Naval Intelligence identities, and allows extended operations without constant reports. The crew is to have roughly a month on Jardin to prepare before the Krypton mission.
 
 The chapter closes with requested equipment and upgrades: a wafer jack for Cass, a shotgun guitar for Varian, a human-form holographic disguise for Zoy, a grenade-launcher drone arrangement for Dan, boarding suits discussed at Protection 16 for Victor and Emma, and Computers 3 for Saichi. Ten replacement identity veils are offered to the group. Attribute increases, battle dress, and a disguise-making machine are not granted. These are chapter-end awards whose Foundry implementation and detailed drone/ship sheets remain follow-up work; no departure for Krypton or actual jump takes place during this recording.
 
@@ -156,7 +156,7 @@ The genetic-purity rhetoric is the government's in-world ideology. Statements ab
 
 ### Ship, Cover, and Resources (01:39-01:55)
 
-- Duprey offers a [[Shadow Trader]], a previous-generation Naval Intelligence vessel, without a mortgage. The discussed approximate value is Cr100 million; no cash payment of that amount is handed to the crew.
+- Duprey offers [[Moriarty's Maelstrom]], a previous-generation Naval Intelligence vessel, without a mortgage. The discussed approximate value is Cr100 million; no cash payment of that amount is handed to the crew.
 - Its public acquisition story is an auction purchase financed by compensation for false arrest and damage to the crew's reputation. References to detention/torture belong to that explanation, not new played injuries.
 - The vessel has **61 displacement tons of cargo space**. The GM says their existing ship-boat can fit; its exact measured tonnage and the final loading arrangement are not supplied.
 - It is **unarmed** as presented. Modifications could add weapons later but have not been installed in this session.
@@ -217,7 +217,7 @@ The genetic-purity rhetoric is the government's in-world ideology. Statements ab
 6. Bellanger and the vault evidence authenticate the crew's conspiracy account.
 7. Duprey agrees to exoneration conditioned on secrecy and authorized future investigation.
 8. The crew accepts a long-leash mandate to investigate Krypton and the unidentified cruiser.
-9. A Shadow Trader, emergency credentials, mail support, and equipment awards open the next chapter.
+9. Moriarty's Maelstrom, emergency credentials, mail support, and equipment awards open the next chapter.
 
 ## Key NPCs
 
@@ -240,7 +240,7 @@ The genetic-purity rhetoric is the government's in-world ideology. Statements ab
 ## Loot, Status, and Assets
 
 - Accepted presidential exoneration settlement and planned public rehabilitation, under a secrecy/service obligation.
-- Shadow Trader provisioning without a mortgage, with 61 tons cargo capacity and the stated stealth features.
+- Moriarty's Maelstrom provisioning without a mortgage, with 61 tons cargo capacity and the stated stealth features.
 - Continued ownership of the ship-boat; Two-Ton Tony is an added known cover identity.
 - Emergency Naval Intelligence identities and one automatic mail-contract success per month.
 - Chapter-end equipment and Saichi's Computers 3 upgrade, as listed above.
@@ -257,4 +257,4 @@ The genetic-purity rhetoric is the government's in-world ideology. Statements ab
 - Is Krypton's shortage natural, engineered, or the result of diversion?
 - What did the luxury cruiser do, and where can it be encountered along its Solomani-to-Core circuit?
 - Will the crew's withheld dossiers and previous disclosure arrangements become liabilities?
-- What are the complete Shadow Trader specifications, final drone statistics, and individual downtime choices?
+- What are the complete Moriarty's Maelstrom specifications, final drone statistics, and individual downtime choices?

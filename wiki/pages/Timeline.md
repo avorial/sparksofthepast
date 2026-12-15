@@ -24,7 +24,7 @@ eventDate: ""
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-Chapter 2 opens thirty days after the Game 10 audience; no absolute calendar date is supplied. The crew boards [[Shadow Trader|Moriarty's Maelstrom]], jumps to [[Pilgrim]], survives severe salvage collisions, restores its ship at [[Edmund Price]]'s yard, and rescues [[Emile Voltron]] after 22 years in stasis. His [[Transstar Ghost-Ship Fuel Fraud|allegation]] is a new lead, while mail delivery and Krypton remain pending.
+Chapter 2 opens thirty days after the Game 10 audience; no absolute calendar date is supplied. The crew boards [[Moriarty's Maelstrom]], jumps to [[Pilgrim]], survives severe salvage collisions, restores its ship at [[Edmund Price]]'s yard, and rescues [[Emile Voltron]] after 22 years in stasis. His [[Transstar Ghost-Ship Fuel Fraud|allegation]] is a new lead, while mail delivery and Krypton remain pending.
 
 ## 143-1105 - Official Business
 

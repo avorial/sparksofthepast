@@ -17,7 +17,7 @@ lastEditedBy: Codex
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-Thirty days after the audience, the crew boards the [[Shadow Trader]], begins independent operations, and reaches [[Pilgrim]]. Paid mail/salvage work funds its travel. [[Emile Voltron]] brings a corporate fuel-fraud lead, but no connection to [[GL15]] or psychic operations is proved. [[Krypton]] and possible Imperial travel remain future objectives; the session closes before either.
+Thirty days after the audience, the crew boards the [[Moriarty's Maelstrom]], begins independent operations, and reaches [[Pilgrim]]. Paid mail/salvage work funds its travel. [[Emile Voltron]] brings a corporate fuel-fraud lead, but no connection to [[GL15]] or psychic operations is proved. [[Krypton]] and possible Imperial travel remain future objectives; the session closes before either.
 
 ## Agreement
 
@@ -40,7 +40,7 @@ The president suspects the cruiser created or seeded the deposit. That remains a
 
 ## Resources and Limits
 
-Duprey offers a [[Shadow Trader]], emergency Naval Intelligence credentials, official mail-contract support, equipment awards, return of Transstar belongings/account settlement, and roughly a month on Jardin for preparation. He accepts long absences and commercial or other cover activity without requiring constant reports.
+Duprey offers [[Moriarty's Maelstrom]], emergency Naval Intelligence credentials, official mail-contract support, equipment awards, return of Transstar belongings/account settlement, and roughly a month on Jardin for preparation. He accepts long absences and commercial or other cover activity without requiring constant reports.
 
 This is an investigation with discretion, not an unrestricted order to destroy mines, invade the Imperium, or pardon other people's crimes. The party retains the extra North Meridian dossiers aboard the ship rather than volunteering them all.
 
