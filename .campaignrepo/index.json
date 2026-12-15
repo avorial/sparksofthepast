@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T14:38:56.712Z",
+  "generatedAt": "2026-12-15T14:45:17.967Z",
   "pages": [
     {
       "id": "character-0-31-Saichi-Maru-Annette",
@@ -6187,12 +6187,12 @@
         "Chapter 1 Game 10",
         "Cleared for Shadow Work"
       ],
-      "summary": "The crew repairs its failing ship, evades a naval summons, reaches Jardin's president, and exchanges secrecy and independent service for exoneration and a stealth-capable Shadow Trader.",
+      "summary": "The crew repairs its failing ship, evades a naval summons, reaches Jardin's president, and exchanges secrecy and independent service for exoneration and a stealth-capable Moriarty's Maelstrom.",
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Leo Duprey]]",
-        "[[Shadow Trader]]",
+        "[[Moriarty's Maelstrom]]",
         "[[Presidential Investigation Mandate]]",
         "[[Krypton]]",
         "[[GL15]]",
@@ -6328,7 +6328,7 @@
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [
-        "[[Shadow Trader]]",
+        "[[Moriarty's Maelstrom]]",
         "[[Pilgrim]]",
         "[[Film]]",
         "[[Edmund Price]]",
@@ -7481,7 +7481,7 @@
         "Moriartys Maelstrom",
         "Raven"
       ],
-      "summary": "Former Naval Intelligence Shadow Trader, now the crew's Jump-2 home and investigative vessel.",
+      "summary": "Moriarty's Maelstrom, the crew's former Naval Intelligence Jump-2 home and investigative vessel.",
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": []
@@ -8605,6 +8605,7 @@
         "vehicle-Shadow-Trader",
         "item-Sunken-Ship-Boat",
         "game-Session-10-Cleared-for-Shadow-Work",
+        "vehicle-Shadow-Trader",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-7-Echoes-Beneath-the-Sea",
@@ -8627,6 +8628,7 @@
         "vehicle-Shadow-Trader",
         "item-Sunken-Ship-Boat",
         "game-Session-10-Cleared-for-Shadow-Work",
+        "vehicle-Shadow-Trader",
         "game-Session-9-The-Doctors-Bargain",
         "game-Session-8-The-Price-of-Clearing-Your-Name",
         "game-Session-7-Echoes-Beneath-the-Sea",
