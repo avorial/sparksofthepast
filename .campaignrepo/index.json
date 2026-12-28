@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:21:03.760Z",
+  "generatedAt": "2026-12-28T15:24:18.175Z",
   "pages": [
     {
       "id": "character-0-31-Saichi-Maru-Annette",
@@ -544,7 +544,7 @@
         "location-Transstar-Ship-Graveyard"
       ],
       "aliases": [],
-      "summary": "Pilgrim-system world associated with industrial facilities and a distant Transstar ship graveyard.",
+      "summary": "Pilgham-system world associated with industrial facilities and a distant Transstar ship graveyard.",
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [],
@@ -2394,7 +2394,7 @@
         "We Price for Less",
         "Price's Repair Shop"
       ],
-      "summary": "Pilgrim-area salvage and refit operator who hires the crew and repairs their stealth ship.",
+      "summary": "Pilgham-area salvage and refit operator who hires the crew and repairs their stealth ship.",
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [],
@@ -2836,17 +2836,19 @@
         "location-Pilgrim",
         "npc-Edmund-Price",
         "vehicle-Shadow-Trader",
-        "npc-Emile-Voltron"
+        "npc-Emile-Voltron",
+        "location-Pilgrim"
       ],
       "playerLinks": [
         "game-Session-11-Salvage-in-the-Maelstrom",
         "location-Pilgrim",
         "npc-Edmund-Price",
         "vehicle-Shadow-Trader",
-        "npc-Emile-Voltron"
+        "npc-Emile-Voltron",
+        "location-Pilgrim"
       ],
       "aliases": [],
-      "summary": "Pilgrim's chosen port world, where the crew finds salvage work, repair access, and medical treatment for Emile.",
+      "summary": "Pilgham's chosen port world, where the crew finds salvage work, repair access, and medical treatment for Emile.",
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [],
@@ -4551,7 +4553,7 @@
         "item-Jardin-Onward-Mail-Contract"
       ],
       "aliases": [],
-      "summary": "Alternative Jump-2 route option discussed before the crew chooses Pilgrim.",
+      "summary": "Alternative Jump-2 route option discussed before the crew chooses Pilgham.",
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": []
@@ -5599,7 +5601,7 @@
     },
     {
       "id": "location-Pilgrim",
-      "title": "Pilgrim",
+      "title": "Pilgham",
       "path": "wiki/pages/Pilgrim.md",
       "type": "location",
       "tags": [
@@ -5631,8 +5633,10 @@
         "npc-Edmund-Price",
         "npc-Emile-Voltron"
       ],
-      "aliases": [],
-      "summary": "First system reached in Chapter 2, containing Film's port and a distant Transstar wreck field near Atlas.",
+      "aliases": [
+        "Pilgrim"
+      ],
+      "summary": "Pilgham system and mainworld, the crew's first Chapter 2 destination, with a Class B port and a distant Transstar wreck field near Atlas.",
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": []
@@ -6634,18 +6638,18 @@
         "character-Emma-Colbert-Laura",
         "character-Zoy-Damon",
         "character-Dan-Araujo-Josh",
-        "unresolved:pilgham",
+        "location-Pilgrim",
         "location-Alizarin",
         "location-Krypton",
         "location-Alizarin",
-        "unresolved:pilgham",
+        "location-Pilgrim",
         "npc-Edmund-Price",
         "location-Atlas",
         "vehicle-Umbrella-Bird",
         "location-Phantom-Healing-Centre",
         "npc-Emile-Voltron",
         "location-Twylo",
-        "unresolved:pilgham",
+        "location-Pilgrim",
         "character-Cass-Pien-Kolb",
         "character-Varian-Svazz-Allen",
         "character-Victor-Mendes-Steinbach",
@@ -6659,7 +6663,7 @@
         "npc-Emile-Voltron",
         "location-Twylo",
         "location-Jardin",
-        "unresolved:pilgham",
+        "location-Pilgrim",
         "location-Atlas",
         "location-Transstar-Ship-Graveyard",
         "vehicle-Umbrella-Bird",
@@ -6692,18 +6696,18 @@
         "character-Emma-Colbert-Laura",
         "character-Zoy-Damon",
         "character-Dan-Araujo-Josh",
-        "unresolved:pilgham",
+        "location-Pilgrim",
         "location-Alizarin",
         "location-Krypton",
         "location-Alizarin",
-        "unresolved:pilgham",
+        "location-Pilgrim",
         "npc-Edmund-Price",
         "location-Atlas",
         "vehicle-Umbrella-Bird",
         "location-Phantom-Healing-Centre",
         "npc-Emile-Voltron",
         "location-Twylo",
-        "unresolved:pilgham",
+        "location-Pilgrim",
         "character-Cass-Pien-Kolb",
         "character-Varian-Svazz-Allen",
         "character-Victor-Mendes-Steinbach",
@@ -6717,7 +6721,7 @@
         "npc-Emile-Voltron",
         "location-Twylo",
         "location-Jardin",
-        "unresolved:pilgham",
+        "location-Pilgrim",
         "location-Atlas",
         "location-Transstar-Ship-Graveyard",
         "vehicle-Umbrella-Bird",
