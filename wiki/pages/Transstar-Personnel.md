@@ -7,11 +7,11 @@ tags:
   - npc
   - roster
 visibility: players
-approvalStatus: unapproved
+approvalStatus: approved
 knownToPlayers: true
 keyLinks: []
 aliases: []
-lastEditedBy: AI via MCP
+lastEditedBy: GM review via MCP
 ---
 
 # Transstar Personnel
