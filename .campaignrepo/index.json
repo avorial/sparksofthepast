@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T14:45:17.967Z",
+  "generatedAt": "2026-12-28T15:12:56.625Z",
   "pages": [
     {
       "id": "character-0-31-Saichi-Maru-Annette",
@@ -111,7 +111,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Fort Robespierre Naval Annex]]"
-      ]
+      ],
+      "parent": "Solomani-Military-Personnel"
     },
     {
       "id": "npc-Adrien-Pelletier",
@@ -137,7 +138,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Arcosphere Rousseau]]"
-      ]
+      ],
+      "parent": "Jardin-Government-and-Customs"
     },
     {
       "id": "npc-Agent-Luc-Deschamps",
@@ -175,7 +177,8 @@
         "[[Customs & Immigration Checkpoint Harmony]]",
         "[[SolSec]]",
         "[[Social Solidarity]]"
-      ]
+      ],
+      "parent": "SolSec-Personnel"
     },
     {
       "id": "npc-Alain-Mercier",
@@ -247,7 +250,8 @@
       "summary": "",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Jardin-Government-and-Customs"
     },
     {
       "id": "location-Alizarin",
@@ -317,7 +321,8 @@
         "[[Transstar]]",
         "[[Transstar]]",
         "[[SolSec]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "npc-Anita-Singh",
@@ -346,7 +351,8 @@
       "keyLinks": [
         "[[Emma Colbert (Laura)]]",
         "[[Oduya]]"
-      ]
+      ],
+      "parent": "Independent-and-Underworld-Contacts"
     },
     {
       "id": "npc-Antoine-Mercier",
@@ -377,7 +383,8 @@
       "keyLinks": [
         "[[Transstar Sector Exchange]]",
         "[[Transstar]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "event-Aquatic-Salvage-Project",
@@ -510,7 +517,8 @@
       "keyLinks": [
         "[[Transstar]]",
         "[[Transstar]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "location-Atlas",
@@ -592,7 +600,8 @@
         "[[Providence]]",
         "[[Alain Mercier]]",
         "[[Mark Duncan]]"
-      ]
+      ],
+      "parent": "SolSec-Personnel"
     },
     {
       "id": "lore-Campaign",
@@ -603,6 +612,15 @@
         "lore"
       ],
       "links": [
+        "npc-Transstar-Personnel",
+        "npc-Solomani-Military-Personnel",
+        "npc-SolSec-Personnel",
+        "npc-Social-Solidarity-Personnel",
+        "npc-Jardin-Government-and-Customs",
+        "npc-Science-and-Education-Personnel",
+        "npc-Free-Arden-Research-Personnel",
+        "npc-Independent-and-Underworld-Contacts",
+        "npc-Civilians-and-Media",
         "game-Session-11-Salvage-in-the-Maelstrom",
         "game-Session-11-Salvage-in-the-Maelstrom",
         "vehicle-Shadow-Trader",
@@ -779,6 +797,15 @@
         "unresolved:table-rules"
       ],
       "playerLinks": [
+        "npc-Transstar-Personnel",
+        "npc-Solomani-Military-Personnel",
+        "npc-SolSec-Personnel",
+        "npc-Social-Solidarity-Personnel",
+        "npc-Jardin-Government-and-Customs",
+        "npc-Science-and-Education-Personnel",
+        "npc-Free-Arden-Research-Personnel",
+        "npc-Independent-and-Underworld-Contacts",
+        "npc-Civilians-and-Media",
         "game-Session-11-Salvage-in-the-Maelstrom",
         "game-Session-11-Salvage-in-the-Maelstrom",
         "vehicle-Shadow-Trader",
@@ -1008,7 +1035,8 @@
       "keyLinks": [
         "[[Port Sainte-Jeanne Downport]]",
         "[[Transstar]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "npc-Carlos",
@@ -1036,7 +1064,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Cass Pien (Kolb)]]"
-      ]
+      ],
+      "parent": "Solomani-Military-Personnel"
     },
     {
       "id": "character-Cass-Pien-Kolb",
@@ -1142,7 +1171,8 @@
       "keyLinks": [
         "[[Lucin]]",
         "[[Les Jardins Fermés]]"
-      ]
+      ],
+      "parent": "Jardin-Government-and-Customs"
     },
     {
       "id": "character-Ciernan-Seanislav-Peter",
@@ -1199,6 +1229,37 @@
       "keyLinks": []
     },
     {
+      "id": "npc-Civilians-and-Media",
+      "title": "Civilians and Media",
+      "path": "wiki/pages/Civilians-and-Media.md",
+      "type": "npc",
+      "tags": [
+        "npc",
+        "roster"
+      ],
+      "links": [
+        "location-Jardin",
+        "npc-Juliette-Mercier",
+        "npc-Nadia-Giroux",
+        "npc-Pierre-Gauthier",
+        "npc-Roman-Juma",
+        "npc-Sister-Celeste-Moreau"
+      ],
+      "playerLinks": [
+        "location-Jardin",
+        "npc-Juliette-Mercier",
+        "npc-Nadia-Giroux",
+        "npc-Pierre-Gauthier",
+        "npc-Roman-Juma",
+        "npc-Sister-Celeste-Moreau"
+      ],
+      "aliases": [],
+      "summary": "NPC roster: Civilians and Media.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
       "id": "npc-Claire-Bouchard",
       "title": "Claire Bouchard",
       "path": "wiki/pages/Claire-Bouchard.md",
@@ -1245,7 +1306,8 @@
         "[[Transstar]]",
         "[[Transstar Employment Contract]]",
         "[[Aquatic Salvage Project]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "npc-Clary-Montfort",
@@ -1274,6 +1336,7 @@
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [],
+      "parent": "Free-Arden-Research-Personnel",
       "cover": "wiki/media/Claire-Montfort.jpg"
     },
     {
@@ -1371,7 +1434,8 @@
       "keyLinks": [
         "[[Quartier Sainte-Liberté]]",
         "[[Jardin Syndicate]]"
-      ]
+      ],
+      "parent": "Independent-and-Underworld-Contacts"
     },
     {
       "id": "npc-Colonel-Victor-Almeida",
@@ -1399,7 +1463,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Fort Robespierre Naval Annex]]"
-      ]
+      ],
+      "parent": "Solomani-Military-Personnel"
     },
     {
       "id": "npc-Commandant-Remy-Luc",
@@ -1429,6 +1494,7 @@
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [],
+      "parent": "Free-Arden-Research-Personnel",
       "cover": "wiki/media/Remi-Leduc.jpg"
     },
     {
@@ -1457,7 +1523,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Fort Robespierre Naval Annex]]"
-      ]
+      ],
+      "parent": "Solomani-Military-Personnel"
     },
     {
       "id": "npc-Commander-Sophie-Durand",
@@ -1490,7 +1557,8 @@
       "keyLinks": [
         "[[Port Sainte-Jeanne Downport]]",
         "[[Jardin Syndicate]]"
-      ]
+      ],
+      "parent": "Jardin-Government-and-Customs"
     },
     {
       "id": "npc-Commissioner-Elise-Martin",
@@ -1523,7 +1591,8 @@
       "keyLinks": [
         "[[Customs & Immigration Checkpoint Harmony]]",
         "[[Social Solidarity]]"
-      ]
+      ],
+      "parent": "Social-Solidarity-Personnel"
     },
     {
       "id": "npc-Commissioner-Isabelle-Fournier",
@@ -1551,7 +1620,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Transstar Sector Exchange]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "location-Cr-che-District-14",
@@ -1624,7 +1694,8 @@
         "[[Maelle Fournier]]",
         "[[Remi Beauchamp]]",
         "[[Sabine Caron]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "location-Crushed-Trench",
@@ -1836,7 +1907,8 @@
       "summary": "Endangered SolSec director on Providence who gives the crew a route to expose the psychic splinter faction and clear their names.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "SolSec-Personnel"
     },
     {
       "id": "npc-Director-Elise-Fournier",
@@ -1865,7 +1937,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Crèche District 14]]"
-      ]
+      ],
+      "parent": "Science-and-Education-Personnel"
     },
     {
       "id": "npc-Director-General-Camille-Fournier",
@@ -1898,7 +1971,8 @@
       "keyLinks": [
         "[[Social Solidarity]]",
         "[[Leo Duprey]]"
-      ]
+      ],
+      "parent": "Social-Solidarity-Personnel"
     },
     {
       "id": "npc-Director-Luc-Beaumont",
@@ -1928,7 +2002,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Port Sainte-Jeanne Downport]]"
-      ]
+      ],
+      "parent": "Jardin-Government-and-Customs"
     },
     {
       "id": "npc-Director-Simone-Laurent",
@@ -1956,7 +2031,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Customs & Immigration Checkpoint Harmony]]"
-      ]
+      ],
+      "parent": "Jardin-Government-and-Customs"
     },
     {
       "id": "organization-Dolphin-Extremists",
@@ -2064,7 +2140,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Crèche District 14]]"
-      ]
+      ],
+      "parent": "Science-and-Education-Personnel"
     },
     {
       "id": "npc-Dr-Annalis-Bellinger",
@@ -2099,6 +2176,7 @@
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [],
+      "parent": "Free-Arden-Research-Personnel",
       "cover": "wiki/media/Anais-Bellanger.jpg"
     },
     {
@@ -2127,7 +2205,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Les Jardins Fermés]]"
-      ]
+      ],
+      "parent": "Science-and-Education-Personnel"
     },
     {
       "id": "npc-Dr-Isabelle-Fournier",
@@ -2155,7 +2234,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Les Jardins Fermés]]"
-      ]
+      ],
+      "parent": "Science-and-Education-Personnel"
     },
     {
       "id": "npc-Dr-Luc-Moreau",
@@ -2190,7 +2270,8 @@
         "[[Hall des Futurs Choisis]]",
         "[[Mobile Data Tube]]",
         "[[Mercier Genetic Findings]]"
-      ]
+      ],
+      "parent": "Science-and-Education-Personnel"
     },
     {
       "id": "npc-Dr-Sophie-Delacroix",
@@ -2228,7 +2309,8 @@
         "[[Les Jardins Fermés]]",
         "[[Leo Duprey]]",
         "[[Alain Mercier]]"
-      ]
+      ],
+      "parent": "Science-and-Education-Personnel"
     },
     {
       "id": "npc-Dr-Vassar",
@@ -2257,6 +2339,7 @@
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [],
+      "parent": "Free-Arden-Research-Personnel",
       "cover": "wiki/media/Elodie-Vasseur.jpg"
     },
     {
@@ -2295,7 +2378,8 @@
       "summary": "Pilgrim-area salvage and refit operator who hires the crew and repairs their stealth ship.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Independent-and-Underworld-Contacts"
     },
     {
       "id": "npc-Elena-Kovacs",
@@ -2324,7 +2408,8 @@
       "keyLinks": [
         "[[Transstar]]",
         "[[Transstar]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "npc-Elena-Verona",
@@ -2362,7 +2447,8 @@
       "keyLinks": [
         "[[Social Solidarity]]",
         "[[Mercier Assassination]]"
-      ]
+      ],
+      "parent": "Social-Solidarity-Personnel"
     },
     {
       "id": "npc-Emile-Voltron",
@@ -2407,7 +2493,8 @@
       "summary": "Transstar auditor rescued after 22 years in a failing low berth, carrying an allegation of fraudulent fuel allocations.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "character-Emma-Colbert-Laura",
@@ -2555,7 +2642,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Port Sainte-Jeanne Downport]]"
-      ]
+      ],
+      "parent": "Jardin-Government-and-Customs"
     },
     {
       "id": "npc-Etienne-Moreau",
@@ -2589,7 +2677,8 @@
         "[[Transstar]]",
         "[[Transstar]]",
         "[[SolSec]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "npc-Etienne-Roussel",
@@ -2616,6 +2705,7 @@
       "visibility": "gm",
       "approvalStatus": "approved",
       "keyLinks": [],
+      "parent": "Free-Arden-Research-Personnel",
       "cover": "wiki/media/Etienne-Roussel.jpg"
     },
     {
@@ -2801,7 +2891,8 @@
       "summary": "Emma's former SolSec recruiter, presumed killed in a car explosion, encountered as a psychologist in the hidden clone community.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "SolSec-Personnel"
     },
     {
       "id": "location-Free-Arden",
@@ -2884,6 +2975,43 @@
         "Domirina Research Facility"
       ],
       "summary": "Subsurface experimental cloning and psychic-research installation infiltrated during Game 9.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
+      "id": "npc-Free-Arden-Research-Personnel",
+      "title": "Free Arden Research Personnel",
+      "path": "wiki/pages/Free-Arden-Research-Personnel.md",
+      "type": "npc",
+      "tags": [
+        "npc",
+        "roster"
+      ],
+      "links": [
+        "location-Free-Arden-Research-Facility",
+        "npc-Clary-Montfort",
+        "npc-Commandant-Remy-Luc",
+        "npc-Dr-Annalis-Bellinger",
+        "npc-Dr-Vassar",
+        "npc-Mariel-Fonter",
+        "npc-Nicholas-Perrin",
+        "npc-Professor-Moreau",
+        "npc-Etienne-Roussel",
+        "npc-Julien-Arnaud"
+      ],
+      "playerLinks": [
+        "location-Free-Arden-Research-Facility",
+        "npc-Clary-Montfort",
+        "npc-Commandant-Remy-Luc",
+        "npc-Dr-Annalis-Bellinger",
+        "npc-Dr-Vassar",
+        "npc-Mariel-Fonter",
+        "npc-Nicholas-Perrin",
+        "npc-Professor-Moreau"
+      ],
+      "aliases": [],
+      "summary": "NPC roster: Free Arden Research Personnel.",
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": []
@@ -2983,7 +3111,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Fort Robespierre Naval Annex]]"
-      ]
+      ],
+      "parent": "Solomani-Military-Personnel"
     },
     {
       "id": "npc-General-Gruard",
@@ -3008,7 +3137,8 @@
       "summary": "Robespierre general who summons the apparent SolSec ship for a secure pirate debrief and is suspected compromised by the president.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Solomani-Military-Personnel"
     },
     {
       "id": "item-Grenade-Launcher-Drone",
@@ -3290,6 +3420,45 @@
       ]
     },
     {
+      "id": "npc-Independent-and-Underworld-Contacts",
+      "title": "Independent and Underworld Contacts",
+      "path": "wiki/pages/Independent-and-Underworld-Contacts.md",
+      "type": "npc",
+      "tags": [
+        "npc",
+        "roster"
+      ],
+      "links": [
+        "npc-Colette-Moreau",
+        "npc-Edmund-Price",
+        "npc-Jacques-Martin",
+        "npc-Keith-Morris",
+        "npc-Lucien-Roche",
+        "npc-Lucin",
+        "npc-Marcel-Delphine",
+        "npc-Mark-Duncan",
+        "npc-Nico-Gay",
+        "npc-Anita-Singh",
+        "npc-Sergey-Sun"
+      ],
+      "playerLinks": [
+        "npc-Colette-Moreau",
+        "npc-Edmund-Price",
+        "npc-Jacques-Martin",
+        "npc-Keith-Morris",
+        "npc-Lucien-Roche",
+        "npc-Lucin",
+        "npc-Marcel-Delphine",
+        "npc-Mark-Duncan",
+        "npc-Nico-Gay"
+      ],
+      "aliases": [],
+      "summary": "NPC roster: Independent and Underworld Contacts.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
       "id": "npc-Inspector-Adrien-Martin",
       "title": "Inspector Adrien Martin",
       "path": "wiki/pages/Inspector-Adrien-Martin.md",
@@ -3325,7 +3494,8 @@
         "[[Quartier Sainte-Liberté]]",
         "[[Social Solidarity]]",
         "[[Jardin Syndicate]]"
-      ]
+      ],
+      "parent": "Social-Solidarity-Personnel"
     },
     {
       "id": "npc-Inspector-Gabriel-Rousseau",
@@ -3355,7 +3525,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Customs & Immigration Checkpoint Harmony]]"
-      ]
+      ],
+      "parent": "Jardin-Government-and-Customs"
     },
     {
       "id": "npc-Inspector-General-Marc-Villeneuve",
@@ -3383,7 +3554,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Social Solidarity]]"
-      ]
+      ],
+      "parent": "Social-Solidarity-Personnel"
     },
     {
       "id": "npc-Inspector-Marc-Valois",
@@ -3432,7 +3604,8 @@
         "[[SolSec]]",
         "[[Social Solidarity]]",
         "[[Hall des Futurs Choisis]]"
-      ]
+      ],
+      "parent": "SolSec-Personnel"
     },
     {
       "id": "npc-Jacques-Martin",
@@ -3463,7 +3636,8 @@
       "keyLinks": [
         "[[Arcosphere Rousseau]]",
         "[[Jardin Syndicate]]"
-      ]
+      ],
+      "parent": "Independent-and-Underworld-Contacts"
     },
     {
       "id": "location-Jardin",
@@ -3509,6 +3683,47 @@
       "keyLinks": [
         "https://travellermap.com/?p=0.433%21-113%217&options=58175&ew=milieu&qz=1&as=milieu&mains=1"
       ]
+    },
+    {
+      "id": "npc-Jardin-Government-and-Customs",
+      "title": "Jardin Government and Customs",
+      "path": "wiki/pages/Jardin-Government-and-Customs.md",
+      "type": "npc",
+      "tags": [
+        "npc",
+        "roster"
+      ],
+      "links": [
+        "location-Jardin",
+        "npc-Adrien-Pelletier",
+        "npc-Alain-Mercier",
+        "npc-Chief-Helene-Marchand",
+        "npc-Commander-Sophie-Durand",
+        "npc-Director-Luc-Beaumont",
+        "npc-Director-Simone-Laurent",
+        "npc-Etienne-Marchand",
+        "npc-Inspector-Gabriel-Rousseau",
+        "npc-Leo-Duprey",
+        "npc-Mercier-Lookalike-Survivor"
+      ],
+      "playerLinks": [
+        "location-Jardin",
+        "npc-Adrien-Pelletier",
+        "npc-Alain-Mercier",
+        "npc-Chief-Helene-Marchand",
+        "npc-Commander-Sophie-Durand",
+        "npc-Director-Luc-Beaumont",
+        "npc-Director-Simone-Laurent",
+        "npc-Etienne-Marchand",
+        "npc-Inspector-Gabriel-Rousseau",
+        "npc-Leo-Duprey",
+        "npc-Mercier-Lookalike-Survivor"
+      ],
+      "aliases": [],
+      "summary": "NPC roster: Jardin Government and Customs.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
     },
     {
       "id": "organization-Jardin-Navy",
@@ -3750,6 +3965,7 @@
       "visibility": "gm",
       "approvalStatus": "approved",
       "keyLinks": [],
+      "parent": "Free-Arden-Research-Personnel",
       "cover": "wiki/media/Julien-Arnaud-D114.jpg"
     },
     {
@@ -3778,7 +3994,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Quartier Danton]]"
-      ]
+      ],
+      "parent": "Civilians-and-Media"
     },
     {
       "id": "npc-Keith-Morris",
@@ -3807,7 +4024,8 @@
       "keyLinks": [
         "[[Judith Dumont (Carla)]]",
         "[[Miasma]]"
-      ]
+      ],
+      "parent": "Independent-and-Underworld-Contacts"
     },
     {
       "id": "location-Krypton",
@@ -3969,7 +4187,8 @@
         "[[Le Palais de Continuité]]",
         "[[Alain Mercier]]",
         "[[Social Solidarity]]"
-      ]
+      ],
+      "parent": "Jardin-Government-and-Customs"
     },
     {
       "id": "location-Les-Jardins-Ferm-s",
@@ -4027,7 +4246,8 @@
       "summary": "SolSec lieutenant in Adrian Beaumont's private security detail who intercepts and escorts the Travellers on Providence.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "SolSec-Personnel"
     },
     {
       "id": "npc-Lieutenant-Colonel-Pablo-Garcia",
@@ -4053,7 +4273,8 @@
       "summary": "North Meridian officer who accepts the crew's military inspection cover and provides escorts to the base.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Solomani-Military-Personnel"
     },
     {
       "id": "npc-Luc-Girard",
@@ -4082,7 +4303,8 @@
       "keyLinks": [
         "[[Transstar]]",
         "[[Transstar]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "npc-Lucien-Roche",
@@ -4110,7 +4332,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Quartier Sainte-Liberté]]"
-      ]
+      ],
+      "parent": "Independent-and-Underworld-Contacts"
     },
     {
       "id": "npc-Lucien-Voss",
@@ -4138,7 +4361,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Transstar Sector Exchange]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "npc-Lucin",
@@ -4180,7 +4404,8 @@
         "[[Quartier Sainte-Liberté]]",
         "[[Jardin Syndicate]]",
         "[[Chief Helene Marchand]]"
-      ]
+      ],
+      "parent": "Independent-and-Underworld-Contacts"
     },
     {
       "id": "location-Luzon",
@@ -4270,7 +4495,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Transstar Sector Exchange]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "npc-Marcel-Delphine",
@@ -4318,7 +4544,8 @@
       "summary": "",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Independent-and-Underworld-Contacts"
     },
     {
       "id": "npc-Mariel-Fonter",
@@ -4345,6 +4572,7 @@
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [],
+      "parent": "Free-Arden-Research-Personnel",
       "cover": "wiki/media/Mireille-Fournier.jpg"
     },
     {
@@ -4390,7 +4618,8 @@
         "[[Emma Colbert (Laura)]]",
         "[[Camille Dufour]]",
         "[[Providence]]"
-      ]
+      ],
+      "parent": "Independent-and-Underworld-Contacts"
     },
     {
       "id": "npc-Mentor-Jean-Mercier",
@@ -4418,7 +4647,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Crèche District 14]]"
-      ]
+      ],
+      "parent": "Science-and-Education-Personnel"
     },
     {
       "id": "event-Mercier-Assassination",
@@ -4669,7 +4899,8 @@
         "[[Alain Mercier]]",
         "[[Hadal Research Site]]",
         "[[Undersea Base Elyon]]"
-      ]
+      ],
+      "parent": "Jardin-Government-and-Customs"
     },
     {
       "id": "location-Mercier-Penthouse",
@@ -4908,7 +5139,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Arcosphere Rousseau]]"
-      ]
+      ],
+      "parent": "Civilians-and-Media"
     },
     {
       "id": "npc-Nadine-Pelletier",
@@ -4937,7 +5169,8 @@
       "keyLinks": [
         "[[Transstar]]",
         "[[Transstar]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "npc-Nicholas-Perrin",
@@ -4964,6 +5197,7 @@
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [],
+      "parent": "Free-Arden-Research-Personnel",
       "cover": "wiki/media/Nicolas-Perrin.jpg"
     },
     {
@@ -5002,7 +5236,8 @@
         "[[Emma Colbert (Laura)]]",
         "[[Jardin Syndicate]]",
         "[[Transstar Sector Exchange]]"
-      ]
+      ],
+      "parent": "Independent-and-Underworld-Contacts"
     },
     {
       "id": "location-North-Meridian",
@@ -5203,7 +5438,8 @@
       "keyLinks": [
         "[[Transstar]]",
         "[[Transstar]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "npc-Pierre-Gauthier",
@@ -5236,7 +5472,8 @@
       "keyLinks": [
         "[[Quartier Danton]]",
         "[[Social Solidarity]]"
-      ]
+      ],
+      "parent": "Civilians-and-Media"
     },
     {
       "id": "location-Pilgrim",
@@ -5411,7 +5648,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Quartier Danton]]"
-      ]
+      ],
+      "parent": "Science-and-Education-Personnel"
     },
     {
       "id": "npc-Professor-Lucien-Morel",
@@ -5439,7 +5677,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Les Jardins Fermés]]"
-      ]
+      ],
+      "parent": "Science-and-Education-Personnel"
     },
     {
       "id": "npc-Professor-Moreau",
@@ -5470,6 +5709,7 @@
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [],
+      "parent": "Free-Arden-Research-Personnel",
       "cover": "wiki/media/Lucien-Moreau.jpg"
     },
     {
@@ -5692,7 +5932,8 @@
       "keyLinks": [
         "[[Transstar Sector Exchange]]",
         "[[Transstar]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
     },
     {
       "id": "location-Relay-Station-932",
@@ -5798,7 +6039,8 @@
         "[[Cass Pien (Kolb)]]",
         "[[Mercier Evidence Cache]]",
         "[[Psychic Clone Conspiracy]]"
-      ]
+      ],
+      "parent": "Civilians-and-Media"
     },
     {
       "id": "npc-Sabine-Caron",
@@ -5863,6 +6105,7 @@
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [],
+      "parent": "Social-Solidarity-Personnel",
       "cover": "wiki/media/Sabine-Delacroix.jpg"
     },
     {
@@ -5897,7 +6140,49 @@
         "[[Transstar]]",
         "[[Transstar]]",
         "[[SolSec]]"
-      ]
+      ],
+      "parent": "Transstar-Personnel"
+    },
+    {
+      "id": "npc-Science-and-Education-Personnel",
+      "title": "Science and Education",
+      "path": "wiki/pages/Science-and-Education-Personnel.md",
+      "type": "npc",
+      "tags": [
+        "npc",
+        "roster"
+      ],
+      "links": [
+        "location-Les-Jardins-Ferm-s",
+        "location-Cr-che-District-14",
+        "npc-Director-Elise-Fournier",
+        "npc-Dr-Amelie-Rousseau",
+        "npc-Dr-Gabriel-Laurent",
+        "npc-Dr-Isabelle-Fournier",
+        "npc-Dr-Luc-Moreau",
+        "npc-Dr-Sophie-Delacroix",
+        "npc-Mentor-Jean-Mercier",
+        "npc-Professor-Emile-Laurent",
+        "npc-Professor-Lucien-Morel"
+      ],
+      "playerLinks": [
+        "location-Les-Jardins-Ferm-s",
+        "location-Cr-che-District-14",
+        "npc-Director-Elise-Fournier",
+        "npc-Dr-Amelie-Rousseau",
+        "npc-Dr-Gabriel-Laurent",
+        "npc-Dr-Isabelle-Fournier",
+        "npc-Dr-Luc-Moreau",
+        "npc-Dr-Sophie-Delacroix",
+        "npc-Mentor-Jean-Mercier",
+        "npc-Professor-Emile-Laurent",
+        "npc-Professor-Lucien-Morel"
+      ],
+      "aliases": [],
+      "summary": "NPC roster: Science and Education.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
     },
     {
       "id": "item-Secure-Burner-Comms",
@@ -5958,7 +6243,8 @@
       "keyLinks": [
         "[[Emma Colbert (Laura)]]",
         "[[Alain Mercier]]"
-      ]
+      ],
+      "parent": "Independent-and-Underworld-Contacts"
     },
     {
       "id": "game-Session-1-Official-Business",
@@ -6224,15 +6510,18 @@
         "character-Emma-Colbert-Laura",
         "character-Zoy-Damon",
         "character-Dan-Araujo-Josh",
-        "location-Pilgrim",
+        "unresolved:pilgham",
+        "location-Alizarin",
         "location-Krypton",
-        "location-Film",
+        "location-Alizarin",
+        "unresolved:pilgham",
         "npc-Edmund-Price",
         "location-Atlas",
         "vehicle-Umbrella-Bird",
         "location-Phantom-Healing-Centre",
         "npc-Emile-Voltron",
         "location-Twylo",
+        "unresolved:pilgham",
         "character-Cass-Pien-Kolb",
         "character-Varian-Svazz-Allen",
         "character-Victor-Mendes-Steinbach",
@@ -6246,8 +6535,7 @@
         "npc-Emile-Voltron",
         "location-Twylo",
         "location-Jardin",
-        "location-Pilgrim",
-        "location-Film",
+        "unresolved:pilgham",
         "location-Atlas",
         "location-Transstar-Ship-Graveyard",
         "vehicle-Umbrella-Bird",
@@ -6263,7 +6551,9 @@
         "location-Phantom-Healing-Centre",
         "vehicle-Shadow-Trader",
         "item-Sunken-Ship-Boat",
-        "item-Jardin-Onward-Mail-Contract"
+        "item-Jardin-Onward-Mail-Contract",
+        "location-Alizarin",
+        "location-Alizarin"
       ],
       "playerLinks": [
         "game-Session-10-Cleared-for-Shadow-Work",
@@ -6278,15 +6568,18 @@
         "character-Emma-Colbert-Laura",
         "character-Zoy-Damon",
         "character-Dan-Araujo-Josh",
-        "location-Pilgrim",
+        "unresolved:pilgham",
+        "location-Alizarin",
         "location-Krypton",
-        "location-Film",
+        "location-Alizarin",
+        "unresolved:pilgham",
         "npc-Edmund-Price",
         "location-Atlas",
         "vehicle-Umbrella-Bird",
         "location-Phantom-Healing-Centre",
         "npc-Emile-Voltron",
         "location-Twylo",
+        "unresolved:pilgham",
         "character-Cass-Pien-Kolb",
         "character-Varian-Svazz-Allen",
         "character-Victor-Mendes-Steinbach",
@@ -6300,8 +6593,7 @@
         "npc-Emile-Voltron",
         "location-Twylo",
         "location-Jardin",
-        "location-Pilgrim",
-        "location-Film",
+        "unresolved:pilgham",
         "location-Atlas",
         "location-Transstar-Ship-Graveyard",
         "vehicle-Umbrella-Bird",
@@ -6317,7 +6609,9 @@
         "location-Phantom-Healing-Centre",
         "vehicle-Shadow-Trader",
         "item-Sunken-Ship-Boat",
-        "item-Jardin-Onward-Mail-Contract"
+        "item-Jardin-Onward-Mail-Contract",
+        "location-Alizarin",
+        "location-Alizarin"
       ],
       "aliases": [
         "Game 11",
@@ -6329,8 +6623,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Moriarty's Maelstrom]]",
-        "[[Pilgrim]]",
-        "[[Film]]",
+        "[[Pilgham]]",
+        "[[Alizarin]]",
         "[[Edmund Price]]",
         "[[Umbrella Bird]]",
         "[[Emile Voltron]]",
@@ -7510,7 +7804,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "[[Arcosphere Rousseau]]"
-      ]
+      ],
+      "parent": "Civilians-and-Media"
     },
     {
       "id": "vehicle-Snowball",
@@ -7591,6 +7886,39 @@
       ],
       "aliases": [],
       "summary": "",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
+      "id": "npc-Social-Solidarity-Personnel",
+      "title": "Social Solidarity Personnel",
+      "path": "wiki/pages/Social-Solidarity-Personnel.md",
+      "type": "npc",
+      "tags": [
+        "npc",
+        "roster"
+      ],
+      "links": [
+        "organization-Social-Solidarity",
+        "npc-Commissioner-Elise-Martin",
+        "npc-Director-General-Camille-Fournier",
+        "npc-Elena-Verona",
+        "npc-Inspector-Adrien-Martin",
+        "npc-Inspector-General-Marc-Villeneuve",
+        "npc-Sabine-Delaroy"
+      ],
+      "playerLinks": [
+        "organization-Social-Solidarity",
+        "npc-Commissioner-Elise-Martin",
+        "npc-Director-General-Camille-Fournier",
+        "npc-Elena-Verona",
+        "npc-Inspector-Adrien-Martin",
+        "npc-Inspector-General-Marc-Villeneuve",
+        "npc-Sabine-Delaroy"
+      ],
+      "aliases": [],
+      "summary": "NPC roster: Social Solidarity Personnel.",
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": []
@@ -7710,7 +8038,76 @@
         "[[Undersea Base Elyon]]",
         "[[Mercier Lookalike Survivor]]",
         "[[Clone Rebirth Program]]"
-      ]
+      ],
+      "parent": "SolSec-Personnel"
+    },
+    {
+      "id": "npc-SolSec-Personnel",
+      "title": "SolSec Personnel",
+      "path": "wiki/pages/SolSec-Personnel.md",
+      "type": "npc",
+      "tags": [
+        "npc",
+        "roster"
+      ],
+      "links": [
+        "organization-SolSec",
+        "npc-Agent-Luc-Deschamps",
+        "npc-Camille-Dufour",
+        "npc-Director-Adrian-Beaumont",
+        "npc-Francis-Adams",
+        "npc-Inspector-Marc-Valois",
+        "npc-Lieutenant-Baxter",
+        "npc-SolSec-Operative-at-Elyon"
+      ],
+      "playerLinks": [
+        "organization-SolSec",
+        "npc-Agent-Luc-Deschamps",
+        "npc-Camille-Dufour",
+        "npc-Director-Adrian-Beaumont",
+        "npc-Francis-Adams",
+        "npc-Inspector-Marc-Valois",
+        "npc-Lieutenant-Baxter",
+        "npc-SolSec-Operative-at-Elyon"
+      ],
+      "aliases": [],
+      "summary": "NPC roster: SolSec Personnel.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
+      "id": "npc-Solomani-Military-Personnel",
+      "title": "Solomani Military",
+      "path": "wiki/pages/Solomani-Military-Personnel.md",
+      "type": "npc",
+      "tags": [
+        "npc",
+        "roster"
+      ],
+      "links": [
+        "npc-Admiral-Henri-Duval",
+        "npc-Carlos",
+        "npc-Colonel-Victor-Almeida",
+        "npc-Commander-Lucien-Marchand",
+        "npc-General-Claire-Moreau",
+        "npc-General-Gruard",
+        "npc-Lieutenant-Colonel-Pablo-Garcia"
+      ],
+      "playerLinks": [
+        "npc-Admiral-Henri-Duval",
+        "npc-Carlos",
+        "npc-Colonel-Victor-Almeida",
+        "npc-Commander-Lucien-Marchand",
+        "npc-General-Claire-Moreau",
+        "npc-General-Gruard",
+        "npc-Lieutenant-Colonel-Pablo-Garcia"
+      ],
+      "aliases": [],
+      "summary": "NPC roster: Solomani Military.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
     },
     {
       "id": "item-Sunken-Ship-Boat",
@@ -8308,6 +8705,63 @@
         "[[Transstar]]",
         "[[Transstar Sector Exchange]]"
       ]
+    },
+    {
+      "id": "npc-Transstar-Personnel",
+      "title": "Transstar Personnel",
+      "path": "wiki/pages/Transstar-Personnel.md",
+      "type": "npc",
+      "tags": [
+        "npc",
+        "roster"
+      ],
+      "links": [
+        "organization-Transstar",
+        "npc-Crew-of-TSS-Profondeur",
+        "npc-Amelia-Torres",
+        "npc-Antoine-Mercier",
+        "npc-Armand-Rousselet",
+        "npc-Captain-Victor-Mendes",
+        "npc-Claire-Bouchard",
+        "npc-Commissioner-Isabelle-Fournier",
+        "npc-Crew-of-TSS-Profondeur",
+        "npc-Elena-Kovacs",
+        "npc-Emile-Voltron",
+        "npc-Etienne-Moreau",
+        "npc-Luc-Girard",
+        "npc-Lucien-Voss",
+        "npc-Mara-Kovalenko",
+        "npc-Nadine-Pelletier",
+        "npc-Philippe-Laurent",
+        "npc-Reena-Kessler",
+        "npc-Sarah-Chen"
+      ],
+      "playerLinks": [
+        "organization-Transstar",
+        "npc-Crew-of-TSS-Profondeur",
+        "npc-Amelia-Torres",
+        "npc-Antoine-Mercier",
+        "npc-Armand-Rousselet",
+        "npc-Captain-Victor-Mendes",
+        "npc-Claire-Bouchard",
+        "npc-Commissioner-Isabelle-Fournier",
+        "npc-Crew-of-TSS-Profondeur",
+        "npc-Elena-Kovacs",
+        "npc-Emile-Voltron",
+        "npc-Etienne-Moreau",
+        "npc-Luc-Girard",
+        "npc-Lucien-Voss",
+        "npc-Mara-Kovalenko",
+        "npc-Nadine-Pelletier",
+        "npc-Philippe-Laurent",
+        "npc-Reena-Kessler",
+        "npc-Sarah-Chen"
+      ],
+      "aliases": [],
+      "summary": "NPC roster: Transstar Personnel.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
     },
     {
       "id": "location-Transstar-Sector-Exchange",

@@ -158,11 +158,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Fort-Robespierre-Naval-Annex"
+      "Fort-Robespierre-Naval-Annex",
+      "Solomani-Military-Personnel"
     ],
     "keyLinks": [
       "[[Fort Robespierre Naval Annex]]"
     ],
+    "parent": "Solomani-Military-Personnel",
     "excerpt": "# Admiral Henri Duval *Commander, Jardin Naval Command* ## Overview Admiral Henri Duval commands Jardin Naval Command from the [[Fort Robespierre Naval Annex]] and is the senior naval officer assigned to the system. A strong advocate for expanding naval power across the Solomani Front, he sits at th"
   },
   {
@@ -193,11 +195,13 @@
     ],
     "backlinks": [
       "Arcosphere-Rousseau",
-      "Campaign"
+      "Campaign",
+      "Jardin-Government-and-Customs"
     ],
     "keyLinks": [
       "[[Arcosphere Rousseau]]"
     ],
+    "parent": "Jardin-Government-and-Customs",
     "excerpt": "# Adrien Pelletier *Governor of Rousseau* ## Overview Adrien Pelletier governs the Arcosphère Rousseau, the largest single structure on Jardin and home to nearly two billion permanent residents. A dedicated administrator, he genuinely believes the arcology is a working model of humanity's future and"
   },
   {
@@ -238,13 +242,15 @@
     ],
     "backlinks": [
       "Campaign",
-      "Customs-Immigration-Checkpoint-Harmony"
+      "Customs-Immigration-Checkpoint-Harmony",
+      "SolSec-Personnel"
     ],
     "keyLinks": [
       "[[Customs & Immigration Checkpoint Harmony]]",
       "[[SolSec]]",
       "[[Social Solidarity]]"
     ],
+    "parent": "SolSec-Personnel",
     "excerpt": "# Agent Luc Deschamps *SolSec Liaison Officer* ## Overview Agent Luc Deschamps is the [[SolSec]] liaison officer at [[Customs & Immigration Checkpoint Harmony]], officially responsible for interagency coordination and unofficially responsible for a good deal more. As the Solomani security service's "
   },
   {
@@ -342,6 +348,7 @@
       "Friday-Party-Congress-Hearing",
       "Hall-des-Futurs-Choisis",
       "Inspector-Marc-Valois",
+      "Jardin-Government-and-Customs",
       "Jardin-Syndicate",
       "Judith-Dumont-Carla",
       "Judith-Dumont-Carla",
@@ -411,6 +418,7 @@
       "Zoy-Damon"
     ],
     "keyLinks": [],
+    "parent": "Jardin-Government-and-Customs",
     "excerpt": "# Alain Mercier ## Basic Information **Full Name:** Alain Étienne Mercier **Species:** Human (Solomani) **Citizenship:** Solomani Confederation (Jardin) **Birth Year:** 1061 **Birthplace:** Nouvelle Sainte-Jeanne, Jardin **Occupation:** Minister of Genetics, Government of Jardin **Political Affiliat"
   },
   {
@@ -456,6 +464,10 @@
       "Krypton",
       "Luzon",
       "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
+      "Session-11-Salvage-in-the-Maelstrom",
       "Twylo"
     ],
     "keyLinks": [],
@@ -495,13 +507,15 @@
     ],
     "backlinks": [
       "Campaign",
-      "Transstar"
+      "Transstar",
+      "Transstar-Personnel"
     ],
     "keyLinks": [
       "[[Transstar]]",
       "[[Transstar]]",
       "[[SolSec]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Amelia Torres *Special Projects Coordinator* ## Overview Amelia Torres is [[Transstar]]'s Special Projects Coordinator, officially overseeing strategic transportation initiatives that no one can quite define. She appears whenever [[SolSec]] becomes involved, Party officials travel, or sensitive ca"
   },
   {
@@ -535,6 +549,7 @@
     "backlinks": [
       "Campaign",
       "Emma-Colbert-Laura",
+      "Independent-and-Underworld-Contacts",
       "Session-5-The-Oduya",
       "Session-5-The-Oduya",
       "Sunken-Ship-Boat",
@@ -544,6 +559,7 @@
       "[[Emma Colbert (Laura)]]",
       "[[Oduya]]"
     ],
+    "parent": "Independent-and-Underworld-Contacts",
     "excerpt": "# Anita Singh ## Overview Anita Singh is one of [[Emma Colbert (Laura)]]'s contacts. She is a sharp-witted entrepreneur whose logistics consortium quietly controls warehousing, orbital freight handling, and labor contracts across several Confederation starports. ## Session 5 During [[Session 5 - The"
   },
   {
@@ -578,12 +594,14 @@
     ],
     "backlinks": [
       "Campaign",
+      "Transstar-Personnel",
       "Transstar-Sector-Exchange"
     ],
     "keyLinks": [
       "[[Transstar Sector Exchange]]",
       "[[Transstar]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Antoine Mercier *Executive Director, Solomani Front Operations* ## Overview Antoine Mercier is Executive Director of Solomani Front Operations for [[Transstar]] and the most powerful Transstar executive on Jardin. He is frequently rumored to wield more real influence than several planetary ministe"
   },
   {
@@ -765,12 +783,14 @@
     ],
     "backlinks": [
       "Campaign",
-      "Transstar"
+      "Transstar",
+      "Transstar-Personnel"
     ],
     "keyLinks": [
       "[[Transstar]]",
       "[[Transstar]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Armand Rousselet *Senior Customs Liaison* ## Overview Armand Rousselet is [[Transstar]]'s Senior Customs Liaison, working the seam between the company and Jardin's customs authorities. Thirty years of finding legal solutions to impossible problems have earned him the hatred of many smugglers and t"
   },
   {
@@ -889,13 +909,15 @@
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Social-Solidarity",
-      "SolSec"
+      "SolSec",
+      "SolSec-Personnel"
     ],
     "keyLinks": [
       "[[Providence]]",
       "[[Alain Mercier]]",
       "[[Mark Duncan]]"
     ],
+    "parent": "SolSec-Personnel",
     "excerpt": "# Camille Dufour ## Session 8 - The Price of Clearing Your Name [[Session 8 - The Price of Clearing Your Name]] [[Director Adrian Beaumont]] alleges Camille was a SolSec defector helping distort Mercier's investigation and arrange a controlled replacement. He says he removed her A7 eligibility and o"
   },
   {
@@ -915,6 +937,15 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Transstar Personnel",
+      "Solomani Military",
+      "SolSec Personnel",
+      "Social Solidarity Personnel",
+      "Jardin Government and Customs",
+      "Science and Education",
+      "Free Arden Research Personnel",
+      "Independent and Underworld Contacts",
+      "Civilians and Media",
       "Session 11 - Salvage in the Maelstrom",
       "Session 11 - Salvage in the Maelstrom",
       "Moriarty's Maelstrom",
@@ -1091,6 +1122,15 @@
       "Table Rules"
     ],
     "playerLinks": [
+      "Transstar Personnel",
+      "Solomani Military",
+      "SolSec Personnel",
+      "Social Solidarity Personnel",
+      "Jardin Government and Customs",
+      "Science and Education",
+      "Free Arden Research Personnel",
+      "Independent and Underworld Contacts",
+      "Civilians and Media",
       "Session 11 - Salvage in the Maelstrom",
       "Session 11 - Salvage in the Maelstrom",
       "Moriarty's Maelstrom",
@@ -1284,7 +1324,7 @@
       "[[Remi Beauchamp]]",
       "[[Sabine Caron]]"
     ],
-    "excerpt": "# Sparks From the Past ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] Chapter 2 begins thirty days after the presidential audience. In [[Session 11 - Salvage in the Maelstrom]], the crew boards [[Moriarty's Maelstrom]], accepts an outstanding [[Jardin-Onward Mail "
+    "excerpt": "# Sparks From the Past ## NPC Directory - [[Transstar Personnel]] - [[Solomani Military]] - [[SolSec Personnel]] - [[Social Solidarity Personnel]] - [[Jardin Government and Customs]] - [[Science and Education]] - [[Free Arden Research Personnel]] - [[Independent and Underworld Contacts]] - [[Civilia"
   },
   {
     "id": "3:Captain-Victor-Mendes",
@@ -1322,12 +1362,14 @@
     "backlinks": [
       "Campaign",
       "Port-Sainte-Jeanne-Downport",
-      "Transstar"
+      "Transstar",
+      "Transstar-Personnel"
     ],
     "keyLinks": [
       "[[Port Sainte-Jeanne Downport]]",
       "[[Transstar]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Captain Victor Mendes *Senior Transstar Freight Captain* ## Overview Captain Victor Mendes is a respected merchant captain known throughout the [[Port Sainte-Jeanne Downport]] community and a senior freight captain for [[Transstar]]. A former Confederation Navy petty officer, he now commands the f"
   },
   {
@@ -1359,11 +1401,13 @@
       "Session 1 - Official Business"
     ],
     "backlinks": [
-      "Campaign"
+      "Campaign",
+      "Solomani-Military-Personnel"
     ],
     "keyLinks": [
       "[[Cass Pien (Kolb)]]"
     ],
+    "parent": "Solomani-Military-Personnel",
     "excerpt": "# Carlos ## Overview Carlos is an old shipboard acquaintance mentioned when [[Cass Pien (Kolb)]] and another veteran recognized each other from service aboard the Venture. He used to run a poker game and is remembered as a cheat and poor bluffer, though still \"loyal to the party\" in the joking recol"
   },
   {
@@ -1518,6 +1562,7 @@
       "Dan-Araujo-Josh",
       "Etienne-Marchand",
       "Identity-Veils",
+      "Jardin-Government-and-Customs",
       "Le-Palais-de-Continuit",
       "Les-Jardins-Ferm-s",
       "Lucin",
@@ -1531,6 +1576,7 @@
       "[[Lucin]]",
       "[[Les Jardins Fermés]]"
     ],
+    "parent": "Jardin-Government-and-Customs",
     "excerpt": "# Chief Helene Marchand ## Overview Chief Helene Marchand is identified by a gold plaque as Chief of Staff of the President. During [[Session 2 - Masks and Markers]], the group delivered Lucin's crate to a secured residence bearing her name. ## Session 2 The group arrived at Marchand's address on Lu"
   },
   {
@@ -1611,6 +1657,45 @@
     "excerpt": "# Ciernan Seanislav (Peter) ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] No individual participation is recorded in [[Session 11 - Salvage in the Maelstrom]]. The GM moves Peter's old actor out of the active list while correcting Varian's shotgun-guitar assignme"
   },
   {
+    "id": "3:Civilians-and-Media",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Civilians-and-Media",
+    "title": "Civilians and Media",
+    "category": "npc",
+    "summary": "NPC roster: Civilians and Media.",
+    "tags": [
+      "npc",
+      "roster"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Jardin",
+      "Juliette Mercier",
+      "Nadia Giroux",
+      "Pierre Gauthier",
+      "Roman Juma",
+      "Sister Celeste Moreau"
+    ],
+    "playerLinks": [
+      "Jardin",
+      "Juliette Mercier",
+      "Nadia Giroux",
+      "Pierre Gauthier",
+      "Roman Juma",
+      "Sister Celeste Moreau"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Civilians and Media Journalists, public voices, activists, and community figures encountered or available as contacts around [[Jardin]]. ## Roster - [[Juliette Mercier]] - Senior Editor, Jardin Today at Quartier Danton. - [[Nadia Giroux]] - Investigative Journalist at Arcosphere Rousseau. - [[Pier"
+  },
+  {
     "id": "3:Claire-Bouchard",
     "campaignId": 3,
     "campaignName": "Sparks of the Past",
@@ -1666,13 +1751,15 @@
       "Session-3-Transstar-Day",
       "Timeline",
       "Transstar",
-      "Transstar-Employment-Contract"
+      "Transstar-Employment-Contract",
+      "Transstar-Personnel"
     ],
     "keyLinks": [
       "[[Transstar]]",
       "[[Transstar Employment Contract]]",
       "[[Aquatic Salvage Project]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Claire Bouchard *Highport Operations Manager* ## Overview Claire Bouchard manages Highport operations for [[Transstar]] at Port Sainte-Jeanne, coordinating thousands of arrivals and departures every week. She has a reputation for absolute efficiency: nothing surprises her, nothing delays her, and "
   },
   {
@@ -1708,6 +1795,7 @@
     "backlinks": [
       "Free-Arden-Research-Facility",
       "Free-Arden-Research-Facility",
+      "Free-Arden-Research-Personnel",
       "Professor-Moreau",
       "Session-10-Cleared-for-Shadow-Work",
       "Session-9-The-Doctors-Bargain",
@@ -1715,6 +1803,7 @@
       "Session-9-The-Doctors-Bargain"
     ],
     "keyLinks": [],
+    "parent": "Free-Arden-Research-Personnel",
     "cover": "wiki/media/Claire-Montfort.jpg",
     "excerpt": "# Claire Montfort ![Claire Montfort portrait](/wiki/media/Claire-Montfort.jpg) *Administrative Director* [[Session 9 - The Doctor's Bargain]] identifies Montfort as administrative director at the [[Free Arden Research Facility]]. She controls access, staff assignments, research support, and allocati"
   },
@@ -1840,12 +1929,14 @@
     ],
     "backlinks": [
       "Campaign",
+      "Independent-and-Underworld-Contacts",
       "Quartier-Sainte-Libert"
     ],
     "keyLinks": [
       "[[Quartier Sainte-Liberté]]",
       "[[Jardin Syndicate]]"
     ],
+    "parent": "Independent-and-Underworld-Contacts",
     "excerpt": "# Colette Moreau *President, Liberty Merchants Association* ## Overview Colette Moreau presides over the Liberty Merchants Association and is one of the most influential civilian leaders in [[Quartier Sainte-Liberté]], the capital's neon-lit entertainment and data-market district. She speaks for the"
   },
   {
@@ -1878,11 +1969,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Fort-Robespierre-Naval-Annex"
+      "Fort-Robespierre-Naval-Annex",
+      "Solomani-Military-Personnel"
     ],
     "keyLinks": [
       "[[Fort Robespierre Naval Annex]]"
     ],
+    "parent": "Solomani-Military-Personnel",
     "excerpt": "# Colonel Victor Almeida *Commandant, Mech Combat Academy* ## Overview Colonel Victor Almeida is Commandant of the Mech Combat Academy at the [[Fort Robespierre Naval Annex]] and one of the Confederation's foremost experts on walker warfare. A hero among mech pilots, he trains the crews who operate "
   },
   {
@@ -1919,11 +2012,13 @@
     "backlinks": [
       "Free-Arden-Research-Facility",
       "Free-Arden-Research-Facility",
+      "Free-Arden-Research-Personnel",
       "Session-9-The-Doctors-Bargain",
       "Session-9-The-Doctors-Bargain",
       "Session-9-The-Doctors-Bargain"
     ],
     "keyLinks": [],
+    "parent": "Free-Arden-Research-Personnel",
     "cover": "wiki/media/Remi-Leduc.jpg",
     "excerpt": "# Commandant Rémi Leduc ![Commandant Rémi Leduc portrait](/wiki/media/Remi-Leduc.jpg) *Security Chief* Staff records examined in [[Session 9 - The Doctor's Bargain]] identify the commander of the [[Free Arden Research Facility]] as a former SolSec security specialist who spent roughly ten years prot"
   },
@@ -1957,11 +2052,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Fort-Robespierre-Naval-Annex"
+      "Fort-Robespierre-Naval-Annex",
+      "Solomani-Military-Personnel"
     ],
     "keyLinks": [
       "[[Fort Robespierre Naval Annex]]"
     ],
+    "parent": "Solomani-Military-Personnel",
     "excerpt": "# Commander Lucien Marchand *Director, Orbital Transfer Operations* ## Overview Commander Lucien Marchand directs Orbital Transfer Operations at the [[Fort Robespierre Naval Annex]], controlling military movement between Jardin's surface and orbit. Few officers shape daily operations more, because n"
   },
   {
@@ -1998,12 +2095,14 @@
     ],
     "backlinks": [
       "Campaign",
+      "Jardin-Government-and-Customs",
       "Port-Sainte-Jeanne-Downport"
     ],
     "keyLinks": [
       "[[Port Sainte-Jeanne Downport]]",
       "[[Jardin Syndicate]]"
     ],
+    "parent": "Jardin-Government-and-Customs",
     "excerpt": "# Commander Sophie Durand *Port Security Directorate* ## Overview Commander Sophie Durand of the Port Security Directorate is a veteran investigator known for her relentless pursuit of organized crime at [[Port Sainte-Jeanne Downport]]. The downport is the [[Jardin Syndicate]]'s favorite seam — wher"
   },
   {
@@ -2040,12 +2139,14 @@
     ],
     "backlinks": [
       "Campaign",
-      "Customs-Immigration-Checkpoint-Harmony"
+      "Customs-Immigration-Checkpoint-Harmony",
+      "Social-Solidarity-Personnel"
     ],
     "keyLinks": [
       "[[Customs & Immigration Checkpoint Harmony]]",
       "[[Social Solidarity]]"
     ],
+    "parent": "Social-Solidarity-Personnel",
     "excerpt": "# Commissioner Elise Martin *Directorate of Citizen Integrity* ## Overview Commissioner Elise Martin coordinates [[Social Solidarity]] operations within [[Customs & Immigration Checkpoint Harmony]] through its Directorate of Citizen Integrity. Where the customs officers watch cargo and papers, Marti"
   },
   {
@@ -2078,11 +2179,13 @@
     ],
     "backlinks": [
       "Campaign",
+      "Transstar-Personnel",
       "Transstar-Sector-Exchange"
     ],
     "keyLinks": [
       "[[Transstar Sector Exchange]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Commissioner Isabelle Fournier *Chief Commissioner, Exchange Security Bureau* ## Overview Commissioner Isabelle Fournier heads the Exchange Security Bureau, the corporate police force of the [[Transstar Sector Exchange]]. She is respected, feared, and — according to official statements — incorrupt"
   },
   {
@@ -2117,7 +2220,8 @@
       "Dr-Amelie-Rousseau",
       "Dr-Amelie-Rousseau",
       "Mentor-Jean-Mercier",
-      "Mentor-Jean-Mercier"
+      "Mentor-Jean-Mercier",
+      "Science-and-Education-Personnel"
     ],
     "keyLinks": [],
     "parent": "Jardin",
@@ -2170,7 +2274,9 @@
     "backlinks": [
       "Campaign",
       "Campaign",
-      "Campaign"
+      "Campaign",
+      "Transstar-Personnel",
+      "Transstar-Personnel"
     ],
     "keyLinks": [
       "[[TSS Profondeur]]",
@@ -2179,6 +2285,7 @@
       "[[Remi Beauchamp]]",
       "[[Sabine Caron]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Crew of TSS Profondeur ## Public Face The crew of the [[TSS Profondeur]] is the small Transstar team assigned to run the party's first [[Aquatic Salvage Project]] shift. They are experienced, practical, and used to undersea operations, but the vessel is notably under-crewed after experienced hands"
   },
   {
@@ -2480,9 +2587,11 @@
       "Session-10-Cleared-for-Shadow-Work",
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-8-The-Price-of-Clearing-Your-Name",
-      "SolSec"
+      "SolSec",
+      "SolSec-Personnel"
     ],
     "keyLinks": [],
+    "parent": "SolSec-Personnel",
     "excerpt": "# Director Adrian Beaumont ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] Duprey confirms receiving Beaumont's report warning that the crew might return with evidence. This helps explain the presidential audience and validates his referral. His present location, exa"
   },
   {
@@ -2516,11 +2625,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Cr-che-District-14"
+      "Cr-che-District-14",
+      "Science-and-Education-Personnel"
     ],
     "keyLinks": [
       "[[Crèche District 14]]"
     ],
+    "parent": "Science-and-Education-Personnel",
     "excerpt": "# Director Elise Fournier *Administrator of District 14* ## Overview Director Elise Fournier administers [[Crèche District 14]], one of the state creche districts where Jardin raises children communally under the Perfection System. Widely respected and known across the world as \"the Mother of a Mill"
   },
   {
@@ -2559,12 +2670,14 @@
       "Campaign",
       "Session-6-Ghosts-in-the-Bloodline",
       "Session-6-Ghosts-in-the-Bloodline",
-      "Social-Solidarity"
+      "Social-Solidarity",
+      "Social-Solidarity-Personnel"
     ],
     "keyLinks": [
       "[[Social Solidarity]]",
       "[[Leo Duprey]]"
     ],
+    "parent": "Social-Solidarity-Personnel",
     "excerpt": "# Director-General Camille Fournier *Head of the Ministry of Social Solidarity* ## Overview Director-General Camille Fournier is the current head of the Ministry of [[Social Solidarity]], Jardin's internal security and social-management apparatus. A career administrator and loyal supporter of the Pe"
   },
   {
@@ -2600,12 +2713,14 @@
     "backlinks": [
       "Campaign",
       "Director-Adrian-Beaumont",
+      "Jardin-Government-and-Customs",
       "Port-Sainte-Jeanne-Downport",
       "Session-8-The-Price-of-Clearing-Your-Name"
     ],
     "keyLinks": [
       "[[Port Sainte-Jeanne Downport]]"
     ],
+    "parent": "Jardin-Government-and-Customs",
     "excerpt": "# Director Luc Beaumont *Port Authority Director* ## Overview Director Luc Beaumont runs the Port Authority at [[Port Sainte-Jeanne Downport]], overseeing the largest transportation facility on Jardin. Pragmatic and politically skilled, he keeps cargo, passengers, and naval traffic moving through th"
   },
   {
@@ -2638,11 +2753,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Customs-Immigration-Checkpoint-Harmony"
+      "Customs-Immigration-Checkpoint-Harmony",
+      "Jardin-Government-and-Customs"
     ],
     "keyLinks": [
       "[[Customs & Immigration Checkpoint Harmony]]"
     ],
+    "parent": "Jardin-Government-and-Customs",
     "excerpt": "# Director Simone Laurent *Chief Administrator, Checkpoint Harmony* ## Overview Director Simone Laurent is Chief Administrator of [[Customs & Immigration Checkpoint Harmony]], responsible for its overall operation and known for exceptional efficiency. The checkpoint is where arrivals are sorted, ass"
   },
   {
@@ -2777,11 +2894,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Cr-che-District-14"
+      "Cr-che-District-14",
+      "Science-and-Education-Personnel"
     ],
     "keyLinks": [
       "[[Crèche District 14]]"
     ],
+    "parent": "Science-and-Education-Personnel",
     "excerpt": "# Dr. Amelie Rousseau *Chief Developmental Psychologist* ## Overview Dr. Amelie Rousseau is Chief Developmental Psychologist for [[Crèche District 14]], and her research shapes educational policy across Jardin. She studies how the state's communally raised children develop, and her findings feed dir"
   },
   {
@@ -2825,6 +2944,7 @@
       "Domirina",
       "Free-Arden-Research-Facility",
       "Free-Arden-Research-Facility",
+      "Free-Arden-Research-Personnel",
       "GL15",
       "Presidential-Investigation-Mandate",
       "Session-10-Cleared-for-Shadow-Work",
@@ -2834,6 +2954,7 @@
       "Session-9-The-Doctors-Bargain"
     ],
     "keyLinks": [],
+    "parent": "Free-Arden-Research-Personnel",
     "cover": "wiki/media/Anais-Bellanger.jpg",
     "excerpt": "# Dr. Anaïs Bellanger ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] Remains the extracted passenger returning to Jardin; the user/GM confirms references to Claire Montfort in the Game 10 recap are naming slips. She is informed of the fuel emergency, reaches the pal"
   },
@@ -2867,11 +2988,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Les-Jardins-Ferm-s"
+      "Les-Jardins-Ferm-s",
+      "Science-and-Education-Personnel"
     ],
     "keyLinks": [
       "[[Les Jardins Fermés]]"
     ],
+    "parent": "Science-and-Education-Personnel",
     "excerpt": "# Dr. Gabriel Laurent *Director of Xenobiology* ## Overview Dr. Gabriel Laurent directs Xenobiology at [[Les Jardins Fermés]] and rarely appears in public. His work inside Dome Nine — the Xenobiological Annex — has generated considerable speculation, none of it confirmed. On a world already nervous "
   },
   {
@@ -2904,11 +3027,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Les-Jardins-Ferm-s"
+      "Les-Jardins-Ferm-s",
+      "Science-and-Education-Personnel"
     ],
     "keyLinks": [
       "[[Les Jardins Fermés]]"
     ],
+    "parent": "Science-and-Education-Personnel",
     "excerpt": "# Dr. Isabelle Fournier *Director of Medical Botany* ## Overview Dr. Isabelle Fournier directs Medical Botany at [[Les Jardins Fermés]] and is responsible for multiple breakthrough therapies drawn from the Gardens' living pharmacopeia. Her medical achievements have made her a popular public figure, "
   },
   {
@@ -2950,6 +3075,7 @@
       "Hall-des-Futurs-Choisis",
       "Mobile-Data-Tube",
       "Professor-Moreau",
+      "Science-and-Education-Personnel",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
@@ -2962,6 +3088,7 @@
       "[[Mobile Data Tube]]",
       "[[Mercier Genetic Findings]]"
     ],
+    "parent": "Science-and-Education-Personnel",
     "excerpt": "# Dr. Luc Moreau ## Overview Dr. Luc Moreau is a scientist or technical researcher at the [[Hall des Futurs Choisis]]. During [[Session 2 - Masks and Markers]], the party saw him leave a secured floor looking anxious and enter a public bathroom despite presumably having access to facilities on his o"
   },
   {
@@ -3002,13 +3129,15 @@
     ],
     "backlinks": [
       "Campaign",
-      "Les-Jardins-Ferm-s"
+      "Les-Jardins-Ferm-s",
+      "Science-and-Education-Personnel"
     ],
     "keyLinks": [
       "[[Les Jardins Fermés]]",
       "[[Leo Duprey]]",
       "[[Alain Mercier]]"
     ],
+    "parent": "Science-and-Education-Personnel",
     "excerpt": "# Dr. Sophie Delacroix *Director-General of the Gardens* ## Overview Dr. Sophie Delacroix is Director-General of [[Les Jardins Fermés]], the sealed biological research complex the Ministry of Genetics runs at the heart of Jardin's Perfection System. Regarded as one of the leading scientific minds in"
   },
   {
@@ -3044,11 +3173,13 @@
     "backlinks": [
       "Free-Arden-Research-Facility",
       "Free-Arden-Research-Facility",
+      "Free-Arden-Research-Personnel",
       "Session-9-The-Doctors-Bargain",
       "Session-9-The-Doctors-Bargain",
       "Session-9-The-Doctors-Bargain"
     ],
     "keyLinks": [],
+    "parent": "Free-Arden-Research-Personnel",
     "cover": "wiki/media/Elodie-Vasseur.jpg",
     "excerpt": "# Dr. Élodie Vasseur ![Dr. Élodie Vasseur portrait](/wiki/media/Elodie-Vasseur.jpg) *Director of Research* In [[Session 9 - The Doctor's Bargain]], staff records identify Vassar as research chief of the [[Free Arden Research Facility]]. Her age and CV suggest involvement in the original advanced-clo"
   },
@@ -3097,6 +3228,7 @@
       "Campaign",
       "Emma-Colbert-Laura",
       "Film",
+      "Independent-and-Underworld-Contacts",
       "Pilgrim",
       "Session-11-Salvage-in-the-Maelstrom",
       "Session-11-Salvage-in-the-Maelstrom",
@@ -3106,6 +3238,7 @@
       "Umbrella-Bird"
     ],
     "keyLinks": [],
+    "parent": "Independent-and-Underworld-Contacts",
     "excerpt": "# Edmund Price ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] Price hails the crew while they approach [[Film]] in the [[Pilgrim]] system. His business, **We Price for Less**, specializes in refurbishing obsolete starships and undocumented vessels. He supplies coo"
   },
   {
@@ -3138,12 +3271,14 @@
     ],
     "backlinks": [
       "Campaign",
-      "Transstar"
+      "Transstar",
+      "Transstar-Personnel"
     ],
     "keyLinks": [
       "[[Transstar]]",
       "[[Transstar]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Elena Kovacs *Taj Mahal Class Purser* ## Overview Elena Kovacs is a purser on [[Transstar]]'s Taj Mahal-class liner SS Nouvelle Aube, overseeing high-passage travel for billionaires, admirals, diplomats, and celebrities without breaking a sweat. She possesses enough overheard gossip to destabilize"
   },
   {
@@ -3190,6 +3325,7 @@
       "Mercier-Frame-Up",
       "Session-1-Official-Business",
       "Social-Solidarity",
+      "Social-Solidarity-Personnel",
       "Timeline",
       "Victor-Mendes-Steinbach"
     ],
@@ -3197,6 +3333,7 @@
       "[[Social Solidarity]]",
       "[[Mercier Assassination]]"
     ],
+    "parent": "Social-Solidarity-Personnel",
     "excerpt": "# Elena Verona ## Overview Elena Verona is a commissar of [[Social Solidarity]] who arrived at the [[Hall des Futurs Choisis]] after the [[Mercier Assassination]]. The transcript first presents her over the speakers as \"Elena Verona, Commissar of Social Solidarity,\" though later table speech also ca"
   },
   {
@@ -3262,12 +3399,14 @@
       "Timeline",
       "Transstar",
       "Transstar-Ghost-Ship-Fuel-Fraud",
+      "Transstar-Personnel",
       "Transstar-Ship-Graveyard",
       "Twylo",
       "Umbrella-Bird",
       "Zoy-Damon"
     ],
     "keyLinks": [],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Emile Voltron ## Rescue In [[Session 11 - Salvage in the Maelstrom]], [[Dan Araujo (Josh)]] finds a still-powered low berth aboard [[Umbrella Bird]] in the [[Transstar Ship Graveyard]]. Its power has fluctuated, and its occupant has serious decompression-related injuries. [[0-31 Saichi Maru (Annet"
   },
   {
@@ -3477,11 +3616,13 @@
     ],
     "backlinks": [
       "Campaign",
+      "Jardin-Government-and-Customs",
       "Port-Sainte-Jeanne-Downport"
     ],
     "keyLinks": [
       "[[Port Sainte-Jeanne Downport]]"
     ],
+    "parent": "Jardin-Government-and-Customs",
     "excerpt": "# Étienne Marchand *Customs Commissioner* ## Overview Étienne Marchand is Customs Commissioner at [[Port Sainte-Jeanne Downport]] — a nightmare for smugglers and a hero to accountants. He enforces the identity and cargo controls that make leaving Jardin directly so difficult, the very controls that "
   },
   {
@@ -3518,13 +3659,15 @@
     ],
     "backlinks": [
       "Campaign",
-      "Transstar"
+      "Transstar",
+      "Transstar-Personnel"
     ],
     "keyLinks": [
       "[[Transstar]]",
       "[[Transstar]]",
       "[[SolSec]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Étienne Moreau *Regional Director, Jardin Subsector* ## Overview Étienne Moreau is [[Transstar]]'s Regional Director for the Jardin Subsector and the senior Transstar executive on the ground. Polished, intelligent, and politically connected, he views transportation as the nervous system of civiliz"
   },
   {
@@ -3556,9 +3699,11 @@
       "Session 9 - The Doctor's Bargain"
     ],
     "backlinks": [
-      "Free-Arden-Research-Facility"
+      "Free-Arden-Research-Facility",
+      "Free-Arden-Research-Personnel"
     ],
     "keyLinks": [],
+    "parent": "Free-Arden-Research-Personnel",
     "cover": "wiki/media/Etienne-Roussel.jpg",
     "excerpt": "# Étienne Roussel ![Étienne Roussel portrait](/wiki/media/Etienne-Roussel.jpg) *Logistics Supervisor* This character belongs to the original [[Free Arden Research Facility]] cast. The crew has not identified or encountered this individual in [[Session 9 - The Doctor's Bargain]]."
   },
@@ -3729,9 +3874,7 @@
       "Atlas",
       "Edmund-Price",
       "Emile-Voltron",
-      "Pilgrim",
-      "Session-11-Salvage-in-the-Maelstrom",
-      "Session-11-Salvage-in-the-Maelstrom"
+      "Pilgrim"
     ],
     "keyLinks": [],
     "excerpt": "# Film [[Session 11 - Salvage in the Maelstrom]] identifies Film as the port destination within [[Pilgrim]], not a second interstellar jump. The approach from the arrival area is estimated at eight to ten hours before the [[Edmund Price]] detour. The party favors its Class B port and services over o"
@@ -3829,9 +3972,11 @@
       "Judith-Dumont-Carla",
       "Krypton",
       "Session-7-Echoes-Beneath-the-Sea",
-      "Session-7-Echoes-Beneath-the-Sea"
+      "Session-7-Echoes-Beneath-the-Sea",
+      "SolSec-Personnel"
     ],
     "keyLinks": [],
+    "parent": "SolSec-Personnel",
     "excerpt": "# Francis Adams ## Identity [[Emma Colbert (Laura)]] remembers Francis as the man who recruited her into [[SolSec]] and later died in a car explosion. In [[Session 7 - Echoes Beneath the Sea]], she meets a counterpart in the [[Hidden Clone Community]]. He recognizes Emma and assumes she is a rescued"
   },
   {
@@ -3945,6 +4090,7 @@
       "Dr-Annalis-Bellinger",
       "Dr-Vassar",
       "Etienne-Roussel",
+      "Free-Arden-Research-Personnel",
       "Julien-Arnaud",
       "Mariel-Fonter",
       "Nicholas-Perrin",
@@ -3954,6 +4100,51 @@
     ],
     "keyLinks": [],
     "excerpt": "# Institut de Continuité Biologique The crew infiltrates this installation on [[Domirina]], the second research moon of [[Free Arden]], in [[Session 9 - The Doctor's Bargain]]. The original NPC reference names it Institut de Continuité Biologique. Free Arden Research Facility remains an alias and th"
+  },
+  {
+    "id": "3:Free-Arden-Research-Personnel",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Free-Arden-Research-Personnel",
+    "title": "Free Arden Research Personnel",
+    "category": "npc",
+    "summary": "NPC roster: Free Arden Research Personnel.",
+    "tags": [
+      "npc",
+      "roster"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Free Arden Research Facility",
+      "Claire Montfort",
+      "Commandant Rémi Leduc",
+      "Dr. Anaïs Bellanger",
+      "Dr. Élodie Vasseur",
+      "Mireille Fournier",
+      "Nicolas Perrin",
+      "Professor Lucien Moreau",
+      "Étienne Roussel",
+      "Julien Arnaud, Subject D-114"
+    ],
+    "playerLinks": [
+      "Free Arden Research Facility",
+      "Claire Montfort",
+      "Commandant Rémi Leduc",
+      "Dr. Anaïs Bellanger",
+      "Dr. Élodie Vasseur",
+      "Mireille Fournier",
+      "Nicolas Perrin",
+      "Professor Lucien Moreau"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Free Arden Research Personnel Personnel and subjects associated with [[Free Arden Research Facility]]. Their individual records distinguish encounters during play from unplayed preparation. Inclusion here does not establish complicity in the facility's activities. ## Roster - [[Claire Montfort]] -"
   },
   {
     "id": "3:Friday-Party-Congress-Hearing",
@@ -4081,11 +4272,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Fort-Robespierre-Naval-Annex"
+      "Fort-Robespierre-Naval-Annex",
+      "Solomani-Military-Personnel"
     ],
     "keyLinks": [
       "[[Fort Robespierre Naval Annex]]"
     ],
+    "parent": "Solomani-Military-Personnel",
     "excerpt": "# General Claire Moreau *Commander, Marine Forces Jardin* ## Overview General Claire Moreau commands Marine Forces Jardin, responsible for all marine training and deployment operations run out of the [[Fort Robespierre Naval Annex]]. Widely respected by frontline personnel, she leads the ground and "
   },
   {
@@ -4117,9 +4310,11 @@
     ],
     "backlinks": [
       "Session-10-Cleared-for-Shadow-Work",
-      "Session-10-Cleared-for-Shadow-Work"
+      "Session-10-Cleared-for-Shadow-Work",
+      "Solomani-Military-Personnel"
     ],
     "keyLinks": [],
+    "parent": "Solomani-Military-Personnel",
     "excerpt": "# General Gruard In [[Session 10 - Cleared for Shadow Work]], orbital authorities tell the apparent SolSec craft to land at [[Fort Robespierre Naval Annex]] for a short secure upload of pirate information. The order cites General Gruard, who does not want the data transmitted openly. The party fears"
   },
   {
@@ -4571,6 +4766,53 @@
     "excerpt": "# Identity Veils ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] Duprey offers ten fresh veils to the group for future cover work. The old depleted units are not recharged, and a machine to manufacture fresh disguises is not granted. Permanent appearance changes are "
   },
   {
+    "id": "3:Independent-and-Underworld-Contacts",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Independent-and-Underworld-Contacts",
+    "title": "Independent and Underworld Contacts",
+    "category": "npc",
+    "summary": "NPC roster: Independent and Underworld Contacts.",
+    "tags": [
+      "npc",
+      "roster"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Colette Moreau",
+      "Edmund Price",
+      "Jacques Martin",
+      "Keith Morris",
+      "Lucien Roche",
+      "Lucin",
+      "Marcel Delphine",
+      "Mark Duncan",
+      "Nico Gay",
+      "Anita Singh",
+      "Sergey Sun"
+    ],
+    "playerLinks": [
+      "Colette Moreau",
+      "Edmund Price",
+      "Jacques Martin",
+      "Keith Morris",
+      "Lucien Roche",
+      "Lucin",
+      "Marcel Delphine",
+      "Mark Duncan",
+      "Nico Gay"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Independent and Underworld Contacts Independent traders, brokers, service providers, personal contacts, and underworld figures. Being listed here does not imply criminal membership: individual pages identify the actual relationship. ## Roster - [[Colette Moreau]] - President, Liberty Merchants Ass"
+  },
+  {
     "id": "3:Inspector-Adrien-Martin",
     "campaignId": 3,
     "campaignName": "Sparks of the Past",
@@ -4608,13 +4850,15 @@
     ],
     "backlinks": [
       "Campaign",
-      "Quartier-Sainte-Libert"
+      "Quartier-Sainte-Libert",
+      "Social-Solidarity-Personnel"
     ],
     "keyLinks": [
       "[[Quartier Sainte-Liberté]]",
       "[[Social Solidarity]]",
       "[[Jardin Syndicate]]"
     ],
+    "parent": "Social-Solidarity-Personnel",
     "excerpt": "# Inspector Adrien Martin *Social Solidarity Liaison* ## Overview Inspector Adrien Martin is the [[Social Solidarity]] liaison for [[Quartier Sainte-Liberté]], responsible for maintaining relations between the district's organizations and the government. It is an extremely difficult job: he must kee"
   },
   {
@@ -4649,11 +4893,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Customs-Immigration-Checkpoint-Harmony"
+      "Customs-Immigration-Checkpoint-Harmony",
+      "Jardin-Government-and-Customs"
     ],
     "keyLinks": [
       "[[Customs & Immigration Checkpoint Harmony]]"
     ],
+    "parent": "Jardin-Government-and-Customs",
     "excerpt": "# Inspector Gabriel Rousseau *Senior Customs Officer* ## Overview Inspector Gabriel Rousseau is a senior customs officer at [[Customs & Immigration Checkpoint Harmony]] and a legend among anti-smuggling investigators. He knows the tells of a forged identity and a doctored manifest the way other peop"
   },
   {
@@ -4686,11 +4932,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Social-Solidarity"
+      "Social-Solidarity",
+      "Social-Solidarity-Personnel"
     ],
     "keyLinks": [
       "[[Social Solidarity]]"
     ],
+    "parent": "Social-Solidarity-Personnel",
     "excerpt": "# Inspector-General Marc Villeneuve *Commander, Directorate of Social Stability* ## Overview Inspector-General Marc Villeneuve commands the Directorate of Social Stability within [[Social Solidarity]] and is widely feared by dissident organizations. His directorate is the hard edge of the ministry —"
   },
   {
@@ -4762,6 +5010,7 @@
       "Social-Solidarity",
       "SolSec",
       "SolSec-Operative-at-Elyon",
+      "SolSec-Personnel",
       "Timeline"
     ],
     "keyLinks": [
@@ -4769,6 +5018,7 @@
       "[[Social Solidarity]]",
       "[[Hall des Futurs Choisis]]"
     ],
+    "parent": "SolSec-Personnel",
     "excerpt": "# Inspector Marc Valois ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] The crew speaks in his favor to the president, explicitly distinguishing the original on-world investigator from Beaumont. The GM grants him a promotion. The new rank, posting, and details of a f"
   },
   {
@@ -4803,12 +5053,14 @@
     ],
     "backlinks": [
       "Arcosphere-Rousseau",
-      "Campaign"
+      "Campaign",
+      "Independent-and-Underworld-Contacts"
     ],
     "keyLinks": [
       "[[Arcosphere Rousseau]]",
       "[[Jardin Syndicate]]"
     ],
+    "parent": "Independent-and-Underworld-Contacts",
     "excerpt": "# Jacques Martin *Business Executive* ## Overview Jacques Martin officially owns several logistics companies operating out of the Rousseau Arcology. Unofficially, he is widely rumored to maintain extensive connections within the [[Jardin Syndicate]], the kind of ties that turn a shipping firm into a"
   },
   {
@@ -4857,8 +5109,10 @@
       "Keith Morris"
     ],
     "backlinks": [
+      "Civilians-and-Media",
       "Domirina",
       "Free-Arden",
+      "Jardin-Government-and-Customs",
       "Jardin-Onward-Mail-Contract",
       "Luzon",
       "Miasma",
@@ -4876,6 +5130,55 @@
       "https://travellermap.com/?p=0.433%21-113%217&options=58175&ew=milieu&qz=1&as=milieu&mains=1"
     ],
     "excerpt": "# Jardin ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] Thirty days after [[Session 10 - Cleared for Shadow Work]], the crew takes possession of the [[Moriarty's Maelstrom]] at a naval yard away from the capital, loads the [[Jardin-Onward Mail Contract]], and depa"
+  },
+  {
+    "id": "3:Jardin-Government-and-Customs",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Jardin-Government-and-Customs",
+    "title": "Jardin Government and Customs",
+    "category": "npc",
+    "summary": "NPC roster: Jardin Government and Customs.",
+    "tags": [
+      "npc",
+      "roster"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Jardin",
+      "Adrien Pelletier",
+      "Alain Mercier",
+      "Chief Helene Marchand",
+      "Commander Sophie Durand",
+      "Director Luc Beaumont",
+      "Director Simone Laurent",
+      "Étienne Marchand",
+      "Inspector Gabriel Rousseau",
+      "Leo Duprey",
+      "Mercier Lookalike Survivor"
+    ],
+    "playerLinks": [
+      "Jardin",
+      "Adrien Pelletier",
+      "Alain Mercier",
+      "Chief Helene Marchand",
+      "Commander Sophie Durand",
+      "Director Luc Beaumont",
+      "Director Simone Laurent",
+      "Étienne Marchand",
+      "Inspector Gabriel Rousseau",
+      "Leo Duprey",
+      "Mercier Lookalike Survivor"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Jardin Government and Customs The presidency, civil administration, customs, and port authorities of [[Jardin]]. Military, SolSec, and Social Solidarity personnel have their own rosters. ## Roster - [[Adrien Pelletier]] - Governor of Rousseau at Arcosphere Rousseau. - [[Alain Mercier]] - [[Chief H"
   },
   {
     "id": "3:Jardin-Navy",
@@ -5224,9 +5527,11 @@
       "Session 9 - The Doctor's Bargain"
     ],
     "backlinks": [
-      "Free-Arden-Research-Facility"
+      "Free-Arden-Research-Facility",
+      "Free-Arden-Research-Personnel"
     ],
     "keyLinks": [],
+    "parent": "Free-Arden-Research-Personnel",
     "cover": "wiki/media/Julien-Arnaud-D114.jpg",
     "excerpt": "# Julien Arnaud, Subject D-114 ![Julien Arnaud, Subject D-114 portrait](/wiki/media/Julien-Arnaud-D114.jpg) *Continuity Subject* This character belongs to the original [[Free Arden Research Facility]] cast. The crew has not identified or encountered this individual in [[Session 9 - The Doctor's Barg"
   },
@@ -5260,11 +5565,13 @@
     ],
     "backlinks": [
       "Campaign",
+      "Civilians-and-Media",
       "Quartier-Danton"
     ],
     "keyLinks": [
       "[[Quartier Danton]]"
     ],
+    "parent": "Civilians-and-Media",
     "excerpt": "# Juliette Mercier *Senior Editor, Jardin Today* ## Overview Juliette Mercier is a senior editor at Jardin Today, working out of the press district in [[Quartier Danton]], and is known for asking difficult questions. In the aftermath of Minister Mercier's assassination and the fabricated broadcast t"
   },
   {
@@ -5297,6 +5604,7 @@
     ],
     "backlinks": [
       "Campaign",
+      "Independent-and-Underworld-Contacts",
       "Jardin",
       "Judith-Dumont-Carla",
       "Judith-Dumont-Carla",
@@ -5308,6 +5616,7 @@
       "[[Judith Dumont (Carla)]]",
       "[[Miasma]]"
     ],
+    "parent": "Independent-and-Underworld-Contacts",
     "excerpt": "# Keith Morris ## Overview Keith Morris is a corporate executive contact of [[Judith Dumont (Carla)]]. Judith hoped he could help the group get off Jardin and eventually reach [[Miasma]]. Morris explained that the immediate problem is not money for transport but identity control: the group lacks usa"
   },
   {
@@ -5534,6 +5843,7 @@
       "Dr-Sophie-Delacroix",
       "Dr-Sophie-Delacroix",
       "General-Gruard",
+      "Jardin-Government-and-Customs",
       "Le-Palais-de-Continuit",
       "Marcel-Delphine",
       "Merciers-Locked-Pad",
@@ -5548,6 +5858,7 @@
       "[[Alain Mercier]]",
       "[[Social Solidarity]]"
     ],
+    "parent": "Jardin-Government-and-Customs",
     "excerpt": "# Leo Duprey ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] Receives the Travellers and Bellanger at [[Le Palais de Continuité]] after Beaumont's warning. Palace magnetic security defeats renewed weapon manipulation. He accepts their evidence, offers public exonerat"
   },
   {
@@ -5593,6 +5904,7 @@
       "Lucin",
       "Professor-Lucien-Morel",
       "Professor-Lucien-Morel",
+      "Science-and-Education-Personnel",
       "Session-2-Masks-and-Markers",
       "Session-2-Masks-and-Markers",
       "Timeline"
@@ -5636,9 +5948,11 @@
       "Providence",
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-8-The-Price-of-Clearing-Your-Name",
-      "SolSec"
+      "SolSec",
+      "SolSec-Personnel"
     ],
     "keyLinks": [],
+    "parent": "SolSec-Personnel",
     "excerpt": "# Lieutenant Baxter In [[Session 8 - The Price of Clearing Your Name]], Baxter leads the armed interception near the scheduled meeting location on [[Providence]]. He is a SolSec lieutenant serving [[Director Adrian Beaumont]]'s private security team. A warning shot provokes Saichi's defensive weapon"
   },
   {
@@ -5673,9 +5987,11 @@
       "North-Meridian",
       "North-Meridian-Intelligence-Vault",
       "Session-8-The-Price-of-Clearing-Your-Name",
-      "Session-8-The-Price-of-Clearing-Your-Name"
+      "Session-8-The-Price-of-Clearing-Your-Name",
+      "Solomani-Military-Personnel"
     ],
     "keyLinks": [],
+    "parent": "Solomani-Military-Personnel",
     "excerpt": "# Lieutenant Colonel Pablo Garcia In [[Session 8 - The Price of Clearing Your Name]], Garcia greets the Travellers after their arrival at the [[North Meridian]] base. He was not expecting an inspection, but accepts their temporary military credentials and explanation. He asks how long they will rema"
   },
   {
@@ -5708,12 +6024,14 @@
     ],
     "backlinks": [
       "Campaign",
-      "Transstar"
+      "Transstar",
+      "Transstar-Personnel"
     ],
     "keyLinks": [
       "[[Transstar]]",
       "[[Transstar]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Luc Girard *Labor Coordinator* ## Overview Luc Girard is [[Transstar]]'s Labor Coordinator, assigning thousands of dockworkers and logistics personnel across the Rousseau industrial levels. Officially he manages staffing; unofficially he can make careers appear or disappear, and his influence amon"
   },
   {
@@ -5746,11 +6064,13 @@
     ],
     "backlinks": [
       "Campaign",
+      "Independent-and-Underworld-Contacts",
       "Quartier-Sainte-Libert"
     ],
     "keyLinks": [
       "[[Quartier Sainte-Liberté]]"
     ],
+    "parent": "Independent-and-Underworld-Contacts",
     "excerpt": "# Lucien Roche *Information Broker* ## Overview Lucien Roche is an information broker in [[Quartier Sainte-Liberté]] who can acquire almost anything — for the right price. In a district whose data markets trade secrets the way other places trade goods, Roche is one of the names that gets whispered w"
   },
   {
@@ -5783,11 +6103,13 @@
     ],
     "backlinks": [
       "Campaign",
+      "Transstar-Personnel",
       "Transstar-Sector-Exchange"
     ],
     "keyLinks": [
       "[[Transstar Sector Exchange]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Lucien Voss *Senior Freight Broker* ## Overview Lucien Voss is a senior freight broker and something of a legend along Broker's Row in the [[Transstar Sector Exchange]], capable of arranging transport to almost anywhere — for a price. For a party that needs to move cargo, people, or itself off Jar"
   },
   {
@@ -5836,6 +6158,7 @@
       "Ciernan-Seanislav-Peter",
       "Dan-Araujo-Josh",
       "Emma-Colbert-Laura",
+      "Independent-and-Underworld-Contacts",
       "Jardin-Syndicate",
       "Judith-Dumont-Carla",
       "La-Porte-Fiel",
@@ -5856,6 +6179,7 @@
       "[[Jardin Syndicate]]",
       "[[Chief Helene Marchand]]"
     ],
+    "parent": "Independent-and-Underworld-Contacts",
     "excerpt": "# Lucin ## Overview Lucin is an armored data broker encountered in [[Quartier Sainte-Liberté]] during [[Session 2 - Masks and Markers]]. He operated from a dark alley market where credits were exchanged for data chips. Lucin wore armor and had a cybernetic third arm emerging from his back. He was ca"
   },
   {
@@ -5975,11 +6299,13 @@
     ],
     "backlinks": [
       "Campaign",
+      "Transstar-Personnel",
       "Transstar-Sector-Exchange"
     ],
     "keyLinks": [
       "[[Transstar Sector Exchange]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Mara Kovalenko *Director of Foreign Trade Relations* ## Overview Mara Kovalenko directs Foreign Trade Relations at the [[Transstar Sector Exchange]], managing its dealings with Imperial and Hive commercial interests. She holds one of the largest diplomatic contact networks in the subsector, the ki"
   },
   {
@@ -6040,6 +6366,7 @@
       "Emma-Colbert-Laura",
       "Emma-Colbert-Laura",
       "Identity-Veils",
+      "Independent-and-Underworld-Contacts",
       "Jardin-Syndicate",
       "Jardin-Syndicate",
       "Jardin-Syndicate",
@@ -6057,6 +6384,7 @@
       "Timeline"
     ],
     "keyLinks": [],
+    "parent": "Independent-and-Underworld-Contacts",
     "excerpt": "# Marcel Delphine *The Shepherd of Lost Futures* **Designation:** Marcel Delphine | **Type:** NPC | **TL:** 14 | **Status:** Active | **Owner:** GM ![marcel-delphine.jpg](/wiki/media/marcel-delphine.jpg) | Field | Value | | ----------- | -------------------------- | | Designation | Marcel Delphine |"
   },
   {
@@ -6090,11 +6418,13 @@
     "backlinks": [
       "Free-Arden-Research-Facility",
       "Free-Arden-Research-Facility",
+      "Free-Arden-Research-Personnel",
       "Session-9-The-Doctors-Bargain",
       "Session-9-The-Doctors-Bargain",
       "Session-9-The-Doctors-Bargain"
     ],
     "keyLinks": [],
+    "parent": "Free-Arden-Research-Personnel",
     "cover": "wiki/media/Mireille-Fournier.jpg",
     "excerpt": "# Mireille Fournier ![Mireille Fournier portrait](/wiki/media/Mireille-Fournier.jpg) *Senior Medical Technician* Staff information in [[Session 9 - The Doctor's Bargain]] identifies Fournier as the resident caretaker/nurse at the [[Free Arden Research Facility]]. She feeds subjects, oversees waking "
   },
@@ -6145,6 +6475,7 @@
       "Camille-Dufour",
       "Campaign",
       "Emma-Colbert-Laura",
+      "Independent-and-Underworld-Contacts",
       "Merciers-Locked-Pad",
       "Providence",
       "Session-6-Ghosts-in-the-Bloodline",
@@ -6158,6 +6489,7 @@
       "[[Camille Dufour]]",
       "[[Providence]]"
     ],
+    "parent": "Independent-and-Underworld-Contacts",
     "excerpt": "# Mark Duncan ## Overview Mark Duncan is one of [[Emma Colbert (Laura)]]'s compartmentalized contacts, connected to travel clearance, restricted travel grants, or spaceport movement records. In [[Session 6 - Ghosts in the Bloodline]], Emma uses him to identify the passenger tied to [[Alain Mercier]]"
   },
   {
@@ -6190,11 +6522,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Cr-che-District-14"
+      "Cr-che-District-14",
+      "Science-and-Education-Personnel"
     ],
     "keyLinks": [
       "[[Crèche District 14]]"
     ],
+    "parent": "Science-and-Education-Personnel",
     "excerpt": "# Mentor Jean Mercier *Senior Creche Mentor* ## Overview Mentor Jean Mercier is one of the oldest serving mentors in [[Crèche District 14]]; three generations of graduates have passed through his Maison. He represents the institutional memory of Jardin's creche system, a living link between the chil"
   },
   {
@@ -6560,6 +6894,7 @@
       "Campaign",
       "Ciernan-Seanislav-Peter",
       "Hadal-Research-Site",
+      "Jardin-Government-and-Customs",
       "Jardin-Navy",
       "Relay-Station-932",
       "Session-4-Into-the-Hadal-Deep",
@@ -6575,6 +6910,7 @@
       "[[Hadal Research Site]]",
       "[[Undersea Base Elyon]]"
     ],
+    "parent": "Jardin-Government-and-Customs",
     "excerpt": "# Mercier Lookalike Survivor > This page records the party's initial identification of the Hadal survivor. As of [[Session 5 - The Oduya]], he is known to be [[Alain Mercier]] restored through the [[Clone Rebirth Program]]. ## Overview The Mercier Lookalike Survivor is the only living person recover"
   },
   {
@@ -6911,11 +7247,13 @@
     ],
     "backlinks": [
       "Arcosphere-Rousseau",
-      "Campaign"
+      "Campaign",
+      "Civilians-and-Media"
     ],
     "keyLinks": [
       "[[Arcosphere Rousseau]]"
     ],
+    "parent": "Civilians-and-Media",
     "excerpt": "# Nadia Giroux *Investigative Journalist* ## Overview Nadia Giroux is an investigative journalist working out of the Rousseau Arcology, known for exposing corruption and embarrassing powerful people who assumed their arrangements were private. She receives anonymous threats frequently and ignores th"
   },
   {
@@ -6948,12 +7286,14 @@
     ],
     "backlinks": [
       "Campaign",
-      "Transstar"
+      "Transstar",
+      "Transstar-Personnel"
     ],
     "keyLinks": [
       "[[Transstar]]",
       "[[Transstar]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Nadine Pelletier *Passenger Services Director* ## Overview Nadine Pelletier is [[Transstar]]'s Passenger Services Director and the public face of the line's luxury travel, overseeing the arrival of VIPs, Party officials, and wealthy travelers at the Jardin Orbital Terminal. Charismatic and media-s"
   },
   {
@@ -6987,11 +7327,13 @@
     "backlinks": [
       "Free-Arden-Research-Facility",
       "Free-Arden-Research-Facility",
+      "Free-Arden-Research-Personnel",
       "Session-9-The-Doctors-Bargain",
       "Session-9-The-Doctors-Bargain",
       "Session-9-The-Doctors-Bargain"
     ],
     "keyLinks": [],
+    "parent": "Free-Arden-Research-Personnel",
     "cover": "wiki/media/Nicolas-Perrin.jpg",
     "excerpt": "# Nicolas Perrin ![Nicolas Perrin portrait](/wiki/media/Nicolas-Perrin.jpg) *Environmental Systems Engineer* [[Session 9 - The Doctor's Bargain]] identifies Perrin through staff records at the [[Free Arden Research Facility]]. He maintains oxygenation, environmental systems, major repairs, and back-"
   },
@@ -7034,6 +7376,7 @@
     "backlinks": [
       "Campaign",
       "Emma-Colbert-Laura",
+      "Independent-and-Underworld-Contacts",
       "Session-1-Official-Business"
     ],
     "keyLinks": [
@@ -7041,6 +7384,7 @@
       "[[Jardin Syndicate]]",
       "[[Transstar Sector Exchange]]"
     ],
+    "parent": "Independent-and-Underworld-Contacts",
     "excerpt": "# Nico Gay ## Overview Nico Gay is the son of Sarah Gay and a mid-tier smuggler contact of [[Emma Colbert (Laura)]]. The transcript describes him as oddly loyal to Emma, provided she does not ask him to betray family or front crew. He gave Emma background on [[Marcel Delphine]] and the [[Jardin Synd"
   },
   {
@@ -7291,12 +7635,14 @@
     ],
     "backlinks": [
       "Campaign",
-      "Transstar"
+      "Transstar",
+      "Transstar-Personnel"
     ],
     "keyLinks": [
       "[[Transstar]]",
       "[[Transstar]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Philippe Laurent *Fleet Maintenance Director* ## Overview Philippe Laurent is [[Transstar]]'s Fleet Maintenance Director, responsible for keeping over four hundred vessels running across the region. Famous for his obsession with preventative maintenance — \"Ships don't fail. Managers fail.\" — he ho"
   },
   {
@@ -7333,12 +7679,14 @@
     ],
     "backlinks": [
       "Campaign",
+      "Civilians-and-Media",
       "Quartier-Danton"
     ],
     "keyLinks": [
       "[[Quartier Danton]]",
       "[[Social Solidarity]]"
     ],
+    "parent": "Civilians-and-Media",
     "excerpt": "# Pierre Gauthier *Student Activist* ## Overview Pierre Gauthier is a student activist and rising political figure in [[Quartier Danton]], closely watched by [[Social Solidarity]]. In a district built around the University of Jardin and the Party academies, a charismatic organizer who draws crowds i"
   },
   {
@@ -7395,8 +7743,6 @@
       "Krypton",
       "Luzon",
       "Presidential-Investigation-Mandate",
-      "Session-11-Salvage-in-the-Maelstrom",
-      "Session-11-Salvage-in-the-Maelstrom",
       "Shadow-Trader",
       "Timeline",
       "Transstar",
@@ -7590,11 +7936,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Quartier-Danton"
+      "Quartier-Danton",
+      "Science-and-Education-Personnel"
     ],
     "keyLinks": [
       "[[Quartier Danton]]"
     ],
+    "parent": "Science-and-Education-Personnel",
     "excerpt": "# Professor Émile Laurent *Political Theorist* ## Overview Professor Émile Laurent is a political theorist and public intellectual based in [[Quartier Danton]], the capital's academic and congressional quarter. He appears frequently on state broadcasts, where his commentary lends scholarly weight to"
   },
   {
@@ -7627,11 +7975,13 @@
     ],
     "backlinks": [
       "Campaign",
-      "Les-Jardins-Ferm-s"
+      "Les-Jardins-Ferm-s",
+      "Science-and-Education-Personnel"
     ],
     "keyLinks": [
       "[[Les Jardins Fermés]]"
     ],
+    "parent": "Science-and-Education-Personnel",
     "excerpt": "# Professor Lucien Morel *Chief Ecological Systems Analyst* ## Overview Professor Lucien Morel is Chief Ecological Systems Analyst at [[Les Jardins Fermés]], where he developed several of the ecosystem-modeling theories the Gardens rely on. He believes that entire planetary biospheres can eventually"
   },
   {
@@ -7669,10 +8019,12 @@
     "backlinks": [
       "Clary-Montfort",
       "Free-Arden-Research-Facility",
+      "Free-Arden-Research-Personnel",
       "Session-9-The-Doctors-Bargain",
       "Session-9-The-Doctors-Bargain"
     ],
     "keyLinks": [],
+    "parent": "Free-Arden-Research-Personnel",
     "cover": "wiki/media/Lucien-Moreau.jpg",
     "excerpt": "# Professor Lucien Moreau ![Professor Lucien Moreau portrait](/wiki/media/Lucien-Moreau.jpg) *Director of Special Projects* In [[Session 9 - The Doctor's Bargain]], Cass encounters this silver-haired scientist after a failed Stealth approach in the [[Free Arden Research Facility]]. Cass claims to be"
   },
@@ -7989,12 +8341,14 @@
       "Session-3-Transstar-Day",
       "Session-3-Transstar-Day",
       "Session-3-Transstar-Day",
-      "Transstar-Employment-Contract"
+      "Transstar-Employment-Contract",
+      "Transstar-Personnel"
     ],
     "keyLinks": [
       "[[Transstar Sector Exchange]]",
       "[[Transstar]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Reena Kessler ## Overview Reena Kessler works an entry booth at the [[Transstar Sector Exchange]]. During [[Session 3 - Transstar Day]], she greeted the first party members entering the Exchange and asked whether they were there to shop or seek work. ## Session 3 Reena issued three-day holographic"
   },
   {
@@ -8129,6 +8483,7 @@
     "backlinks": [
       "Campaign",
       "Cass-Pien-Kolb",
+      "Civilians-and-Media",
       "Mercier-Evidence-Cache",
       "Session-6-Ghosts-in-the-Bloodline",
       "Session-6-Ghosts-in-the-Bloodline",
@@ -8140,6 +8495,7 @@
       "[[Mercier Evidence Cache]]",
       "[[Psychic Clone Conspiracy]]"
     ],
+    "parent": "Civilians-and-Media",
     "excerpt": "# Roman Juma ## Overview Roman Juma is [[Cass Pien (Kolb)]]'s crusading journalist ally. During [[Session 6 - Ghosts in the Bloodline]], the party decides Roman is too valuable and too vulnerable to send directly into [[Mercier Penthouse]], but he is ideal as a disclosure channel once the party has "
   },
   {
@@ -8233,9 +8589,11 @@
       "Free-Arden-Research-Facility",
       "Session-9-The-Doctors-Bargain",
       "Session-9-The-Doctors-Bargain",
-      "Session-9-The-Doctors-Bargain"
+      "Session-9-The-Doctors-Bargain",
+      "Social-Solidarity-Personnel"
     ],
     "keyLinks": [],
+    "parent": "Social-Solidarity-Personnel",
     "cover": "wiki/media/Sabine-Delacroix.jpg",
     "excerpt": "# Sabine Delacroix ![Sabine Delacroix portrait](/wiki/media/Sabine-Delacroix.jpg) *Special Assessment Officer* In [[Session 9 - The Doctor's Bargain]], the crew finds explicit documentation that Delacroix has psychic abilities and trains other subjects at the [[Free Arden Research Facility]]. Record"
   },
@@ -8273,14 +8631,65 @@
     ],
     "backlinks": [
       "Campaign",
-      "Transstar"
+      "Transstar",
+      "Transstar-Personnel"
     ],
     "keyLinks": [
       "[[Transstar]]",
       "[[Transstar]]",
       "[[SolSec]]"
     ],
+    "parent": "Transstar-Personnel",
     "excerpt": "# Sarah Chen *Route Intelligence Analyst* ## Overview Sarah Chen is a Route Intelligence Analyst for [[Transstar]], tracking shipping patterns, economic trends, passenger flows, and frontier development from the company's regional data center. She often knows a recession is coming before local gover"
+  },
+  {
+    "id": "3:Science-and-Education-Personnel",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Science-and-Education-Personnel",
+    "title": "Science and Education",
+    "category": "npc",
+    "summary": "NPC roster: Science and Education.",
+    "tags": [
+      "npc",
+      "roster"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Les Jardins Fermés",
+      "Crèche District 14",
+      "Director Elise Fournier",
+      "Dr. Amelie Rousseau",
+      "Dr. Gabriel Laurent",
+      "Dr. Isabelle Fournier",
+      "Dr. Luc Moreau",
+      "Dr. Sophie Delacroix",
+      "Mentor Jean Mercier",
+      "Professor Émile Laurent",
+      "Professor Lucien Morel"
+    ],
+    "playerLinks": [
+      "Les Jardins Fermés",
+      "Crèche District 14",
+      "Director Elise Fournier",
+      "Dr. Amelie Rousseau",
+      "Dr. Gabriel Laurent",
+      "Dr. Isabelle Fournier",
+      "Dr. Luc Moreau",
+      "Dr. Sophie Delacroix",
+      "Mentor Jean Mercier",
+      "Professor Émile Laurent",
+      "Professor Lucien Morel"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Science and Education Scientists, educators, and administrators associated with Jardin's civilian institutions, including [[Les Jardins Fermés]] and [[Crèche District 14]]. This is a practical directory, not a claim that all members work for one organization. ## Roster - [[Director Elise Fournier]"
   },
   {
     "id": "3:Secure-Burner-Comms",
@@ -8355,6 +8764,7 @@
     "backlinks": [
       "Campaign",
       "Emma-Colbert-Laura",
+      "Independent-and-Underworld-Contacts",
       "Session-5-The-Oduya",
       "Session-5-The-Oduya",
       "Timeline"
@@ -8363,6 +8773,7 @@
       "[[Emma Colbert (Laura)]]",
       "[[Alain Mercier]]"
     ],
+    "parent": "Independent-and-Underworld-Contacts",
     "excerpt": "# Sergey Sun ## Overview Sergey Sun is one of [[Emma Colbert (Laura)]]'s contacts. He operates a loose smuggling network that moves restricted pharmaceutical goods, records, and occasionally people. ## Session 5 During [[Session 5 - The Oduya]], Emma identifies Sergey as the contact most suited to h"
   },
   {
@@ -8706,15 +9117,18 @@
       "Emma Colbert (Laura)",
       "Zoy (Damon)",
       "Dan Araujo (Josh)",
-      "Pilgrim",
+      "Pilgham",
+      "Alizarin",
       "Krypton",
-      "Film",
+      "Alizarin",
+      "Pilgham",
       "Edmund Price",
       "Atlas",
       "Umbrella Bird",
       "Phantom Healing Centre",
       "Emile Voltron",
       "Twylo",
+      "Pilgham",
       "Cass Pien (Kolb)",
       "Varian Svazz (Allen)",
       "Victor Mendes (Steinbach)",
@@ -8728,8 +9142,7 @@
       "Emile Voltron",
       "Twylo",
       "Jardin",
-      "Pilgrim",
-      "Film",
+      "Pilgham",
       "Atlas",
       "Transstar Ship Graveyard",
       "Umbrella Bird",
@@ -8745,7 +9158,9 @@
       "Phantom Healing Centre",
       "Moriarty's Maelstrom",
       "Oduya",
-      "Jardin-Onward Mail Contract"
+      "Jardin-Onward Mail Contract",
+      "Alizarin",
+      "Alizarin"
     ],
     "playerLinks": [
       "Session 10 - Cleared for Shadow Work",
@@ -8760,15 +9175,18 @@
       "Emma Colbert (Laura)",
       "Zoy (Damon)",
       "Dan Araujo (Josh)",
-      "Pilgrim",
+      "Pilgham",
+      "Alizarin",
       "Krypton",
-      "Film",
+      "Alizarin",
+      "Pilgham",
       "Edmund Price",
       "Atlas",
       "Umbrella Bird",
       "Phantom Healing Centre",
       "Emile Voltron",
       "Twylo",
+      "Pilgham",
       "Cass Pien (Kolb)",
       "Varian Svazz (Allen)",
       "Victor Mendes (Steinbach)",
@@ -8782,8 +9200,7 @@
       "Emile Voltron",
       "Twylo",
       "Jardin",
-      "Pilgrim",
-      "Film",
+      "Pilgham",
       "Atlas",
       "Transstar Ship Graveyard",
       "Umbrella Bird",
@@ -8799,7 +9216,9 @@
       "Phantom Healing Centre",
       "Moriarty's Maelstrom",
       "Oduya",
-      "Jardin-Onward Mail Contract"
+      "Jardin-Onward Mail Contract",
+      "Alizarin",
+      "Alizarin"
     ],
     "backlinks": [
       "0-31-Saichi-Maru-Annette",
@@ -8838,8 +9257,8 @@
     ],
     "keyLinks": [
       "[[Moriarty's Maelstrom]]",
-      "[[Pilgrim]]",
-      "[[Film]]",
+      "[[Pilgham]]",
+      "[[Alizarin]]",
       "[[Edmund Price]]",
       "[[Umbrella Bird]]",
       "[[Emile Voltron]]",
@@ -10283,11 +10702,13 @@
     ],
     "backlinks": [
       "Arcosphere-Rousseau",
-      "Campaign"
+      "Campaign",
+      "Civilians-and-Media"
     ],
     "keyLinks": [
       "[[Arcosphere Rousseau]]"
     ],
+    "parent": "Civilians-and-Media",
     "excerpt": "# Sister Celeste Moreau *Community Organizer* ## Overview Sister Celeste Moreau runs charitable programs throughout the lower districts of the Rousseau Arcology and is widely respected by the residents she serves. Where the state measures citizens by genetic and demographic value, her work reaches t"
   },
   {
@@ -10438,12 +10859,54 @@
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-9-The-Doctors-Bargain",
+      "Social-Solidarity-Personnel",
       "SolSec",
       "SolSec",
       "Timeline"
     ],
     "keyLinks": [],
     "excerpt": "# Ministère de la Solidarité Sociale ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] Duprey separates the official continuity program from psychic replication and family-genetics blackmail and cites competing agency interests as a reason to recruit independent invest"
+  },
+  {
+    "id": "3:Social-Solidarity-Personnel",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Social-Solidarity-Personnel",
+    "title": "Social Solidarity Personnel",
+    "category": "npc",
+    "summary": "NPC roster: Social Solidarity Personnel.",
+    "tags": [
+      "npc",
+      "roster"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Social Solidarity",
+      "Commissioner Elise Martin",
+      "Director-General Camille Fournier",
+      "Elena Verona",
+      "Inspector Adrien Martin",
+      "Inspector-General Marc Villeneuve",
+      "Sabine Delacroix"
+    ],
+    "playerLinks": [
+      "Social Solidarity",
+      "Commissioner Elise Martin",
+      "Director-General Camille Fournier",
+      "Elena Verona",
+      "Inspector Adrien Martin",
+      "Inspector-General Marc Villeneuve",
+      "Sabine Delacroix"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Social Solidarity Personnel Officials and officers associated with [[Social Solidarity]]. Individual pages distinguish public roles, witnessed actions, and GM-only information. ## Roster - [[Commissioner Elise Martin]] - Directorate of Citizen Integrity at Customs & Immigration Checkpoint Harmony."
   },
   {
     "id": "3:SolSec",
@@ -10551,6 +11014,7 @@
       "Session-9-The-Doctors-Bargain",
       "Social-Solidarity",
       "Social-Solidarity",
+      "SolSec-Personnel",
       "Timeline",
       "Timeline",
       "Transstar",
@@ -10615,6 +11079,7 @@
       "Session-5-The-Oduya",
       "Session-5-The-Oduya",
       "SolSec",
+      "SolSec-Personnel",
       "Timeline",
       "Undersea-Base-Elyon",
       "Undersea-Base-Elyon",
@@ -10627,7 +11092,92 @@
       "[[Mercier Lookalike Survivor]]",
       "[[Clone Rebirth Program]]"
     ],
+    "parent": "SolSec-Personnel",
     "excerpt": "# SolSec Operative at Elyon ## Overview The SolSec Operative at Elyon is an unidentified agent seen inside [[Undersea Base Elyon]] during [[Session 4 - Into the Hadal Deep]]. Saichi spots him entering the [[Mercier Lookalike Survivor]]'s room late at night. ## Session 4 The operative scans the survi"
+  },
+  {
+    "id": "3:SolSec-Personnel",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "SolSec-Personnel",
+    "title": "SolSec Personnel",
+    "category": "npc",
+    "summary": "NPC roster: SolSec Personnel.",
+    "tags": [
+      "npc",
+      "roster"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "SolSec",
+      "Agent Luc Deschamps",
+      "Camille Dufour",
+      "Director Adrian Beaumont",
+      "Francis Adams",
+      "Inspector Marc Valois",
+      "Lieutenant Baxter",
+      "SolSec Operative at Elyon"
+    ],
+    "playerLinks": [
+      "SolSec",
+      "Agent Luc Deschamps",
+      "Camille Dufour",
+      "Director Adrian Beaumont",
+      "Francis Adams",
+      "Inspector Marc Valois",
+      "Lieutenant Baxter",
+      "SolSec Operative at Elyon"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# SolSec Personnel Officers, operatives, and former-service contacts associated with [[SolSec]]. Placement records an established association, not proof of present loyalty or involvement in any conspiracy. ## Roster - [[Agent Luc Deschamps]] - SolSec Liaison Officer at Customs & Immigration Checkpoi"
+  },
+  {
+    "id": "3:Solomani-Military-Personnel",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Solomani-Military-Personnel",
+    "title": "Solomani Military",
+    "category": "npc",
+    "summary": "NPC roster: Solomani Military.",
+    "tags": [
+      "npc",
+      "roster"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Admiral Henri Duval",
+      "Carlos",
+      "Colonel Victor Almeida",
+      "Commander Lucien Marchand",
+      "General Claire Moreau",
+      "General Gruard",
+      "Lieutenant Colonel Pablo Garcia"
+    ],
+    "playerLinks": [
+      "Admiral Henri Duval",
+      "Carlos",
+      "Colonel Victor Almeida",
+      "Commander Lucien Marchand",
+      "General Claire Moreau",
+      "General Gruard",
+      "Lieutenant Colonel Pablo Garcia"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Solomani Military Serving officers and military-service contacts associated with Jardin and the Solomani forces. Former-service contacts are included here for navigation; this does not make them current serving personnel. ## Roster - [[Admiral Henri Duval]] - Commander, Jardin Naval Command at For"
   },
   {
     "id": "3:Sunken-Ship-Boat",
@@ -11322,6 +11872,7 @@
       "TSS-Profondeur",
       "Transstar-Ghost-Ship-Fuel-Fraud",
       "Transstar-Peacekeepers",
+      "Transstar-Personnel",
       "Transstar-Ship-Graveyard",
       "Undersea-Extremists",
       "Varian-Svazz-Allen"
@@ -11485,6 +12036,71 @@
       "[[Transstar Sector Exchange]]"
     ],
     "excerpt": "# Transstar Peacekeepers ## Overview The Transstar Peacekeepers are the corporate police force seen inside the [[Transstar Sector Exchange]] during [[Session 3 - Transstar Day]]. Their uniforms differ from Jardin police and signal that the Exchange is governed by corporate law rather than normal pla"
+  },
+  {
+    "id": "3:Transstar-Personnel",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Transstar-Personnel",
+    "title": "Transstar Personnel",
+    "category": "npc",
+    "summary": "NPC roster: Transstar Personnel.",
+    "tags": [
+      "npc",
+      "roster"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Transstar",
+      "Crew of TSS Profondeur",
+      "Amelia Torres",
+      "Antoine Mercier",
+      "Armand Rousselet",
+      "Captain Victor Mendes",
+      "Claire Bouchard",
+      "Commissioner Isabelle Fournier",
+      "Crew of TSS Profondeur",
+      "Elena Kovacs",
+      "Emile Voltron",
+      "Étienne Moreau",
+      "Luc Girard",
+      "Lucien Voss",
+      "Mara Kovalenko",
+      "Nadine Pelletier",
+      "Philippe Laurent",
+      "Reena Kessler",
+      "Sarah Chen"
+    ],
+    "playerLinks": [
+      "Transstar",
+      "Crew of TSS Profondeur",
+      "Amelia Torres",
+      "Antoine Mercier",
+      "Armand Rousselet",
+      "Captain Victor Mendes",
+      "Claire Bouchard",
+      "Commissioner Isabelle Fournier",
+      "Crew of TSS Profondeur",
+      "Elena Kovacs",
+      "Emile Voltron",
+      "Étienne Moreau",
+      "Luc Girard",
+      "Lucien Voss",
+      "Mara Kovalenko",
+      "Nadine Pelletier",
+      "Philippe Laurent",
+      "Reena Kessler",
+      "Sarah Chen"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Transstar Personnel Corporate officers, staff, freight personnel, and associated crews of [[Transstar]]. The [[Crew of TSS Profondeur]] remains together as a nested crew roster. ## Roster - [[Amelia Torres]] - Special Projects Coordinator at Transstar. - [[Antoine Mercier]] - Executive Director, S"
   },
   {
     "id": "3:Transstar-Sector-Exchange",
