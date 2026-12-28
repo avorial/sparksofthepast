@@ -29,3 +29,32 @@ Can arrange referrals for commercial services and ship maintenance; values punct
 
 Do not record a meeting, commitment or disclosure until it occurs in play.
 :::
+
+:::gm
+## Traveller Stats
+
+*Generated for a regular administrator. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Henrik Lindholm
+species: Human (Solomani)
+career: Commercial starport administrator
+characteristics:
+  STR: 4
+  DEX: 6
+  END: 6
+  INT: 9
+  EDU: 10
+  SOC: 9
+skills:
+  Admin: 2
+  Advocate: 1
+  Electronics (Computers): 1
+  Leadership: 1
+  Diplomat: 0
+  Investigate: 0
+  Persuade: 0
+```
+
+<!-- npc-stats 8e36a24aad -->
+:::

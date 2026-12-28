@@ -61,3 +61,33 @@ Valcourt agrees to frame the run as continued rescue and evidence-hunting work. 
 - How much does Valcourt know about previous Transstar rescue operations?
 - Is he quietly helping the party investigate, or simply protecting his ship?
 - How much risk will he accept now that the party has used his ship to raise [[Oduya]]?
+
+:::gm
+## Traveller Stats
+
+*Generated for a veteran submariner. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Étienne Valcourt
+species: Human (Solomani)
+career: Captain of the TSS Profondeur
+characteristics:
+  STR: 5
+  DEX: 9
+  END: 7
+  INT: 10
+  EDU: 5
+  SOC: 6
+skills:
+  Seafarer (Submarine): 3
+  Leadership: 2
+  Navigation: 2
+  Electronics (Sensors): 1
+  Mechanic: 1
+  Vacc Suit: 1
+  Gun Combat: 0
+  Persuade: 0
+```
+
+<!-- npc-stats 90c99ea66a -->
+:::

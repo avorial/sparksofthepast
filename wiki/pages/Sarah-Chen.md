@@ -40,3 +40,32 @@ Sarah Chen is a Route Intelligence Analyst for [[Transstar]], tracking shipping 
 - [[Transstar]]
 - [[SolSec]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran analyst. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Sarah Chen
+species: Human (Solomani)
+career: Route Intelligence Analyst
+characteristics:
+  STR: 5
+  DEX: 5
+  END: 6
+  INT: 11
+  EDU: 8
+  SOC: 7
+skills:
+  Science (Economics): 3
+  Electronics (Computers): 2
+  Investigate: 2
+  Admin: 1
+  Advocate: 1
+  Science (Psychology): 1
+  Broker: 0
+  Persuade: 0
+```
+
+<!-- npc-stats 215973ac57 -->
+:::

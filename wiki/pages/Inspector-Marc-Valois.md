@@ -57,3 +57,35 @@ Valois may be a route to bypass planetary security, but contacting him is risky.
 Transcript audio renders the name as "Mark Vallor/Valois." Confirm final spelling if a table handout exists.
 :::
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran investigator. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Inspector Marc Valois
+species: Human (Solomani)
+career: SolSec Inspector
+characteristics:
+  STR: 6
+  DEX: 5
+  END: 8
+  INT: 11
+  EDU: 8
+  SOC: 5
+skills:
+  Investigate: 3
+  Advocate: 2
+  Streetwise: 2
+  Admin: 1
+  Persuade: 1
+  Recon: 1
+  Science (Genetics): 1
+  Gun Combat: 0
+  Melee: 0
+weapons:
+  Stunner: 2D, 5, TL8, Stun
+```
+
+<!-- npc-stats 73a73adfdf -->
+:::

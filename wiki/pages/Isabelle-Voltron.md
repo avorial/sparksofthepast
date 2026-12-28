@@ -29,3 +29,33 @@ Proposed name and background for Emile's previously unnamed daughter. Has believ
 
 Do not record a meeting, commitment or disclosure until it occurs in play.
 :::
+
+:::gm
+## Traveller Stats
+
+*Generated for a regular administrator. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Isabelle Voltron
+species: Human (Solomani)
+age: 51
+career: School Administrator
+characteristics:
+  STR: 5
+  DEX: 4
+  END: 5
+  INT: 8
+  EDU: 10
+  SOC: 9
+skills:
+  Admin: 2
+  Advocate: 1
+  Leadership: 1
+  Persuade: 1
+  Broker: 0
+  Diplomat: 0
+  Electronics: 0
+```
+
+<!-- npc-stats 93ac74d5e5 -->
+:::

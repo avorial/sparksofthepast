@@ -39,3 +39,33 @@ Jacques Martin officially owns several logistics companies operating out of the 
 - [[Arcosphere Rousseau]]
 - [[Jardin Syndicate]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran executive. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Jacques Martin
+species: Human (Solomani)
+career: Business Executive
+characteristics:
+  STR: 9
+  DEX: 9
+  END: 4
+  INT: 10
+  EDU: 9
+  SOC: 9
+skills:
+  Broker: 3
+  Admin: 2
+  Persuade: 2
+  Streetwise: 2
+  Advocate: 1
+  Deception: 1
+  Leadership: 1
+  Carouse: 0
+  Diplomat: 0
+```
+
+<!-- npc-stats 3855c05ce9 -->
+:::

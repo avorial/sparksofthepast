@@ -37,3 +37,32 @@ Director Luc Beaumont runs the Port Authority at [[Port Sainte-Jeanne Downport]]
 
 - [[Port Sainte-Jeanne Downport]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran administrator. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Director Luc Beaumont
+species: Human (Solomani)
+career: Port Authority Director
+characteristics:
+  STR: 4
+  DEX: 4
+  END: 4
+  INT: 8
+  EDU: 10
+  SOC: 11
+skills:
+  Admin: 3
+  Advocate: 2
+  Diplomat: 2
+  Leadership: 2
+  Broker: 1
+  Electronics (Computers): 1
+  Persuade: 1
+  Investigate: 0
+```
+
+<!-- npc-stats 67f879ba76 -->
+:::

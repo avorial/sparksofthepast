@@ -35,3 +35,30 @@ Polite, ambitious, bureaucratic, and cautious. She recognizes financial irregula
 [Original NPC roster and portrait reference](https://chatgpt.com/share/6ae9618b-db80-83e9-81a0-52db2a7563d4). These are preparation details; played events take precedence, and unplayed secrets are not player discoveries.
 :::
 
+:::gm
+## Traveller Stats
+
+*Skills are the ones already written on this page; the rest is generated for a veteran administrator. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Claire Montfort
+species: Human
+age: 42
+career: Administrative Director
+characteristics:
+  STR: 5
+  DEX: 6
+  END: 6
+  INT: 8
+  EDU: 9
+  SOC: 9
+skills:
+  Admin: 4
+  Advocate: 2
+  Broker: 2
+  Deception: 2
+  Electronics (Computers): 1
+```
+
+<!-- npc-stats 55e4223121 -->
+:::

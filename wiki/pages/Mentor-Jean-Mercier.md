@@ -37,3 +37,32 @@ Mentor Jean Mercier is one of the oldest serving mentors in [[Crèche District 1
 
 - [[Crèche District 14]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran teacher. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Mentor Jean Mercier
+species: Human (Solomani)
+career: Senior Creche Mentor
+characteristics:
+  STR: 5
+  DEX: 5
+  END: 6
+  INT: 8
+  EDU: 9
+  SOC: 7
+skills:
+  Science (Psychology): 3
+  Admin: 2
+  Persuade: 2
+  Leadership: 1
+  Medic: 1
+  Science (History): 1
+  Art: 0
+  Carouse: 0
+```
+
+<!-- npc-stats 8225beadca -->
+:::

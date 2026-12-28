@@ -32,3 +32,31 @@ Gregarious, opportunistic, and discreet. He notices supplies exceeding the restr
 
 [Original NPC roster and portrait reference](https://chatgpt.com/share/6ae9618b-db80-83e9-81a0-52db2a7563d4). These are preparation details; played events take precedence, and unplayed secrets are not player discoveries.
 :::
+
+:::gm
+## Traveller Stats
+
+*Skills are the ones already written on this page; the rest is generated for a regular clerk. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Étienne Roussel
+species: Human
+age: 45
+career: Logistics Supervisor
+characteristics:
+  STR: 5
+  DEX: 6
+  END: 5
+  INT: 9
+  EDU: 9
+  SOC: 7
+skills:
+  Admin: 2
+  Broker: 2
+  Streetwise: 2
+  Electronics (Sensors): 1
+  Mechanic: 1
+```
+
+<!-- npc-stats b145dc4794 -->
+:::

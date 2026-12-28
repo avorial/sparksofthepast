@@ -41,3 +41,33 @@ Dr. Sophie Delacroix is Director-General of [[Les Jardins Fermés]], the sealed 
 - [[Leo Duprey]]
 - [[Alain Mercier]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite scientist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Dr. Sophie Delacroix
+species: Human (Solomani)
+career: Director-General of the Gardens
+characteristics:
+  STR: 7
+  DEX: 7
+  END: 4
+  INT: 10
+  EDU: 11
+  SOC: 12
+skills:
+  Science (Genetics): 4
+  Electronics (Computers): 3
+  Admin: 2
+  Investigate: 2
+  Leadership: 2
+  Advocate: 1
+  Persuade: 1
+  Science (Chemistry): 1
+  Medic: 0
+```
+
+<!-- npc-stats 3161791e7a -->
+:::

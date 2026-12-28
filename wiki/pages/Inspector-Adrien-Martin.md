@@ -41,3 +41,35 @@ Inspector Adrien Martin is the [[Social Solidarity]] liaison for [[Quartier Sain
 - [[Social Solidarity]]
 - [[Jardin Syndicate]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran investigator. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Inspector Adrien Martin
+species: Human (Solomani)
+career: Social Solidarity Liaison
+characteristics:
+  STR: 7
+  DEX: 8
+  END: 4
+  INT: 11
+  EDU: 10
+  SOC: 6
+skills:
+  Investigate: 3
+  Advocate: 2
+  Diplomat: 2
+  Streetwise: 2
+  Admin: 1
+  Persuade: 1
+  Recon: 1
+  Electronics: 0
+  Melee: 0
+weapons:
+  Stunner: 2D, 5, TL8, Stun
+```
+
+<!-- npc-stats a96a22e8b9 -->
+:::

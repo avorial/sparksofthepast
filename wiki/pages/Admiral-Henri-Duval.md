@@ -37,3 +37,35 @@ Admiral Henri Duval commands Jardin Naval Command from the [[Fort Robespierre Na
 
 - [[Fort Robespierre Naval Annex]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite naval officer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Admiral Henri Duval
+species: Human (Solomani)
+career: Commander, Jardin Naval Command
+characteristics:
+  STR: 6
+  DEX: 5
+  END: 5
+  INT: 10
+  EDU: 9
+  SOC: 13
+skills:
+  Leadership: 4
+  Tactics (Naval): 3
+  Diplomat: 2
+  Pilot (Capital Ships): 2
+  Admin: 1
+  Electronics (Sensors): 1
+  Gun Combat (Slug): 1
+  Advocate: 0
+  Vacc Suit: 0
+weapons:
+  Autopistol: 3D-3, 10, TL6
+```
+
+<!-- npc-stats 0e870ed668 -->
+:::

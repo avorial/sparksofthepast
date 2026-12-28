@@ -62,3 +62,34 @@ Mercier's pad showed a used off-world ticket to [[Providence]]. The ticket had e
 - [[SolSec]]
 - [[Social Solidarity]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran agent. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Camille Dufour
+species: Human (Solomani)
+career: SolSec Agent
+characteristics:
+  STR: 6
+  DEX: 8
+  END: 6
+  INT: 9
+  EDU: 4
+  SOC: 7
+skills:
+  Investigate: 3
+  Deception: 2
+  Stealth: 2
+  Gun Combat (Slug): 1
+  Recon: 1
+  Streetwise: 1
+  Electronics: 0
+  Melee: 0
+weapons:
+  Body Pistol: 2D, 5, TL8
+```
+
+<!-- npc-stats 0605414a99 -->
+:::

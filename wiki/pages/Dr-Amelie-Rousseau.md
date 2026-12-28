@@ -37,3 +37,32 @@ Dr. Amelie Rousseau is Chief Developmental Psychologist for [[Crèche District 1
 
 - [[Crèche District 14]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite scientist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Dr. Amelie Rousseau
+species: Human (Solomani)
+career: Chief Developmental Psychologist
+characteristics:
+  STR: 6
+  DEX: 8
+  END: 9
+  INT: 9
+  EDU: 11
+  SOC: 7
+skills:
+  Science (Psychology): 4
+  Electronics (Computers): 3
+  Admin: 2
+  Investigate: 2
+  Medic: 1
+  Persuade: 1
+  Science (Chemistry): 1
+  Advocate: 0
+```
+
+<!-- npc-stats 2e2f4b6900 -->
+:::

@@ -40,3 +40,35 @@ Amelia Torres is [[Transstar]]'s Special Projects Coordinator, officially overse
 - [[Transstar]]
 - [[SolSec]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran agent. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Amelia Torres
+species: Human (Solomani)
+career: Special Projects Coordinator
+characteristics:
+  STR: 4
+  DEX: 8
+  END: 7
+  INT: 11
+  EDU: 5
+  SOC: 10
+skills:
+  Investigate: 3
+  Admin: 2
+  Deception: 2
+  Gun Combat (Slug): 2
+  Recon: 1
+  Stealth: 1
+  Streetwise: 1
+  Electronics: 0
+  Melee: 0
+weapons:
+  Body Pistol: 2D, 5, TL8
+```
+
+<!-- npc-stats 57579391ce -->
+:::

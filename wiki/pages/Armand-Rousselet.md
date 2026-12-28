@@ -38,3 +38,33 @@ Armand Rousselet is [[Transstar]]'s Senior Customs Liaison, working the seam bet
 
 - [[Transstar]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran broker. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Armand Rousselet
+species: Human (Solomani)
+career: Senior Customs Liaison
+characteristics:
+  STR: 5
+  DEX: 8
+  END: 7
+  INT: 11
+  EDU: 9
+  SOC: 6
+skills:
+  Advocate: 3
+  Broker: 3
+  Admin: 2
+  Persuade: 2
+  Carouse: 1
+  Electronics (Computers): 1
+  Streetwise: 1
+  Deception: 0
+  Diplomat: 0
+```
+
+<!-- npc-stats 6c91d02baa -->
+:::

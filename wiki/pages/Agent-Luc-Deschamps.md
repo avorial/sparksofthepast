@@ -41,3 +41,34 @@ Agent Luc Deschamps is the [[SolSec]] liaison officer at [[Customs & Immigration
 - [[SolSec]]
 - [[Social Solidarity]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran agent. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Agent Luc Deschamps
+species: Human (Solomani)
+career: SolSec Liaison Officer
+characteristics:
+  STR: 7
+  DEX: 8
+  END: 4
+  INT: 9
+  EDU: 5
+  SOC: 7
+skills:
+  Investigate: 3
+  Deception: 2
+  Gun Combat (Slug): 2
+  Recon: 1
+  Stealth: 1
+  Streetwise: 1
+  Electronics: 0
+  Persuade: 0
+weapons:
+  Body Pistol: 2D, 5, TL8
+```
+
+<!-- npc-stats 36bb792176 -->
+:::

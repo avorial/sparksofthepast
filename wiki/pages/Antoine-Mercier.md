@@ -39,3 +39,33 @@ Antoine Mercier is Executive Director of Solomani Front Operations for [[Transst
 - [[Transstar Sector Exchange]]
 - [[Transstar]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite executive. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Antoine Mercier
+species: Human (Solomani)
+career: Executive Director, Solomani Front Operations
+characteristics:
+  STR: 4
+  DEX: 4
+  END: 4
+  INT: 10
+  EDU: 9
+  SOC: 12
+skills:
+  Broker: 4
+  Admin: 3
+  Advocate: 2
+  Leadership: 2
+  Carouse: 1
+  Diplomat: 1
+  Persuade: 1
+  Deception: 0
+  Science: 0
+```
+
+<!-- npc-stats 6c51356bc5 -->
+:::

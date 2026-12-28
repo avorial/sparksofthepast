@@ -49,3 +49,33 @@ Leo Duprey is the Supreme President of Jardin and the current ruler of the world
 - [[Alain Mercier]]
 - [[Social Solidarity]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite politician. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Leo Duprey
+species: Human (Solomani)
+career: Supreme President of Jardin
+characteristics:
+  STR: 8
+  DEX: 8
+  END: 9
+  INT: 12
+  EDU: 11
+  SOC: 15
+skills:
+  Persuade: 4
+  Leadership: 3
+  Admin: 2
+  Diplomat: 2
+  Advocate: 1
+  Carouse: 1
+  Streetwise: 1
+  Deception: 0
+  Investigate: 0
+```
+
+<!-- npc-stats 49b5d2e005 -->
+:::

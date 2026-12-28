@@ -55,3 +55,32 @@ The original preparation presents a nervous, skeptical whistleblower with a hidd
 [Original NPC roster and portrait reference](https://chatgpt.com/share/6ae9618b-db80-83e9-81a0-52db2a7563d4). These are preparation details; played events take precedence, and unplayed secrets are not player discoveries.
 :::
 
+:::gm
+## Traveller Stats
+
+*Skills are the ones already written on this page; the rest is generated for a regular scientist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Dr. Anaïs Bellanger
+species: Human
+age: 33
+career: Molecular Biologist
+characteristics:
+  STR: 4
+  DEX: 4
+  END: 4
+  INT: 11
+  EDU: 8
+  SOC: 5
+skills:
+  Science (Genetics): 3
+  Electronics (Computers): 2
+  Medic: 1
+weapons:
+  Gauss Pistol: 3D, 20, TL13, AP 3, Auto 2
+gear:
+  - Wrist device holding her locked research
+```
+
+<!-- npc-stats b0c7ef2fd9 -->
+:::

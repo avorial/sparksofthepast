@@ -20,3 +20,35 @@ The party fears detention, uses traffic cover to switch to Two-Ton Tony, and lan
 
 Later [[Leo Duprey]] says he believes the Robespierre general is compromised. This is an attributed presidential assessment, not a played conviction or proof that all naval forces are corrupt. The name Gruard follows the transcript; no first name is given. This NPC is not silently merged with other established officers.
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite staff officer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: General Gruard
+species: Human (Solomani)
+career: General at Fort Robespierre
+characteristics:
+  STR: 5
+  DEX: 4
+  END: 7
+  INT: 9
+  EDU: 10
+  SOC: 12
+skills:
+  Admin: 4
+  Leadership: 3
+  Gun Combat (Slug): 2
+  Tactics (Military): 2
+  Advocate: 1
+  Diplomat: 1
+  Electronics (Comms): 1
+  Recon: 0
+  Vacc Suit: 0
+weapons:
+  Autopistol: 3D-3, 10, TL6
+```
+
+<!-- npc-stats cd450cfe63 -->
+:::

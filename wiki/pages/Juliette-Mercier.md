@@ -37,3 +37,33 @@ Juliette Mercier is a senior editor at Jardin Today, working out of the press di
 
 - [[Quartier Danton]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran journalist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Juliette Mercier
+species: Human (Solomani)
+career: Senior Editor, Jardin Today
+characteristics:
+  STR: 8
+  DEX: 7
+  END: 7
+  INT: 9
+  EDU: 8
+  SOC: 8
+skills:
+  Investigate: 3
+  Admin: 2
+  Art (Write): 2
+  Streetwise: 2
+  Deception: 1
+  Electronics (Computers): 1
+  Persuade: 1
+  Carouse: 0
+  Recon: 0
+```
+
+<!-- npc-stats ba26c0028c -->
+:::

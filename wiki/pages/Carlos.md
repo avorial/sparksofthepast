@@ -36,3 +36,33 @@ Near the end of the session, the GM mentions "Carlos contacts" or "Carlos Contax
 - Associated with prior Navy service and poker.
 - May be relevant to off-world movement after the group escapes Jardin.
 
+:::gm
+## Traveller Stats
+
+*Generated for a regular spacer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Carlos
+species: Human (Solomani)
+career: Former Navy
+characteristics:
+  STR: 6
+  DEX: 8
+  END: 6
+  INT: 7
+  EDU: 5
+  SOC: 8
+skills:
+  Vacc Suit: 2
+  Electronics (Comms): 1
+  Gambler: 1
+  Mechanic: 1
+  Streetwise: 1
+  Carouse: 0
+  Deception: 0
+  Gun Combat: 0
+  Steward: 0
+```
+
+<!-- npc-stats 100a7ab618 -->
+:::

@@ -157,3 +157,47 @@ Many others believe he is the most compassionate.
 
 Hidden loyalties, leverage, secrets, or future reveals.
 :::
+
+:::gm
+## Traveller Stats
+
+*Skills are the ones already written on this page; the rest is generated for an elite fixer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Marcel Delphine
+species: Uplifted Bottlenose Dolphin
+career: Leader of the Jardin Syndicate
+characteristics:
+  STR: 4
+  DEX: 9
+  END: 8
+  INT: 13
+  EDU: 15
+  SOC: 14
+skills:
+  Admin: 5
+  Persuade: 5
+  Advocate: 4
+  Broker: 4
+  Deception: 4
+  Diplomat: 4
+  Leadership: 4
+  Profession (Demographic Analysis): 4
+  Streetwise: 4
+  Investigate: 3
+  Carouse: 2
+  Recon: 2
+weapons:
+  Concealed body pistol drone: 2D, 5, TL8
+armour:
+  Gravitic life-support throne: 8, TL14
+gear:
+  - Encrypted communications suite
+  - Personal expert system and data library
+  - Forged identities
+  - The Archive (blackmail files)
+notes: Every number is from the tables on this page, which also give him Hits 24.
+```
+
+<!-- npc-stats 178863bd20 -->
+:::

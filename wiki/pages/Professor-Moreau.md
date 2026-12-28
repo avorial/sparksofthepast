@@ -39,3 +39,30 @@ Charming, arrogant, and convinced he is saving Solomani society. The original pr
 [Original NPC roster and portrait reference](https://chatgpt.com/share/6ae9618b-db80-83e9-81a0-52db2a7563d4). These are preparation details; played events take precedence, and unplayed secrets are not player discoveries.
 :::
 
+:::gm
+## Traveller Stats
+
+*Skills are the ones already written on this page; the rest is generated for an elite scientist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Professor Lucien Moreau
+species: Human
+age: 61
+career: Director of Special Projects
+characteristics:
+  STR: 5
+  DEX: 5
+  END: 5
+  INT: 9
+  EDU: 10
+  SOC: 10
+skills:
+  Science (Genetics): 5
+  Admin: 2
+  Medic: 2
+  Persuade: 2
+  Science (Psionicology): 2
+```
+
+<!-- npc-stats 331903c2a9 -->
+:::

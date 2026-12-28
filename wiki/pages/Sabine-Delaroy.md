@@ -37,3 +37,34 @@ Apparent age 36. The original preparation makes her a psychic replacement loyal 
 [Original NPC roster and portrait reference](https://chatgpt.com/share/6ae9618b-db80-83e9-81a0-52db2a7563d4). These are preparation details; played events take precedence, and unplayed secrets are not player discoveries.
 :::
 
+:::gm
+## Traveller Stats
+
+*Skills are the ones already written on this page; the rest is generated for a veteran agent. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Sabine Delacroix
+species: Human
+age: 36
+career: Special Assessment Officer
+characteristics:
+  STR: 7
+  DEX: 8
+  END: 6
+  INT: 9
+  EDU: 5
+  SOC: 7
+  PSI: 10
+skills:
+  Deception: 2
+  Investigate: 2
+  Persuade: 2
+  Telekinesis: 2
+  Telepathy: 2
+  Awareness: 1
+  Medic: 1
+notes: Telekinesis is added because facility records show her moving an anvil.
+```
+
+<!-- npc-stats 0da6d3fc3e -->
+:::

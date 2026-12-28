@@ -37,3 +37,30 @@ She also explained that Transstar employees receive corporate discounts and that
 - [[Transstar Sector Exchange]]
 - [[Transstar Employment Contract]]
 - [[Session 3 - Transstar Day]]
+
+:::gm
+## Traveller Stats
+
+*Generated for a rookie clerk. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Reena Kessler
+species: Human (Solomani)
+career: Transstar Entry Booth Clerk
+characteristics:
+  STR: 6
+  DEX: 5
+  END: 4
+  INT: 8
+  EDU: 8
+  SOC: 6
+skills:
+  Admin: 1
+  Electronics (Computers): 1
+  Persuade: 0
+  Steward: 0
+  Streetwise: 0
+```
+
+<!-- npc-stats 3cb5795f1e -->
+:::

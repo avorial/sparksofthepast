@@ -37,3 +37,33 @@ Director Simone Laurent is Chief Administrator of [[Customs & Immigration Checkp
 
 - [[Customs & Immigration Checkpoint Harmony]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite administrator. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Director Simone Laurent
+species: Human (Solomani)
+career: Chief Administrator, Checkpoint Harmony
+characteristics:
+  STR: 6
+  DEX: 7
+  END: 6
+  INT: 9
+  EDU: 10
+  SOC: 11
+skills:
+  Admin: 4
+  Leadership: 3
+  Advocate: 2
+  Electronics (Computers): 2
+  Broker: 1
+  Diplomat: 1
+  Investigate: 1
+  Carouse: 0
+  Persuade: 0
+```
+
+<!-- npc-stats 25c768668c -->
+:::

@@ -37,3 +37,35 @@ Inspector Gabriel Rousseau is a senior customs officer at [[Customs & Immigratio
 
 - [[Customs & Immigration Checkpoint Harmony]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite customs officer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Inspector Gabriel Rousseau
+species: Human (Solomani)
+career: Senior Customs Officer
+characteristics:
+  STR: 5
+  DEX: 8
+  END: 4
+  INT: 10
+  EDU: 10
+  SOC: 8
+skills:
+  Investigate: 4
+  Admin: 3
+  Advocate: 2
+  Electronics (Sensors): 2
+  Broker: 1
+  Persuade: 1
+  Recon: 1
+  Gun Combat: 0
+  Streetwise: 0
+weapons:
+  Stunner: 2D, 5, TL8, Stun
+```
+
+<!-- npc-stats 6ef4c53002 -->
+:::

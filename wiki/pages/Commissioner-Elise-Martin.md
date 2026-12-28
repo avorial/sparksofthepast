@@ -39,3 +39,34 @@ Commissioner Elise Martin coordinates [[Social Solidarity]] operations within [[
 - [[Customs & Immigration Checkpoint Harmony]]
 - [[Social Solidarity]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran investigator. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Commissioner Elise Martin
+species: Human (Solomani)
+career: Directorate of Citizen Integrity
+characteristics:
+  STR: 7
+  DEX: 8
+  END: 8
+  INT: 11
+  EDU: 8
+  SOC: 9
+skills:
+  Investigate: 3
+  Advocate: 2
+  Recon: 2
+  Gun Combat (Slug): 1
+  Persuade: 1
+  Streetwise: 1
+  Admin: 0
+  Melee: 0
+weapons:
+  Stunner: 2D, 5, TL8, Stun
+```
+
+<!-- npc-stats fa9bed6091 -->
+:::

@@ -38,3 +38,33 @@ Philippe Laurent is [[Transstar]]'s Fleet Maintenance Director, responsible for 
 
 - [[Transstar]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite engineer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Philippe Laurent
+species: Human (Solomani)
+career: Fleet Maintenance Director
+characteristics:
+  STR: 8
+  DEX: 7
+  END: 4
+  INT: 12
+  EDU: 9
+  SOC: 11
+skills:
+  Engineer (M-drive): 4
+  Mechanic: 3
+  Admin: 2
+  Leadership: 2
+  Vacc Suit: 2
+  Athletics (Strength): 1
+  Drive (Wheel): 1
+  Recon: 1
+  Electronics: 0
+```
+
+<!-- npc-stats c026477e37 -->
+:::

@@ -37,3 +37,32 @@ Nadia Giroux is an investigative journalist working out of the Rousseau Arcology
 
 - [[Arcosphere Rousseau]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran journalist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Nadia Giroux
+species: Human (Solomani)
+career: Investigative Journalist
+characteristics:
+  STR: 9
+  DEX: 4
+  END: 9
+  INT: 11
+  EDU: 10
+  SOC: 5
+skills:
+  Investigate: 3
+  Art (Write): 2
+  Streetwise: 2
+  Deception: 1
+  Electronics (Computers): 1
+  Persuade: 1
+  Carouse: 0
+  Recon: 0
+```
+
+<!-- npc-stats beb6d399ac -->
+:::

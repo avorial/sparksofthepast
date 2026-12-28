@@ -49,3 +49,38 @@ He reports less than seven percent of the original stabilizing-material supply r
 ## Last Seen
 
 Saichi detects an attacker's targeting light; Beaumont takes cover. After her fire detonates the attacker's rocket launcher, [[Lieutenant Baxter]] moves to protect him. Beaumont survives the immediate encounter; his subsequent fate is unknown.
+
+:::gm
+## Traveller Stats
+
+*Generated for an elite agent. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Director Adrian Beaumont
+species: Human (Solomani)
+career: SolSec Director
+characteristics:
+  STR: 4
+  DEX: 9
+  END: 6
+  INT: 10
+  EDU: 4
+  SOC: 10
+skills:
+  Investigate: 4
+  Deception: 3
+  Admin: 2
+  Gun Combat (Slug): 2
+  Leadership: 2
+  Stealth: 2
+  Melee (Unarmed): 1
+  Recon: 1
+  Streetwise: 1
+  Advocate: 0
+  Persuade: 0
+weapons:
+  Body Pistol: 2D, 5, TL8
+```
+
+<!-- npc-stats e9c03fbed3 -->
+:::

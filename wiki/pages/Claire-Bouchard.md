@@ -53,3 +53,34 @@ Claire assigned the group to the [[Aquatic Salvage Project]] and allowed them to
 - [[Transstar Employment Contract]]
 - [[Aquatic Salvage Project]]
 - [[Session 3 - Transstar Day]]
+
+:::gm
+## Traveller Stats
+
+*Generated for an elite administrator. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Claire Bouchard
+species: Human (Solomani)
+career: Highport Operations Manager
+characteristics:
+  STR: 4
+  DEX: 8
+  END: 4
+  INT: 10
+  EDU: 12
+  SOC: 9
+skills:
+  Admin: 4
+  Leadership: 3
+  Advocate: 2
+  Electronics (Computers): 2
+  Broker: 1
+  Diplomat: 1
+  Persuade: 1
+  Carouse: 0
+  Investigate: 0
+```
+
+<!-- npc-stats 38b63fee3d -->
+:::

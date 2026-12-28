@@ -44,3 +44,34 @@ He gave Emma background on [[Marcel Delphine]] and the [[Jardin Syndicate]], say
 ## Name Note
 
 The transcript identified him by family connection rather than personal name; Nico Gay is an assigned campaign name.
+
+:::gm
+## Traveller Stats
+
+*Generated for a regular smuggler. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Nico Gay
+species: Human (Solomani)
+career: Smuggler
+characteristics:
+  STR: 4
+  DEX: 10
+  END: 4
+  INT: 8
+  EDU: 7
+  SOC: 6
+skills:
+  Streetwise: 2
+  Deception: 1
+  Pilot (Small Craft): 1
+  Stealth: 1
+  Broker: 0
+  Gun Combat: 0
+  Persuade: 0
+weapons:
+  Body Pistol: 2D, 5, TL8
+```
+
+<!-- npc-stats 7111011056 -->
+:::

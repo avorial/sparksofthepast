@@ -35,3 +35,29 @@ Compassionate, practical, and stubborn. The original preparation says she secret
 [Original NPC roster and portrait reference](https://chatgpt.com/share/6ae9618b-db80-83e9-81a0-52db2a7563d4). These are preparation details; played events take precedence, and unplayed secrets are not player discoveries.
 :::
 
+:::gm
+## Traveller Stats
+
+*Skills are the ones already written on this page; the rest is generated for a regular doctor. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Mireille Fournier
+species: Human
+age: 38
+career: Senior Medical Technician
+characteristics:
+  STR: 6
+  DEX: 8
+  END: 8
+  INT: 7
+  EDU: 8
+  SOC: 9
+skills:
+  Medic: 3
+  Persuade: 1
+  Science (Biology): 1
+  Stealth: 1
+```
+
+<!-- npc-stats 4512d6e91b -->
+:::

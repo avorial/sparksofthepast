@@ -31,3 +31,33 @@ During [[Session 5 - The Oduya]], Emma identifies Anita as a viable channel for 
 ## Relevance
 
 Anita gives the party a way to turn dangerous contraband into practical repairs without presenting wanted fugitives at a normal market.
+
+:::gm
+## Traveller Stats
+
+*Generated for a veteran broker. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Anita Singh
+species: Human (Solomani)
+career: Logistics Consortium Owner
+characteristics:
+  STR: 8
+  DEX: 5
+  END: 5
+  INT: 10
+  EDU: 8
+  SOC: 9
+skills:
+  Broker: 3
+  Admin: 2
+  Persuade: 2
+  Carouse: 1
+  Deception: 1
+  Streetwise: 1
+  Diplomat: 0
+  Electronics: 0
+```
+
+<!-- npc-stats 2c485e1fe8 -->
+:::

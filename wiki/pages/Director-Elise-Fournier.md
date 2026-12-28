@@ -38,3 +38,32 @@ Director Elise Fournier administers [[Crèche District 14]], one of the state cr
 
 - [[Crèche District 14]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran administrator. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Director Elise Fournier
+species: Human (Solomani)
+career: Administrator of District 14
+characteristics:
+  STR: 7
+  DEX: 4
+  END: 4
+  INT: 9
+  EDU: 12
+  SOC: 11
+skills:
+  Admin: 3
+  Electronics (Computers): 2
+  Leadership: 2
+  Advocate: 1
+  Diplomat: 1
+  Persuade: 1
+  Broker: 0
+  Investigate: 0
+```
+
+<!-- npc-stats 0ba01a335f -->
+:::

@@ -37,3 +37,31 @@ Morris explained that the immediate problem is not money for transport but ident
 - He can advise on escape logistics but cannot directly bypass Jardin's identity controls.
 - He may be useful once the group has forged identities or reaches a less secure departure point.
 
+:::gm
+## Traveller Stats
+
+*Generated for a regular executive. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Keith Morris
+species: Human (Solomani)
+career: Corporate Executive
+characteristics:
+  STR: 5
+  DEX: 7
+  END: 4
+  INT: 9
+  EDU: 8
+  SOC: 11
+skills:
+  Broker: 2
+  Admin: 1
+  Advocate: 1
+  Persuade: 1
+  Deception: 0
+  Diplomat: 0
+  Leadership: 0
+```
+
+<!-- npc-stats c4730f694c -->
+:::

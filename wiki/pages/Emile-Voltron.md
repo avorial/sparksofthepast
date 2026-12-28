@@ -38,3 +38,31 @@ His name's spelling is provisional from the transcript. Do not merge him with ex
 
 See [[Game 12 Prep - Ships That Never Died]]. Proposed former colleagues include [[Alistair Wycliffe]] and [[Anjali Deshmukh]]. The proposed name of his daughter is [[Isabelle Voltron]], subject to GM confirmation before use. No further investigation or reunion is recorded here.
 :::
+
+:::gm
+## Traveller Stats
+
+*Skills are the ones already written on this page; the rest is generated for a regular analyst. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Emile Voltron
+species: Human (Solomani)
+career: Transstar Auditor
+characteristics:
+  STR: 7
+  DEX: 4
+  END: 4
+  INT: 10
+  EDU: 8
+  SOC: 9
+skills:
+  Admin: 2
+  Electronics (Computers): 1
+  Investigate: 1
+  Science (Economics): 1
+  Engineer: 0
+notes: Admin 2 is his own figure. He knows life support and M-drives, at levels the wiki does not give. Still recovering from 22 years in a low berth.
+```
+
+<!-- npc-stats c1c028cc53 -->
+:::

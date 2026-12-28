@@ -37,3 +37,31 @@ Professor Émile Laurent is a political theorist and public intellectual based i
 
 - [[Quartier Danton]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran scientist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Professor Émile Laurent
+species: Human (Solomani)
+career: Political Theorist
+characteristics:
+  STR: 4
+  DEX: 6
+  END: 5
+  INT: 8
+  EDU: 12
+  SOC: 8
+skills:
+  Science (Philosophy): 3
+  Electronics (Computers): 2
+  Investigate: 2
+  Persuade: 2
+  Admin: 1
+  Medic: 1
+  Advocate: 0
+```
+
+<!-- npc-stats 077d2f20c7 -->
+:::

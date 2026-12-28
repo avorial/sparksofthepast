@@ -47,3 +47,36 @@ Verona attempted to calm and contain the scene while Home Guard forces surrounde
 - She survived the escape, making her testimony a major risk.
 - The group debated killing her but did not do so in the transcript.
 
+:::gm
+## Traveller Stats
+
+*Generated for a regular enforcer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Elena Verona
+species: Human (Solomani)
+career: Commissar of Social Solidarity
+characteristics:
+  STR: 8
+  DEX: 8
+  END: 8
+  INT: 8
+  EDU: 4
+  SOC: 6
+skills:
+  Gun Combat (Slug): 2
+  Investigate: 1
+  Leadership: 1
+  Recon: 1
+  Melee: 0
+  Persuade: 0
+  Tactics: 0
+weapons:
+  Autopistol: 3D-3, 10, TL6
+gear:
+  - Grav belt (one use)
+  - Radio earpiece
+```
+
+<!-- npc-stats 1e72c2557d -->
+:::

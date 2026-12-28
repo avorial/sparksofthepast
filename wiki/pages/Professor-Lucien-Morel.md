@@ -37,3 +37,32 @@ Professor Lucien Morel is Chief Ecological Systems Analyst at [[Les Jardins Ferm
 
 - [[Les Jardins Fermés]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite scientist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Professor Lucien Morel
+species: Human (Solomani)
+career: Chief Ecological Systems Analyst
+characteristics:
+  STR: 4
+  DEX: 6
+  END: 4
+  INT: 9
+  EDU: 10
+  SOC: 6
+skills:
+  Science (Planetology): 4
+  Electronics (Computers): 3
+  Admin: 2
+  Investigate: 2
+  Science (Biology): 2
+  Advocate: 1
+  Medic: 1
+  Persuade: 1
+```
+
+<!-- npc-stats 30a1b71988 -->
+:::

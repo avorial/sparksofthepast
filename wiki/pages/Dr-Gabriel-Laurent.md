@@ -37,3 +37,31 @@ Dr. Gabriel Laurent directs Xenobiology at [[Les Jardins Fermés]] and rarely ap
 
 - [[Les Jardins Fermés]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite scientist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Dr. Gabriel Laurent
+species: Human (Solomani)
+career: Director of Xenobiology
+characteristics:
+  STR: 7
+  DEX: 4
+  END: 5
+  INT: 9
+  EDU: 12
+  SOC: 9
+skills:
+  Science (Xenology): 4
+  Electronics (Computers): 3
+  Admin: 2
+  Medic: 2
+  Advocate: 1
+  Investigate: 1
+  Persuade: 1
+```
+
+<!-- npc-stats 73f5f829f1 -->
+:::

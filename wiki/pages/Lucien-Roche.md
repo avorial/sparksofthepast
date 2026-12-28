@@ -37,3 +37,34 @@ Lucien Roche is an information broker in [[Quartier Sainte-Liberté]] who can ac
 
 - [[Quartier Sainte-Liberté]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran fixer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Lucien Roche
+species: Human (Solomani)
+career: Information Broker
+characteristics:
+  STR: 5
+  DEX: 8
+  END: 4
+  INT: 10
+  EDU: 4
+  SOC: 5
+skills:
+  Streetwise: 3
+  Broker: 2
+  Deception: 2
+  Electronics (Computers): 1
+  Gun Combat (Slug): 1
+  Investigate: 1
+  Melee: 0
+  Stealth: 0
+weapons:
+  Body Pistol: 2D, 5, TL8
+```
+
+<!-- npc-stats 1e34da7a95 -->
+:::

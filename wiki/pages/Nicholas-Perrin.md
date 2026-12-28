@@ -35,3 +35,29 @@ Friendly, curious, and mildly irreverent. His infrastructure responsibilities gi
 [Original NPC roster and portrait reference](https://chatgpt.com/share/6ae9618b-db80-83e9-81a0-52db2a7563d4). These are preparation details; played events take precedence, and unplayed secrets are not player discoveries.
 :::
 
+:::gm
+## Traveller Stats
+
+*Skills are the ones already written on this page; the rest is generated for a regular engineer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Nicolas Perrin
+species: Human
+age: 27
+career: Environmental Systems Engineer
+characteristics:
+  STR: 4
+  DEX: 5
+  END: 6
+  INT: 11
+  EDU: 8
+  SOC: 5
+skills:
+  Engineer (Power): 2
+  Mechanic: 2
+  Electronics (Computers): 1
+  Recon: 1
+```
+
+<!-- npc-stats 44e1f06d89 -->
+:::

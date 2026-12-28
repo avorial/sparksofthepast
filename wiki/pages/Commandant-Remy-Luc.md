@@ -35,3 +35,35 @@ Courteous, controlled, and ideologically committed to the Social Solidarity spli
 [Original NPC roster and portrait reference](https://chatgpt.com/share/6ae9618b-db80-83e9-81a0-52db2a7563d4). These are preparation details; played events take precedence, and unplayed secrets are not player discoveries.
 :::
 
+:::gm
+## Traveller Stats
+
+*Skills are the ones already written on this page; the rest is generated for a veteran enforcer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Commandant Rémi Leduc
+species: Human
+age: 47
+career: Security Chief
+characteristics:
+  STR: 4
+  DEX: 10
+  END: 12
+  INT: 7
+  EDU: 8
+  SOC: 11
+skills:
+  Deception: 2
+  Gun Combat (Energy): 2
+  Investigate: 2
+  Leadership: 2
+  Recon: 2
+  Tactics (Military): 2
+weapons:
+  Laser Pistol: 3D, 20, TL9, Zero-G
+armour:
+  Cloth: 8, TL10
+```
+
+<!-- npc-stats 843bfeb1fa -->
+:::

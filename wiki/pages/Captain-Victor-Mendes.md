@@ -40,3 +40,34 @@ Captain Victor Mendes is a respected merchant captain known throughout the [[Por
 - [[Port Sainte-Jeanne Downport]]
 - [[Transstar]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran captain. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Captain Victor Mendes
+species: Human (Solomani)
+career: Senior Transstar Freight Captain
+characteristics:
+  STR: 6
+  DEX: 8
+  END: 4
+  INT: 11
+  EDU: 4
+  SOC: 9
+skills:
+  Pilot (Spacecraft): 3
+  Broker: 2
+  Leadership: 2
+  Admin: 1
+  Astrogation: 1
+  Vacc Suit: 1
+  Gun Combat: 0
+  Persuade: 0
+weapons:
+  Body Pistol: 2D, 5, TL8
+```
+
+<!-- npc-stats 7a7ff197d8 -->
+:::

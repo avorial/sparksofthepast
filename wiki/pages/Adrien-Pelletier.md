@@ -37,3 +37,32 @@ Adrien Pelletier governs the Arcosphère Rousseau, the largest single structure 
 
 - [[Arcosphere Rousseau]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran politician. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Adrien Pelletier
+species: Human (Solomani)
+career: Governor of Rousseau
+characteristics:
+  STR: 4
+  DEX: 4
+  END: 7
+  INT: 9
+  EDU: 9
+  SOC: 14
+skills:
+  Persuade: 3
+  Admin: 2
+  Leadership: 2
+  Advocate: 1
+  Carouse: 1
+  Deception: 1
+  Diplomat: 0
+  Streetwise: 0
+```
+
+<!-- npc-stats 5161ff6c7c -->
+:::

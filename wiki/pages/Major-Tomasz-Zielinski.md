@@ -29,3 +29,36 @@ Has noticed procurement anomalies and may assist after verifying the presidentia
 
 Do not record a meeting, commitment or disclosure until it occurs in play.
 :::
+
+:::gm
+## Traveller Stats
+
+*Generated for a veteran investigator. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Major Tomasz Zielinski
+species: Human (Solomani)
+age: 47
+career: Regional SolSec investigator
+characteristics:
+  STR: 5
+  DEX: 5
+  END: 5
+  INT: 9
+  EDU: 9
+  SOC: 6
+skills:
+  Investigate: 3
+  Advocate: 2
+  Streetwise: 2
+  Gun Combat (Slug): 1
+  Persuade: 1
+  Recon: 1
+  Admin: 0
+  Electronics: 0
+weapons:
+  Stunner: 2D, 5, TL8, Stun
+```
+
+<!-- npc-stats e474fa7396 -->
+:::

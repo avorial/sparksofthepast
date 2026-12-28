@@ -38,3 +38,32 @@ Nadine Pelletier is [[Transstar]]'s Passenger Services Director and the public f
 
 - [[Transstar]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran steward. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Nadine Pelletier
+species: Human (Solomani)
+career: Passenger Services Director
+characteristics:
+  STR: 5
+  DEX: 8
+  END: 7
+  INT: 9
+  EDU: 7
+  SOC: 9
+skills:
+  Steward: 3
+  Diplomat: 2
+  Persuade: 2
+  Admin: 1
+  Broker: 1
+  Deception: 1
+  Carouse: 0
+  Medic: 0
+```
+
+<!-- npc-stats eb8136aa97 -->
+:::

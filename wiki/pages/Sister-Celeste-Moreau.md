@@ -37,3 +37,32 @@ Sister Celeste Moreau runs charitable programs throughout the lower districts of
 
 - [[Arcosphere Rousseau]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran organiser. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Sister Celeste Moreau
+species: Human (Solomani)
+career: Community Organizer
+characteristics:
+  STR: 5
+  DEX: 4
+  END: 10
+  INT: 8
+  EDU: 6
+  SOC: 9
+skills:
+  Persuade: 3
+  Medic: 2
+  Streetwise: 2
+  Admin: 1
+  Leadership: 1
+  Steward: 1
+  Carouse: 0
+  Diplomat: 0
+```
+
+<!-- npc-stats 32480b33fd -->
+:::

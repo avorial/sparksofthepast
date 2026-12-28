@@ -37,3 +37,32 @@ Dr. Isabelle Fournier directs Medical Botany at [[Les Jardins Fermés]] and is r
 
 - [[Les Jardins Fermés]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite scientist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Dr. Isabelle Fournier
+species: Human (Solomani)
+career: Director of Medical Botany
+characteristics:
+  STR: 4
+  DEX: 6
+  END: 5
+  INT: 12
+  EDU: 12
+  SOC: 9
+skills:
+  Science (Biology): 4
+  Electronics (Computers): 3
+  Investigate: 2
+  Medic: 2
+  Advocate: 1
+  Persuade: 1
+  Science (Chemistry): 1
+  Admin: 0
+```
+
+<!-- npc-stats 0099bb2814 -->
+:::

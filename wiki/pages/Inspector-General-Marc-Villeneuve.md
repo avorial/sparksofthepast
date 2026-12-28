@@ -37,3 +37,38 @@ Inspector-General Marc Villeneuve commands the Directorate of Social Stability w
 
 - [[Social Solidarity]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite enforcer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Inspector-General Marc Villeneuve
+species: Human (Solomani)
+career: Commander, Directorate of Social Stability
+characteristics:
+  STR: 4
+  DEX: 9
+  END: 10
+  INT: 8
+  EDU: 6
+  SOC: 14
+skills:
+  Gun Combat (Slug): 4
+  Leadership: 3
+  Melee (Bludgeon): 2
+  Recon: 2
+  Admin: 1
+  Investigate: 1
+  Tactics (Military): 1
+  Athletics: 0
+  Persuade: 0
+weapons:
+  Autopistol: 3D-3, 10, TL6
+  Baton: 1D, Melee
+armour:
+  Cloth: 8, TL10
+```
+
+<!-- npc-stats c287fb963f -->
+:::

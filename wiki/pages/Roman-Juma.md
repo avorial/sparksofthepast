@@ -52,3 +52,32 @@ Instead, Roman becomes part of a dead-man switch. If Cass misses required check-
 - [[Cass Pien (Kolb)]]
 - [[Mercier Evidence Cache]]
 - [[Psychic Clone Conspiracy]]
+
+:::gm
+## Traveller Stats
+
+*Generated for a regular journalist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Roman Juma
+species: Human (Solomani)
+career: Journalist
+characteristics:
+  STR: 8
+  DEX: 6
+  END: 6
+  INT: 11
+  EDU: 8
+  SOC: 7
+skills:
+  Investigate: 2
+  Art (Write): 1
+  Electronics (Computers): 1
+  Streetwise: 1
+  Deception: 0
+  Persuade: 0
+  Recon: 0
+```
+
+<!-- npc-stats b797b195cb -->
+:::

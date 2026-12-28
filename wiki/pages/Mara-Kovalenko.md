@@ -37,3 +37,33 @@ Mara Kovalenko directs Foreign Trade Relations at the [[Transstar Sector Exchang
 
 - [[Transstar Sector Exchange]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite diplomat. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Mara Kovalenko
+species: Human (Solomani)
+career: Director of Foreign Trade Relations
+characteristics:
+  STR: 7
+  DEX: 4
+  END: 6
+  INT: 11
+  EDU: 11
+  SOC: 10
+skills:
+  Diplomat: 4
+  Persuade: 3
+  Broker: 2
+  Carouse: 2
+  Admin: 1
+  Deception: 1
+  Investigate: 1
+  Advocate: 0
+  Science: 0
+```
+
+<!-- npc-stats 7864754807 -->
+:::

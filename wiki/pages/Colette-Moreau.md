@@ -39,3 +39,33 @@ Colette Moreau presides over the Liberty Merchants Association and is one of the
 - [[Quartier Sainte-Liberté]]
 - [[Jardin Syndicate]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran politician. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Colette Moreau
+species: Human (Solomani)
+career: President, Liberty Merchants Association
+characteristics:
+  STR: 7
+  DEX: 8
+  END: 6
+  INT: 9
+  EDU: 8
+  SOC: 11
+skills:
+  Persuade: 3
+  Admin: 2
+  Broker: 2
+  Leadership: 2
+  Carouse: 1
+  Deception: 1
+  Diplomat: 1
+  Advocate: 0
+  Streetwise: 0
+```
+
+<!-- npc-stats b00743b7fc -->
+:::

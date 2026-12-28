@@ -34,3 +34,33 @@ Francis is a psychologist helping residents adapt to lost status, exile, and the
 - Contacting family under old identities has drawn [[Social Solidarity]] searches.
 
 Francis is a potential source and ally, but he does not knowingly learn that Emma is the original visiting on a Transstar mission. His account does not prove he knows the rescuers' memory-extraction agenda.
+
+:::gm
+## Traveller Stats
+
+*Generated for a veteran scientist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Francis Adams
+species: Human (Solomani)
+career: Psychologist and former SolSec recruiter
+characteristics:
+  STR: 7
+  DEX: 5
+  END: 4
+  INT: 8
+  EDU: 9
+  SOC: 7
+skills:
+  Science (Psychology): 3
+  Admin: 2
+  Electronics (Computers): 2
+  Persuade: 2
+  Deception: 1
+  Investigate: 1
+  Medic: 1
+  Advocate: 0
+```
+
+<!-- npc-stats a98b8b4632 -->
+:::

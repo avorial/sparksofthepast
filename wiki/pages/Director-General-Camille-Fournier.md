@@ -39,3 +39,33 @@ Director-General Camille Fournier is the current head of the Ministry of [[Socia
 - [[Social Solidarity]]
 - [[Leo Duprey]]
 
+:::gm
+## Traveller Stats
+
+*Generated for an elite administrator. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Director-General Camille Fournier
+species: Human (Solomani)
+career: Head of the Ministry of Social Solidarity
+characteristics:
+  STR: 6
+  DEX: 5
+  END: 5
+  INT: 9
+  EDU: 10
+  SOC: 13
+skills:
+  Admin: 4
+  Leadership: 3
+  Advocate: 2
+  Electronics (Computers): 2
+  Broker: 1
+  Investigate: 1
+  Persuade: 1
+  Carouse: 0
+  Diplomat: 0
+```
+
+<!-- npc-stats 44d054a478 -->
+:::

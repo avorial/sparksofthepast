@@ -57,3 +57,37 @@ The trike is not immediately reported stolen; Lucin said the people who bought i
 The party intentionally avoided dropping Marcel Delphine's name while speaking with Lucin.
 :::
 
+:::gm
+## Traveller Stats
+
+*Generated for a regular fixer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Lucin
+species: Human (Solomani)
+career: Data Broker
+characteristics:
+  STR: 7
+  DEX: 10
+  END: 4
+  INT: 12
+  EDU: 8
+  SOC: 5
+skills:
+  Streetwise: 2
+  Broker: 1
+  Deception: 1
+  Electronics (Computers): 1
+  Gun Combat: 0
+  Investigate: 0
+  Persuade: 0
+weapons:
+  Autopistol: 3D-3, 10, TL6
+armour:
+  Cloth: 8, TL10
+gear:
+  - Cybernetic third arm
+```
+
+<!-- npc-stats 857ebfacd8 -->
+:::

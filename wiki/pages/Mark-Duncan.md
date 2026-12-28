@@ -46,3 +46,33 @@ About ten minutes later, Mark returns a record and photo. The passenger is [[Cam
 - [[Emma Colbert (Laura)]]
 - [[Camille Dufour]]
 - [[Providence]]
+
+:::gm
+## Traveller Stats
+
+*Generated for a regular clerk. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Mark Duncan
+species: Human (Solomani)
+career: Travel Clearance Contact
+characteristics:
+  STR: 4
+  DEX: 8
+  END: 5
+  INT: 9
+  EDU: 9
+  SOC: 5
+skills:
+  Admin: 2
+  Deception: 1
+  Electronics (Computers): 1
+  Persuade: 1
+  Steward: 1
+  Advocate: 0
+  Broker: 0
+  Streetwise: 0
+```
+
+<!-- npc-stats 3efa9fdcb9 -->
+:::

@@ -40,3 +40,38 @@ Sabine joined Transstar after killing her abusive husband and deciding that a co
 Sabine trains the party in undersea suit procedure, exterior movement, buddy checks, and the division between salvage hands and security. She receives Emma's transmitted warning about the hidden [[Jardinian Naval SOS]] while the party operates outside the ship.
 
 At [[Undersea Base Elyon]], Sabine prepares the dead Jardin Navy personnel recovered from Hadal for transport to their families and the military.
+
+:::gm
+## Traveller Stats
+
+*Generated for a veteran marine. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Sabine Caron
+species: Human (Solomani)
+career: Security / Diving Operations
+characteristics:
+  STR: 4
+  DEX: 8
+  END: 11
+  INT: 4
+  EDU: 5
+  SOC: 6
+skills:
+  Gun Combat (Slug): 3
+  Athletics (Endurance): 2
+  Vacc Suit: 2
+  Leadership: 1
+  Melee (Unarmed): 1
+  Recon: 1
+  Explosives: 0
+  Medic: 0
+weapons:
+  Sawed-off Shotgun (pair): 4D, 5, Bulky
+armour:
+  Cloth: 8, TL10
+notes: The shotguns' short range is a table ruling, not a rulebook figure.
+```
+
+<!-- npc-stats 53f93f298e -->
+:::

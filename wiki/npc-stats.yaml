@@ -1,0 +1,146 @@
+# Who each NPC is, for CampaignRepo's stat generator:
+#
+#   npm run npc-stats -- <this campaign's folder> --write
+#
+# Each line is a role, an experience and a social standing, in any order.
+#   experience  rookie, regular, veteran, elite
+#   standing    low, ordinary, senior, high
+# Extra settings go beside `is`:
+#   field   the main skill of a scientist or engineer
+#   add     skills to raise to at least this level
+#   skills  the exact skill list, replacing the generated one
+#   weapons, armour, gear, characteristics, species, age, career, notes
+#
+# Anything a page already states (age, "Suggested Traveller skills", a STR/DEX table) wins over
+# generated numbers. A new NPC with no line here gets a guess from its tags and title.
+
+defaults:
+  species: Human (Solomani)
+
+skip:
+  Crew-of-TSS-Profondeur: a crew, and each member has a page
+  Mercier-Lookalike-Survivor: the same person as Alain Mercier
+
+npcs:
+  # Government and customs
+  Leo-Duprey: { is: politician elite high, characteristics: { SOC: 15 } }
+  Chief-Helene-Marchand: { is: politician veteran high, career: Chief of Staff of the President }
+  Adrien-Pelletier: politician veteran high
+  Alain-Mercier: { is: scientist elite high, field: Science (Genetics), career: Minister of Genetics, characteristics: { INT: 12 }, add: { Persuade: 2, Admin: 2, Advocate: 1 } }
+  Director-Luc-Beaumont: { is: administrator veteran senior, add: { Diplomat: 2 } }
+  Director-Simone-Laurent: administrator elite senior
+  Etienne-Marchand: customs-officer veteran senior
+  Inspector-Gabriel-Rousseau: customs-officer elite ordinary
+  Priya-Nair: customs-officer regular ordinary
+  Henrik-Lindholm: administrator regular ordinary
+
+  # Social Solidarity
+  Director-General-Camille-Fournier: administrator elite high
+  Inspector-General-Marc-Villeneuve: enforcer elite high
+  Commissioner-Elise-Martin: investigator veteran senior
+  Inspector-Adrien-Martin: { is: investigator veteran ordinary, add: { Diplomat: 2 } }
+  Elena-Verona: { is: enforcer regular ordinary, career: Commissar of Social Solidarity, weapons: [autopistol], armour: {}, gear: [Grav belt (one use), Radio earpiece] }
+  Commander-Sophie-Durand: investigator veteran senior
+
+  # SolSec
+  Director-Adrian-Beaumont: { is: agent elite senior, career: SolSec Director, add: { Leadership: 2, Admin: 2 } }
+  Agent-Luc-Deschamps: agent veteran ordinary
+  Inspector-Marc-Valois: { is: investigator veteran ordinary, career: SolSec Inspector, add: { Science (Genetics): 1 } }
+  Camille-Dufour: { is: agent veteran ordinary, career: SolSec Agent }
+  Lieutenant-Baxter: { is: enforcer regular ordinary, career: SolSec Lieutenant, weapons: [autopistol] }
+  SolSec-Operative-at-Elyon: { is: agent veteran ordinary, career: SolSec Operative, weapons: [autopistol], gear: [Medical scanner] }
+  Francis-Adams: { is: scientist veteran ordinary, field: Science (Psychology), career: Psychologist and former SolSec recruiter, add: { Persuade: 2, Deception: 1 } }
+  Major-Malcolm-Bisset: { is: investigator regular ordinary, add: { Admin: 2 } }
+  Major-Tomasz-Zielinski: investigator veteran ordinary
+
+  # Military
+  Admiral-Henri-Duval: naval-officer elite high
+  General-Claire-Moreau: marine-officer elite high
+  General-Gruard: { is: staff-officer elite high, career: General at Fort Robespierre }
+  Colonel-Victor-Almeida: walker-officer elite senior
+  Commander-Lucien-Marchand: staff-officer veteran senior
+  Lieutenant-Colonel-Pablo-Garcia: { is: staff-officer veteran senior, career: Lieutenant Colonel at North Meridian }
+
+  # Transstar
+  Antoine-Mercier: executive elite high
+  Etienne-Moreau: executive elite high
+  Amelia-Torres: { is: agent veteran senior, add: { Admin: 2 } }
+  Armand-Rousselet: { is: broker veteran ordinary, add: { Advocate: 3, Admin: 2 } }
+  Captain-Victor-Mendes: captain veteran ordinary
+  Claire-Bouchard: administrator elite senior
+  Commissioner-Isabelle-Fournier: enforcer veteran senior
+  Elena-Kovacs: steward veteran ordinary
+  Emile-Voltron: { is: analyst regular senior, career: Transstar Auditor, skills: { Admin: 2, Investigate: 1, Electronics (Computers): 1, Science (Economics): 1, Engineer: 0 }, notes: "Admin 2 is his own figure. He knows life support and M-drives, at levels the wiki does not give. Still recovering from 22 years in a low berth." }
+  Ingrid-Soderberg: { is: investigator regular ordinary, add: { Persuade: 2, Diplomat: 1 } }
+  Luc-Girard: { is: administrator regular ordinary, add: { Persuade: 2, Streetwise: 1 } }
+  Lucien-Voss: broker elite ordinary
+  Mara-Kovalenko: diplomat elite senior
+  Nadine-Pelletier: steward veteran senior
+  Philippe-Laurent: { is: engineer elite senior, add: { Leadership: 2, Admin: 2 } }
+  Reena-Kessler: { is: clerk rookie ordinary, career: Transstar Entry Booth Clerk }
+  Sarah-Chen: analyst veteran ordinary
+  Etienne-Valcourt: { is: submariner veteran ordinary, career: Captain of the TSS Profondeur }
+  Maelle-Fournier: { is: engineer veteran ordinary, field: Engineer (Power), add: { Electronics (Sensors): 1 } }
+  Remi-Beauchamp: signals veteran ordinary
+  Sabine-Caron: { is: marine veteran ordinary, weapons: { Sawed-off Shotgun (pair): "4D, 5, Bulky" }, notes: "The shotguns' short range is a table ruling, not a rulebook figure." }
+
+  # Science and education
+  Dr-Sophie-Delacroix: { is: scientist elite high, field: Science (Genetics), add: { Admin: 2, Leadership: 2 } }
+  Dr-Gabriel-Laurent: { is: scientist elite senior, field: Science (Xenology) }
+  Dr-Isabelle-Fournier: { is: scientist elite senior, add: { Medic: 2 } }
+  Professor-Lucien-Morel: { is: scientist elite ordinary, field: Science (Planetology), add: { Science (Biology): 2 } }
+  Dr-Luc-Moreau: { is: scientist regular ordinary, field: Science (Genetics), career: Researcher at the Hall des Futurs Choisis }
+  Dr-Amelie-Rousseau: { is: scientist elite ordinary, field: Science (Psychology) }
+  Director-Elise-Fournier: administrator veteran senior
+  Mentor-Jean-Mercier: teacher veteran ordinary
+  Professor-Emile-Laurent: { is: scientist veteran ordinary, field: Science (Philosophy), add: { Persuade: 2 } }
+
+  # Free Arden and Domirina: most of these pages list their own skills
+  Clary-Montfort: administrator veteran senior
+  Commandant-Remy-Luc: { is: enforcer veteran senior, weapons: { Laser Pistol: "3D, 20, TL9, Zero-G" } }
+  Dr-Annalis-Bellinger: { is: scientist regular ordinary, characteristics: { INT: 11 }, weapons: [gauss-pistol], gear: [Wrist device holding her locked research] }
+  Dr-Vassar: scientist elite senior
+  Professor-Moreau: scientist elite senior
+  Mariel-Fonter: doctor regular ordinary
+  Nicholas-Perrin: engineer regular ordinary
+  Sabine-Delaroy: { is: agent veteran ordinary, weapons: {}, add: { Telekinesis: 2 }, notes: "Telekinesis is added because facility records show her moving an anvil." }
+  Etienne-Roussel: clerk regular ordinary
+  Julien-Arnaud: analyst regular ordinary
+
+  # Independent and underworld
+  Marcel-Delphine:
+    is: fixer elite high
+    species: Uplifted Bottlenose Dolphin
+    career: Leader of the Jardin Syndicate
+    skills: { Admin: 5, Persuade: 5, Advocate: 4, Broker: 4, Deception: 4, Diplomat: 4, Leadership: 4, Profession (Demographic Analysis): 4, Streetwise: 4, Investigate: 3, Carouse: 2, Recon: 2 }
+    weapons: { Concealed body pistol drone: "2D, 5, TL8" }
+    armour: { Gravitic life-support throne: "8, TL14" }
+    gear: [Encrypted communications suite, Personal expert system and data library, Forged identities, The Archive (blackmail files)]
+    notes: Every number is from the tables on this page, which also give him Hits 24.
+  Colette-Moreau: { is: politician veteran senior, add: { Broker: 2 } }
+  Jacques-Martin: { is: executive veteran senior, add: { Streetwise: 2 } }
+  Lucien-Roche: fixer veteran ordinary
+  Lucin: { is: fixer regular low, career: Data Broker, weapons: [autopistol], armour: [cloth], gear: [Cybernetic third arm] }
+  Nico-Gay: { is: smuggler regular ordinary, career: Smuggler }
+  Sergey-Sun: { is: smuggler veteran ordinary, career: Smuggling Network Operator }
+  Anita-Singh: { is: broker veteran senior, career: Logistics Consortium Owner }
+  Edmund-Price: { is: engineer veteran ordinary, career: Salvage and Refit Operator, add: { Broker: 3 } }
+  Carlos: { is: spacer regular ordinary, career: Former Navy, add: { Gambler: 1, Deception: 0 } }
+  Keith-Morris: { is: executive regular senior, career: Corporate Executive }
+  Mark-Duncan: { is: clerk regular ordinary, career: Travel Clearance Contact, add: { Deception: 1 } }
+
+  # Civilians and media
+  Juliette-Mercier: { is: journalist veteran ordinary, add: { Admin: 2 } }
+  Nadia-Giroux: journalist veteran ordinary
+  Roman-Juma: { is: journalist regular ordinary, career: Journalist }
+  Pierre-Gauthier: activist rookie ordinary
+  Sister-Celeste-Moreau: organiser veteran ordinary
+
+  # Alizarin and Pilgham (Chapter 2 preparation)
+  Alistair-Wycliffe: executive veteran senior
+  Anjali-Deshmukh: analyst veteran ordinary
+  Dr-Sofia-Karalis: doctor veteran ordinary
+  Isabelle-Voltron: { is: administrator regular ordinary, career: School Administrator }
+  Kenji-Takahashi: { is: broker veteran ordinary, add: { Mechanic: 1 } }
+  Miriam-Rosenfeld: lawyer veteran ordinary
+  Rafael-Montenegro: broker regular ordinary

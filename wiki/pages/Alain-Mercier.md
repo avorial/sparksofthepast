@@ -183,3 +183,33 @@ Mercier bought a ticket to [[Providence]] for [[Camille Dufour]], an encrypted-i
 The party uses Mercier's personal code to enter [[Mercier Penthouse]], fights apparent [[Home Guard]] personnel who are already searching the residence, and recovers [[Mercier Evidence Cache]] from a hidden compartment behind the television.
 
 By session end, Mercier remains physically vulnerable at [[Undersea Base Elyon]]. The party plans to hide him aboard the [[TSS Profondeur]] under Emma's Transstar authority while Oduya/Volante is repaired.
+
+:::gm
+## Traveller Stats
+
+*Generated for an elite scientist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Alain Mercier
+species: Human (Solomani)
+career: Minister of Genetics
+characteristics:
+  STR: 4
+  DEX: 4
+  END: 5
+  INT: 12
+  EDU: 10
+  SOC: 14
+skills:
+  Science (Genetics): 4
+  Electronics (Computers): 3
+  Admin: 2
+  Investigate: 2
+  Persuade: 2
+  Advocate: 1
+  Medic: 1
+  Science (Chemistry): 1
+```
+
+<!-- npc-stats d2a8b2795d -->
+:::

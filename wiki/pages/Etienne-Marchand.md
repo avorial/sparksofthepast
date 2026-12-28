@@ -37,3 +37,34 @@ allegiance: "Customs Bureau"
 
 - [[Port Sainte-Jeanne Downport]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran customs officer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Étienne Marchand
+species: Human (Solomani)
+career: Customs Commissioner
+characteristics:
+  STR: 4
+  DEX: 5
+  END: 4
+  INT: 10
+  EDU: 10
+  SOC: 9
+skills:
+  Investigate: 3
+  Admin: 2
+  Electronics (Sensors): 2
+  Advocate: 1
+  Broker: 1
+  Recon: 1
+  Gun Combat: 0
+  Streetwise: 0
+weapons:
+  Stunner: 2D, 5, TL8, Stun
+```
+
+<!-- npc-stats 47d8197341 -->
+:::

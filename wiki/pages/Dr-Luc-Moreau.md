@@ -41,3 +41,30 @@ Zoy and Cass recovered the tube before it escaped through the plumbing. Emma dis
 - Is Moreau still alive, missing, or under Social Solidarity watch?
 - Does he know the uncorrupted conclusion of the genetic-marker file?
 
+:::gm
+## Traveller Stats
+
+*Generated for a regular scientist. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Dr. Luc Moreau
+species: Human (Solomani)
+career: Researcher at the Hall des Futurs Choisis
+characteristics:
+  STR: 7
+  DEX: 9
+  END: 9
+  INT: 10
+  EDU: 12
+  SOC: 8
+skills:
+  Science (Genetics): 2
+  Electronics (Computers): 1
+  Investigate: 1
+  Medic: 1
+  Admin: 0
+  Advocate: 0
+```
+
+<!-- npc-stats 6c4057f205 -->
+:::

@@ -37,3 +37,34 @@ Commander Lucien Marchand directs Orbital Transfer Operations at the [[Fort Robe
 
 - [[Fort Robespierre Naval Annex]]
 
+:::gm
+## Traveller Stats
+
+*Generated for a veteran staff officer. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: Commander Lucien Marchand
+species: Human (Solomani)
+career: Director, Orbital Transfer Operations
+characteristics:
+  STR: 4
+  DEX: 6
+  END: 4
+  INT: 9
+  EDU: 12
+  SOC: 10
+skills:
+  Admin: 3
+  Leadership: 2
+  Tactics (Military): 2
+  Advocate: 1
+  Diplomat: 1
+  Gun Combat (Slug): 1
+  Electronics: 0
+  Recon: 0
+weapons:
+  Autopistol: 3D-3, 10, TL6
+```
+
+<!-- npc-stats 357dd5acb5 -->
+:::

@@ -44,3 +44,37 @@ The party debriefs the confrontation and decides the operative is too dangerous 
 - Does this operative answer to [[Inspector Marc Valois]], a hostile SolSec faction, or another chain of command?
 - What did the scan reveal?
 - Did the communications sabotage prevent him from sending the result?
+
+:::gm
+## Traveller Stats
+
+*Generated for a veteran agent. Change anything you like: the generator never touches a block that has been edited.*
+
+```traveller-sheet
+name: SolSec Operative at Elyon
+species: Human (Solomani)
+career: SolSec Operative
+characteristics:
+  STR: 5
+  DEX: 9
+  END: 6
+  INT: 10
+  EDU: 9
+  SOC: 7
+skills:
+  Investigate: 3
+  Deception: 2
+  Gun Combat (Slug): 2
+  Electronics (Comms): 1
+  Stealth: 1
+  Streetwise: 1
+  Melee: 0
+  Persuade: 0
+weapons:
+  Autopistol: 3D-3, 10, TL6
+gear:
+  - Medical scanner
+```
+
+<!-- npc-stats d3fc763744 -->
+:::
