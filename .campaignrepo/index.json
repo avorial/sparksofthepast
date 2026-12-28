@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:12:56.625Z",
+  "generatedAt": "2026-12-28T15:21:03.760Z",
   "pages": [
     {
       "id": "character-0-31-Saichi-Maru-Annette",
@@ -547,7 +547,8 @@
       "summary": "Pilgrim-system world associated with industrial facilities and a distant Transstar ship graveyard.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Pilgrim"
     },
     {
       "id": "npc-Camille-Dufour",
@@ -612,6 +613,14 @@
         "lore"
       ],
       "links": [
+        "location-Jardin-System",
+        "location-Pilgrim",
+        "location-Alizarin",
+        "location-Krypton",
+        "location-Luzon",
+        "location-Miasma",
+        "location-Twylo",
+        "location-Unplaced-Locations",
         "npc-Transstar-Personnel",
         "npc-Solomani-Military-Personnel",
         "npc-SolSec-Personnel",
@@ -797,6 +806,14 @@
         "unresolved:table-rules"
       ],
       "playerLinks": [
+        "location-Jardin-System",
+        "location-Pilgrim",
+        "location-Alizarin",
+        "location-Krypton",
+        "location-Luzon",
+        "location-Miasma",
+        "location-Twylo",
+        "location-Unplaced-Locations",
         "npc-Transstar-Personnel",
         "npc-Solomani-Military-Personnel",
         "npc-SolSec-Personnel",
@@ -1729,7 +1746,8 @@
       "summary": "Deep chasm beyond Profondeur's operating depth containing concealed caves, armed patrols, and a civilian clone settlement.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Jardin-Undersea"
     },
     {
       "id": "location-Customs-Immigration-Checkpoint-Harmony",
@@ -1756,7 +1774,7 @@
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": [],
-      "parent": "Jardin"
+      "parent": "Port-Sainte-Jeanne-Downport"
     },
     {
       "id": "character-Dan-Araujo-Josh",
@@ -2112,7 +2130,8 @@
       "summary": "Biological-research destination on a moon of Free Arden selected as the party's next lead after North Meridian.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Free-Arden"
     },
     {
       "id": "npc-Dr-Amelie-Rousseau",
@@ -2830,7 +2849,8 @@
       "summary": "Pilgrim's chosen port world, where the crew finds salvage work, repair access, and medical treatment for Emile.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Pilgrim"
     },
     {
       "id": "location-Fort-Robespierre-Naval-Annex",
@@ -2925,7 +2945,8 @@
       "summary": "Jardin-system gas giant whose moon hosts the biological-research lead selected after the North Meridian vault mission.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Jardin-System"
     },
     {
       "id": "location-Free-Arden-Research-Facility",
@@ -2977,7 +2998,8 @@
       "summary": "Subsurface experimental cloning and psychic-research installation infiltrated during Game 9.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Domirina"
     },
     {
       "id": "npc-Free-Arden-Research-Personnel",
@@ -3225,6 +3247,7 @@
         "[[TSS Profondeur]]",
         "[[Mercier Lookalike Survivor]]"
       ],
+      "parent": "Jardin-Undersea",
       "cover": "wiki/media/Hadal-Undersea-Map.png"
     },
     {
@@ -3305,7 +3328,8 @@
       "summary": "A concealed Crushed Trench settlement of discarded and rescued clones, discovered during Game 7.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Crushed-Trench"
     },
     {
       "id": "organization-Home-Guard",
@@ -3682,7 +3706,8 @@
       "approvalStatus": "approved",
       "keyLinks": [
         "https://travellermap.com/?p=0.433%21-113%217&options=58175&ew=milieu&qz=1&as=milieu&mains=1"
-      ]
+      ],
+      "parent": "Jardin-System"
     },
     {
       "id": "npc-Jardin-Government-and-Customs",
@@ -3843,6 +3868,99 @@
       "keyLinks": [
         "[[Marcel Delphine]]"
       ]
+    },
+    {
+      "id": "location-Jardin-System",
+      "title": "Jardin System",
+      "path": "wiki/pages/Jardin-System.md",
+      "type": "location",
+      "tags": [
+        "location",
+        "system",
+        "directory"
+      ],
+      "links": [
+        "location-Jardin",
+        "location-Jardin",
+        "location-Mercier-Penthouse",
+        "location-Jardin-Undersea",
+        "location-Providence",
+        "npc-Director-Adrian-Beaumont",
+        "location-North-Meridian",
+        "location-North-Meridian-Intelligence-Vault",
+        "location-Free-Arden",
+        "location-Domirina",
+        "location-Free-Arden-Research-Facility",
+        "location-Pilgrim",
+        "location-Alizarin",
+        "location-Krypton",
+        "location-Luzon",
+        "location-Miasma",
+        "location-Twylo"
+      ],
+      "playerLinks": [
+        "location-Jardin",
+        "location-Jardin",
+        "location-Mercier-Penthouse",
+        "location-Jardin-Undersea",
+        "location-Providence",
+        "npc-Director-Adrian-Beaumont",
+        "location-North-Meridian",
+        "location-North-Meridian-Intelligence-Vault",
+        "location-Free-Arden",
+        "location-Domirina",
+        "location-Free-Arden-Research-Facility",
+        "location-Pilgrim",
+        "location-Alizarin",
+        "location-Krypton",
+        "location-Luzon",
+        "location-Miasma",
+        "location-Twylo"
+      ],
+      "aliases": [
+        "Jardinian System"
+      ],
+      "summary": "System directory for Jardin, Providence, North Meridian, Free Arden, and their known local sites.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
+      "id": "location-Jardin-Undersea",
+      "title": "Jardin Undersea",
+      "path": "wiki/pages/Jardin-Undersea.md",
+      "type": "location",
+      "tags": [
+        "location",
+        "undersea",
+        "directory"
+      ],
+      "links": [
+        "location-Jardin",
+        "vehicle-TSS-Profondeur",
+        "vehicle-Deep-Trench-Minisub",
+        "location-Hadal-Research-Site",
+        "location-Undersea-Base-Elyon",
+        "location-Relay-Station-932",
+        "location-Crushed-Trench",
+        "location-Hidden-Clone-Community"
+      ],
+      "playerLinks": [
+        "location-Jardin",
+        "vehicle-TSS-Profondeur",
+        "vehicle-Deep-Trench-Minisub",
+        "location-Hadal-Research-Site",
+        "location-Undersea-Base-Elyon",
+        "location-Relay-Station-932",
+        "location-Crushed-Trench",
+        "location-Hidden-Clone-Community"
+      ],
+      "aliases": [],
+      "summary": "Undersea sites on Jardin explored during the Profondeur salvage and rescue missions.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": [],
+      "parent": "Jardin"
     },
     {
       "id": "clue-Jardinian-Naval-SOS",
@@ -4112,7 +4230,7 @@
         "[[Lucin]]",
         "[[Quartier-Sainte-Liberte]]"
       ],
-      "parent": "Quartier-Sainte-Liberte"
+      "parent": "Quartier-Sainte-Libert"
     },
     {
       "id": "location-Le-Palais-de-Continuit",
@@ -4954,7 +5072,8 @@
         "[[Alain Mercier]]",
         "[[Mercier Evidence Cache]]",
         "[[Home Guard]]"
-      ]
+      ],
+      "parent": "Jardin"
     },
     {
       "id": "item-Merciers-Locked-Pad",
@@ -5269,7 +5388,8 @@
       "summary": "Volcanically active Jardin-system world with an unbreathable atmosphere and a guarded military intelligence vault.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Jardin-System"
     },
     {
       "id": "location-North-Meridian-Intelligence-Vault",
@@ -5303,7 +5423,8 @@
       "summary": "Guarded archive where the crew copies personnel-continuity records and additional sensitive dossiers under inspection cover.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "North-Meridian"
     },
     {
       "id": "vehicle-Oduya",
@@ -5409,7 +5530,8 @@
       "summary": "Off-chart healing-centre lead encountered through a radio signal during the Umbrella Bird salvage.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Unplaced-Locations"
     },
     {
       "id": "npc-Philippe-Laurent",
@@ -5769,7 +5891,8 @@
         "[[Camille Dufour]]",
         "[[Social Solidarity]]",
         "[[Psychic Clone Conspiracy]]"
-      ]
+      ],
+      "parent": "Jardin-System"
     },
     {
       "id": "lore-Psychic-Clone-Conspiracy",
@@ -5964,6 +6087,7 @@
         "[[TSS Profondeur]]",
         "[[Undersea Base Elyon]]"
       ],
+      "parent": "Jardin-Undersea",
       "cover": "wiki/media/Hadal-Undersea-Map.png"
     },
     {
@@ -8839,7 +8963,8 @@
       "summary": "Seven destroyed cargo ships near Atlas, visited for a hazardous partial salvage and a low-berth rescue.",
       "visibility": "players",
       "approvalStatus": "approved",
-      "keyLinks": []
+      "keyLinks": [],
+      "parent": "Atlas"
     },
     {
       "id": "location-Twylo",
@@ -8970,6 +9095,7 @@
         "[[Clone Rebirth Program]]",
         "[[SolSec Operative at Elyon]]"
       ],
+      "parent": "Jardin-Undersea",
       "cover": "wiki/media/Hadal-Undersea-Map.png"
     },
     {
@@ -9045,6 +9171,30 @@
         "[[Sabine Caron]]",
         "[[Aquatic Salvage Project]]"
       ]
+    },
+    {
+      "id": "location-Unplaced-Locations",
+      "title": "Unplaced Locations",
+      "path": "wiki/pages/Unplaced-Locations.md",
+      "type": "location",
+      "tags": [
+        "location",
+        "directory",
+        "unresolved"
+      ],
+      "links": [
+        "location-Phantom-Healing-Centre",
+        "location-Pilgrim"
+      ],
+      "playerLinks": [
+        "location-Phantom-Healing-Centre",
+        "location-Pilgrim"
+      ],
+      "aliases": [],
+      "summary": "Location leads whose planet or system has not been established.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
     },
     {
       "id": "character-Varian-Svazz-Allen",

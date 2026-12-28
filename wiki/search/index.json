@@ -460,7 +460,9 @@
       "Twylo"
     ],
     "backlinks": [
+      "Campaign",
       "Emile-Voltron",
+      "Jardin-System",
       "Krypton",
       "Luzon",
       "Session-11-Salvage-in-the-Maelstrom",
@@ -833,6 +835,7 @@
       "Transstar-Ship-Graveyard"
     ],
     "keyLinks": [],
+    "parent": "Pilgrim",
     "excerpt": "# Atlas Discussed in [[Session 11 - Salvage in the Maelstrom]] as a world in [[Pilgrim]] surrounded by manufacturing and maintenance facilities. The crew instead heads toward [[Film]], then takes [[Edmund Price]]'s detour to the [[Transstar Ship Graveyard]] at a deep rotational distance from Atlas. "
   },
   {
@@ -937,6 +940,14 @@
     "text": "",
     "playerText": "",
     "links": [
+      "Jardin System",
+      "Pilgrim",
+      "Alizarin",
+      "Krypton",
+      "Luzon",
+      "Miasma",
+      "Twylo",
+      "Unplaced Locations",
       "Transstar Personnel",
       "Solomani Military",
       "SolSec Personnel",
@@ -1122,6 +1133,14 @@
       "Table Rules"
     ],
     "playerLinks": [
+      "Jardin System",
+      "Pilgrim",
+      "Alizarin",
+      "Krypton",
+      "Luzon",
+      "Miasma",
+      "Twylo",
+      "Unplaced Locations",
       "Transstar Personnel",
       "Solomani Military",
       "SolSec Personnel",
@@ -1324,7 +1343,7 @@
       "[[Remi Beauchamp]]",
       "[[Sabine Caron]]"
     ],
-    "excerpt": "# Sparks From the Past ## NPC Directory - [[Transstar Personnel]] - [[Solomani Military]] - [[SolSec Personnel]] - [[Social Solidarity Personnel]] - [[Jardin Government and Customs]] - [[Science and Education]] - [[Free Arden Research Personnel]] - [[Independent and Underworld Contacts]] - [[Civilia"
+    "excerpt": "# Sparks From the Past ## Location Directory - [[Jardin System]] - Jardin, Providence, North Meridian, Free Arden, and their local sites. - [[Pilgrim]] - Film, Atlas, and the Transstar wreck field. - Other destinations: [[Alizarin]], [[Krypton]], [[Luzon]], [[Miasma]], and [[Twylo]]. - [[Unplaced Lo"
   },
   {
     "id": "3:Captain-Victor-Mendes",
@@ -2328,11 +2347,13 @@
       "Campaign",
       "Etienne-Valcourt",
       "Hidden-Clone-Community",
+      "Jardin-Undersea",
       "Session-7-Echoes-Beneath-the-Sea",
       "Session-7-Echoes-Beneath-the-Sea",
       "Transstar"
     ],
     "keyLinks": [],
+    "parent": "Jardin-Undersea",
     "excerpt": "# Crushed Trench The aquatic map identifies this as a deep tectonic rift with extreme pressure. In [[Session 7 - Echoes Beneath the Sea]], [[TSS Profondeur]] deploys a [[Deep-Trench Minisub]] because the parent vessel cannot safely reach suspected bases at the bottom. ## Explored Approaches The part"
   },
   {
@@ -2374,7 +2395,7 @@
       "Inspector-Gabriel-Rousseau"
     ],
     "keyLinks": [],
-    "parent": "Jardin",
+    "parent": "Port-Sainte-Jeanne-Downport",
     "excerpt": "# Customs & Immigration Checkpoint Harmony *Poste d'Harmonie Frontalière* *\"Every Arrival Matters.\"* **Location:** Port Sainte-Jeanne Downport **Type:** Customs and Immigration Processing Complex **Administrative Authority:** Directorate of Citizen Integrity **Operational Control:** Ministry of Soci"
   },
   {
@@ -2520,6 +2541,7 @@
       "Crushed-Trench",
       "Dan-Araujo-Josh",
       "Etienne-Valcourt",
+      "Jardin-Undersea",
       "Session-7-Echoes-Beneath-the-Sea",
       "Varian-Svazz-Allen"
     ],
@@ -2580,6 +2602,7 @@
       "Camille-Dufour",
       "Campaign",
       "Emma-Colbert-Laura",
+      "Jardin-System",
       "Lieutenant-Baxter",
       "North-Meridian",
       "North-Meridian-Intelligence-Vault",
@@ -2855,6 +2878,7 @@
       "Campaign",
       "Free-Arden",
       "Free-Arden-Research-Facility",
+      "Jardin-System",
       "Oduya",
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-8-The-Price-of-Clearing-Your-Name",
@@ -2862,6 +2886,7 @@
       "Session-9-The-Doctors-Bargain"
     ],
     "keyLinks": [],
+    "parent": "Free-Arden",
     "excerpt": "# Domirina ## Session 9 - The Doctor's Bargain [[Session 9 - The Doctor's Bargain]] The crew reaches the second research moon of Free Arden and infiltrates the [[Free Arden Research Facility]]. The spoken/spelled name varies between Dorina, Dorria, Dorriria, and similar forms. These remain provision"
   },
   {
@@ -3877,6 +3902,7 @@
       "Pilgrim"
     ],
     "keyLinks": [],
+    "parent": "Pilgrim",
     "excerpt": "# Film [[Session 11 - Salvage in the Maelstrom]] identifies Film as the port destination within [[Pilgrim]], not a second interstellar jump. The approach from the arrival area is estimated at eight to ten hours before the [[Edmund Price]] detour. The party favors its Class B port and services over o"
   },
   {
@@ -4019,6 +4045,7 @@
       "Domirina",
       "Free-Arden-Research-Facility",
       "HMS-Hank-Aaron",
+      "Jardin-System",
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-8-The-Price-of-Clearing-Your-Name",
       "Session-9-The-Doctors-Bargain",
@@ -4026,6 +4053,7 @@
       "Snowball"
     ],
     "keyLinks": [],
+    "parent": "Jardin-System",
     "excerpt": "# Free Arden ## Session 9 - The Doctor's Bargain [[Session 9 - The Doctor's Bargain]] A distressed merchant, [[Snowball]], hides inside the gas giant for twenty-two hours. The crew relays its call under a SolSec disguise; [[HMS Hank Aaron]] destroys the pirate pursuer. The party then covertly lands "
   },
   {
@@ -4091,6 +4119,7 @@
       "Dr-Vassar",
       "Etienne-Roussel",
       "Free-Arden-Research-Personnel",
+      "Jardin-System",
       "Julien-Arnaud",
       "Mariel-Fonter",
       "Nicholas-Perrin",
@@ -4099,6 +4128,7 @@
       "Session-9-The-Doctors-Bargain"
     ],
     "keyLinks": [],
+    "parent": "Domirina",
     "excerpt": "# Institut de Continuité Biologique The crew infiltrates this installation on [[Domirina]], the second research moon of [[Free Arden]], in [[Session 9 - The Doctor's Bargain]]. The original NPC reference names it Institut de Continuité Biologique. Free Arden Research Facility remains an alias and th"
   },
   {
@@ -4435,6 +4465,7 @@
       "Dolphin-Extremists",
       "Etienne-Valcourt",
       "Jardin-Navy",
+      "Jardin-Undersea",
       "Jardinian-Naval-SOS",
       "Mercier-Lookalike-Survivor",
       "Prime-Minister-Bombing",
@@ -4458,6 +4489,7 @@
       "[[TSS Profondeur]]",
       "[[Mercier Lookalike Survivor]]"
     ],
+    "parent": "Jardin-Undersea",
     "cover": "wiki/media/Hadal-Undersea-Map.png",
     "excerpt": "# Hadal Research Site ![Hadal undersea operations map](/wiki/media/Hadal-Undersea-Map.png) ## Overview Hadal Research Site is a damaged Transstar undersea research facility assigned as the party's first salvage target aboard the [[TSS Profondeur]]. It was abandoned after an attack by [[Undersea Extr"
   },
@@ -4580,6 +4612,7 @@
       "Emma-Colbert-Laura",
       "Etienne-Valcourt",
       "Francis-Adams",
+      "Jardin-Undersea",
       "Judith-Dumont-Carla",
       "Session-7-Echoes-Beneath-the-Sea",
       "Session-8-The-Price-of-Clearing-Your-Name",
@@ -4589,6 +4622,7 @@
       "Zoy-Damon"
     ],
     "keyLinks": [],
+    "parent": "Crushed-Trench",
     "excerpt": "# Hidden Clone Community ## Session 8 - The Price of Clearing Your Name [[Session 8 - The Price of Clearing Your Name]] Emma's administrative check finds another living version for about ten percent of copied identities. No return or evacuation occurs. The opening recap estimates 300-500 residents a"
   },
   {
@@ -5114,6 +5148,9 @@
       "Free-Arden",
       "Jardin-Government-and-Customs",
       "Jardin-Onward-Mail-Contract",
+      "Jardin-System",
+      "Jardin-System",
+      "Jardin-Undersea",
       "Luzon",
       "Miasma",
       "North-Meridian",
@@ -5129,6 +5166,7 @@
     "keyLinks": [
       "https://travellermap.com/?p=0.433%21-113%217&options=58175&ew=milieu&qz=1&as=milieu&mains=1"
     ],
+    "parent": "Jardin-System",
     "excerpt": "# Jardin ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] Thirty days after [[Session 10 - Cleared for Shadow Work]], the crew takes possession of the [[Moriarty's Maelstrom]] at a naval yard away from the capital, loads the [[Jardin-Onward Mail Contract]], and depa"
   },
   {
@@ -5360,6 +5398,115 @@
       "[[Marcel Delphine]]"
     ],
     "excerpt": "# Syndicat Jardin *Jardin Syndicate* **Type:** Interstellar Criminal Organization **Area of Operations:** Jardin Subsector and neighboring regions on both sides of the Solomani-Imperial border **Primary Activities:** * Human trafficking * Refugee exploitation * Identity fraud * Smuggling * Money lau"
+  },
+  {
+    "id": "3:Jardin-System",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Jardin-System",
+    "title": "Jardin System",
+    "category": "location",
+    "summary": "System directory for Jardin, Providence, North Meridian, Free Arden, and their known local sites.",
+    "tags": [
+      "location",
+      "system",
+      "directory"
+    ],
+    "aliases": [
+      "Jardinian System"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Jardin",
+      "Jardin",
+      "Mercier Penthouse",
+      "Jardin Undersea",
+      "Providence",
+      "Director Adrian Beaumont",
+      "North Meridian",
+      "North Meridian Intelligence Vault",
+      "Free Arden",
+      "Domirina",
+      "Free Arden Research Facility",
+      "Pilgrim",
+      "Alizarin",
+      "Krypton",
+      "Luzon",
+      "Miasma",
+      "Twylo"
+    ],
+    "playerLinks": [
+      "Jardin",
+      "Jardin",
+      "Mercier Penthouse",
+      "Jardin Undersea",
+      "Providence",
+      "Director Adrian Beaumont",
+      "North Meridian",
+      "North Meridian Intelligence Vault",
+      "Free Arden",
+      "Domirina",
+      "Free Arden Research Facility",
+      "Pilgrim",
+      "Alizarin",
+      "Krypton",
+      "Luzon",
+      "Miasma",
+      "Twylo"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Jardin System The system containing [[Jardin]], the campaign's starting world, and the nearby worlds explored during Chapter 1. This directory distinguishes the system from Jardin itself; it does not add new worlds or replace the GM's full system preparation on the Jardin page. ## Worlds and Local"
+  },
+  {
+    "id": "3:Jardin-Undersea",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Jardin-Undersea",
+    "title": "Jardin Undersea",
+    "category": "location",
+    "summary": "Undersea sites on Jardin explored during the Profondeur salvage and rescue missions.",
+    "tags": [
+      "location",
+      "undersea",
+      "directory"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Jardin",
+      "TSS Profondeur",
+      "Deep-Trench Minisub",
+      "Hadal Research Site",
+      "Undersea Base Elyon",
+      "Relay Station 932",
+      "Crushed Trench",
+      "Hidden Clone Community"
+    ],
+    "playerLinks": [
+      "Jardin",
+      "TSS Profondeur",
+      "Deep-Trench Minisub",
+      "Hadal Research Site",
+      "Undersea Base Elyon",
+      "Relay Station 932",
+      "Crushed Trench",
+      "Hidden Clone Community"
+    ],
+    "backlinks": [
+      "Jardin-System"
+    ],
+    "keyLinks": [],
+    "parent": "Jardin",
+    "excerpt": "# Jardin Undersea The undersea locations explored from [[Jardin]] aboard [[TSS Profondeur]] and the [[Deep-Trench Minisub]]. This is a geographic directory, not a separate planet or a new facility. ## Sites - [[Hadal Research Site]] - damaged research complex and the party's first undersea rescue/sa"
   },
   {
     "id": "3:Jardinian-Naval-SOS",
@@ -5668,6 +5815,7 @@
       "Alizarin",
       "Campaign",
       "Campaign",
+      "Campaign",
       "Clone-Rebirth-Program",
       "Director-Adrian-Beaumont",
       "Emile-Voltron",
@@ -5675,6 +5823,7 @@
       "Francis-Adams",
       "GL15",
       "Jardin-Onward-Mail-Contract",
+      "Jardin-System",
       "Luzon",
       "Pilgrim",
       "Presidential-Investigation-Mandate",
@@ -5744,7 +5893,7 @@
       "[[Lucin]]",
       "[[Quartier-Sainte-Liberte]]"
     ],
-    "parent": "Quartier-Sainte-Liberte",
+    "parent": "Quartier-Sainte-Libert",
     "excerpt": "# La Porte Fiel ## Overview La Porte Fiel is a club or drug den in [[Quartier-Sainte-Liberte]]. The party found [[Lucin]] there during [[Session 3 - Transstar Day]] after spotting another trike like the one Lucin had given them. ## Description The entrance is watched by a heavily cybered bouncer. In"
   },
   {
@@ -6216,7 +6365,9 @@
       "Jardin-Onward Mail Contract"
     ],
     "backlinks": [
+      "Campaign",
       "Jardin-Onward-Mail-Contract",
+      "Jardin-System",
       "Pilgrim",
       "Session-11-Salvage-in-the-Maelstrom"
     ],
@@ -6973,6 +7124,7 @@
       "Cass-Pien-Kolb",
       "Dan-Araujo-Josh",
       "Home-Guard",
+      "Jardin-System",
       "Mercier-Evidence-Cache",
       "Mercier-Evidence-Cache",
       "Roman-Juma",
@@ -6987,6 +7139,7 @@
       "[[Mercier Evidence Cache]]",
       "[[Home Guard]]"
     ],
+    "parent": "Jardin",
     "excerpt": "# Mercier Penthouse ## Overview Mercier Penthouse is [[Alain Mercier]]'s high-rise residence, accessed by personal code in [[Session 6 - Ghosts in the Bloodline]]. It is the location where Mercier hid the physical proof behind his genetic-alteration accusations. ## Layout Notes - The residence is a "
   },
   {
@@ -7145,6 +7298,8 @@
       "Keith Morris"
     ],
     "backlinks": [
+      "Campaign",
+      "Jardin-System",
       "Judith-Dumont-Carla",
       "Keith-Morris",
       "Sunken-Ship-Boat",
@@ -7423,6 +7578,7 @@
     ],
     "backlinks": [
       "Domirina",
+      "Jardin-System",
       "Lieutenant-Colonel-Pablo-Garcia",
       "North-Meridian-Intelligence-Vault",
       "Providence",
@@ -7430,6 +7586,7 @@
       "Session-8-The-Price-of-Clearing-Your-Name"
     ],
     "keyLinks": [],
+    "parent": "Jardin-System",
     "excerpt": "# North Meridian ## Played Events In [[Session 8 - The Price of Clearing Your Name]], the party reaches North Meridian after leaving [[Providence]]. Victor's course reduces the stated flight time from about seven hours to two. Around two-thirds of the world is intensely tectonically active; a more s"
   },
   {
@@ -7471,6 +7628,7 @@
     "backlinks": [
       "Campaign",
       "Director-Adrian-Beaumont",
+      "Jardin-System",
       "North-Meridian",
       "Session-10-Cleared-for-Shadow-Work",
       "Session-8-The-Price-of-Clearing-Your-Name",
@@ -7480,6 +7638,7 @@
       "Zoy-Damon"
     ],
     "keyLinks": [],
+    "parent": "North-Meridian",
     "excerpt": "# North Meridian Intelligence Vault ## Session 10 - Cleared for Shadow Work [[Session 10 - Cleared for Shadow Work]] Relevant personnel evidence is delivered to the president in Game 10. The additional presidential, vice-presidential, and dolphin/criminal-network files remain aboard the ship in larg"
   },
   {
@@ -7600,9 +7759,11 @@
       "Session-11-Salvage-in-the-Maelstrom",
       "Session-11-Salvage-in-the-Maelstrom",
       "Session-11-Salvage-in-the-Maelstrom",
-      "Umbrella-Bird"
+      "Umbrella-Bird",
+      "Unplaced-Locations"
     ],
     "keyLinks": [],
+    "parent": "Unplaced-Locations",
     "excerpt": "# Phantom Healing Centre During [[Session 11 - Salvage in the Maelstrom]], salvage aboard [[Umbrella Bird]] reveals a radio signal associated with a \"phantom healing centre\" off the jump charts. This is a lead only: the crew does not visit it, authenticate its claims, establish its coordinates, or o"
   },
   {
@@ -7735,18 +7896,21 @@
       "Alizarin",
       "Atlas",
       "Campaign",
+      "Campaign",
       "Dan-Araujo-Josh",
       "Edmund-Price",
       "Film",
       "Jardin",
       "Jardin-Onward-Mail-Contract",
+      "Jardin-System",
       "Krypton",
       "Luzon",
       "Presidential-Investigation-Mandate",
       "Shadow-Trader",
       "Timeline",
       "Transstar",
-      "Transstar-Ship-Graveyard"
+      "Transstar-Ship-Graveyard",
+      "Unplaced-Locations"
     ],
     "keyLinks": [],
     "excerpt": "# Pilgrim In [[Session 11 - Salvage in the Maelstrom]], the crew makes a successful Jump-2 passage from [[Jardin]] and spends its first week aboard the [[Moriarty's Maelstrom]]. Pilgrim is selected as the initial staging system toward [[Krypton]], with a better port than the discussed [[Luzon]] alte"
@@ -8097,6 +8261,7 @@
       "Ciernan-Seanislav-Peter",
       "Director-Adrian-Beaumont",
       "Emma-Colbert-Laura",
+      "Jardin-System",
       "Lieutenant-Baxter",
       "Mark-Duncan",
       "Merciers-Locked-Pad",
@@ -8120,6 +8285,7 @@
       "[[Social Solidarity]]",
       "[[Psychic Clone Conspiracy]]"
     ],
+    "parent": "Jardin-System",
     "excerpt": "# Providence ## Session 8 - The Price of Clearing Your Name [[Session 8 - The Price of Clearing Your Name]] The party visits this garden world of retreats, scientific institutions, and SolSec training facilities. A routine gunship escort and tight manual landing precede an armed interception by [[Li"
   },
   {
@@ -8383,12 +8549,14 @@
     "backlinks": [
       "Campaign",
       "Crushed-Trench",
+      "Jardin-Undersea",
       "Session-4-Into-the-Hadal-Deep"
     ],
     "keyLinks": [
       "[[TSS Profondeur]]",
       "[[Undersea Base Elyon]]"
     ],
+    "parent": "Jardin-Undersea",
     "cover": "wiki/media/Hadal-Undersea-Map.png",
     "excerpt": "# Relay Station 932 ![Hadal undersea operations map](/wiki/media/Hadal-Undersea-Map.png) ## Overview Relay Station 932 is the undersea communications relay described during the [[TSS Profondeur]] briefing. It serves as a major communications hub, passing traffic between undersea ships, bases, and or"
   },
@@ -11447,6 +11615,7 @@
       "Etienne-Valcourt",
       "Etienne-Valcourt",
       "Hadal-Research-Site",
+      "Jardin-Undersea",
       "Jardinian-Naval-SOS",
       "Maelle-Fournier",
       "Oduya",
@@ -12236,6 +12405,7 @@
       "Umbrella-Bird"
     ],
     "keyLinks": [],
+    "parent": "Atlas",
     "excerpt": "# Transstar Ship Graveyard ## Session 11 - Salvage in the Maelstrom [[Session 11 - Salvage in the Maelstrom]] [[Edmund Price]] supplies coordinates to a distant wreck cluster near [[Atlas]] in [[Pilgrim]]. The GM describes seven [[Transstar]] ships destroyed when an antimatter missile detonated duri"
   },
   {
@@ -12269,7 +12439,9 @@
     ],
     "backlinks": [
       "Alizarin",
+      "Campaign",
       "Emile-Voltron",
+      "Jardin-System",
       "Session-11-Salvage-in-the-Maelstrom",
       "Session-11-Salvage-in-the-Maelstrom",
       "Session-11-Salvage-in-the-Maelstrom"
@@ -12406,6 +12578,7 @@
       "Etienne-Valcourt",
       "Etienne-Valcourt",
       "Jardin-Navy",
+      "Jardin-Undersea",
       "Mercier-Lookalike-Survivor",
       "Remi-Beauchamp",
       "Sabine-Caron",
@@ -12434,6 +12607,7 @@
       "[[Clone Rebirth Program]]",
       "[[SolSec Operative at Elyon]]"
     ],
+    "parent": "Jardin-Undersea",
     "cover": "wiki/media/Hadal-Undersea-Map.png",
     "excerpt": "# Undersea Base Elyon ![Hadal undersea operations map](/wiki/media/Hadal-Undersea-Map.png) ## Overview Undersea Base Elyon is a Transstar-owned underwater base near [[Hadal Research Site]]. It functions like a compact undersea industrial platform, with real meals, a bar, a full-size ship airlock, an"
   },
@@ -12537,6 +12711,38 @@
       "[[Aquatic Salvage Project]]"
     ],
     "excerpt": "# Undersea Suits ## Overview Undersea suits are pressure-rated suits used by Transstar crews during deep salvage and underwater combat. They use familiar vac-suit procedures and skill, but they are not ordinary space suits: they are built to survive high external pressure rather than vacuum. ## Sess"
+  },
+  {
+    "id": "3:Unplaced-Locations",
+    "campaignId": 3,
+    "campaignName": "Sparks of the Past",
+    "slug": "Unplaced-Locations",
+    "title": "Unplaced Locations",
+    "category": "location",
+    "summary": "Location leads whose planet or system has not been established.",
+    "tags": [
+      "location",
+      "directory",
+      "unresolved"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Phantom Healing Centre",
+      "Pilgrim"
+    ],
+    "playerLinks": [
+      "Phantom Healing Centre",
+      "Pilgrim"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Unplaced Locations ## Leads - [[Phantom Healing Centre]] - off-chart facility mentioned by a signal found during the Umbrella Bird salvage. Its planet and system are unknown; finding the signal in [[Pilgrim]] does not establish that the facility is there."
   },
   {
     "id": "3:Varian-Svazz-Allen",
