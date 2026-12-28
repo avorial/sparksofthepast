@@ -48,6 +48,12 @@ Deliver the mail and collect Cr250,000 upon confirmed receipt. Gross combined ea
 
 ## Act IV: Transstar investigation
 
+### Who is who
+
+- [[Emile Voltron]]: the rescued auditor and current passenger. He discovered the suspected fuel fraud during his employment with Transstar.
+- [[Alistair Wycliffe]]: Emile's former supervisor, now a retired Transstar finance director on Alizarin. He is a separate person who participated in the historical billing fraud. Henri Beaumont was an abandoned draft name for Wycliffe, not an alias or additional NPC.
+- [[Anjali Deshmukh]]: Emile's former assistant and independent financial consultant on Alizarin, who retained a copy of the audit.
+
 Proposed GM truth: ordinary financial fraud used historical vessel registrations to generate government fuel subsidies. Some later allocations supported actual unregistered operations. The accident itself was genuine; interference with its investigation was motivated by fear of exposure. The ultimate owner and purpose of the undocumented ships remain open.
 
 | NPC | Function |
