@@ -63,7 +63,7 @@ The group accepts the offer. Around a month of preparation on Jardin follows bef
 
 The crew may earn money through trade, mail, or other suitable work while investigating. One mail roll per month automatically succeeds for official support deliveries; actually performing the delivery still matters. Emergency Naval Intelligence lieutenant identities can be used if cover must be broken.
 
-The ship's figures below come from its Foundry sheet, which is the current record. Maintenance is Cr8,340 per month. No deckplan is recorded.
+The ship's figures below come from its Foundry sheet, which is the current record. Maintenance is Cr8,340 per month. No deckplan is recorded. As a house rule, life support draws 10 Power on top of basic ship systems. Running everything needs 155 of the 150 available, so the manoeuvre and jump drives cannot both be at full power.
 
 ## Ship Stats
 
@@ -79,7 +79,7 @@ armour: 4
 thrust: 3
 jump: 2
 power: 150
-powerUsed: 145
+powerUsed: 155
 fuel: 42
 cargo: 61
 computer: Computer/15fib
@@ -100,6 +100,7 @@ systems:
   - { name: Grav Screen, tons: 1, cost: 1, tl: 12 }
   - { name: Standard Stateroom, kind: stateroom, quantity: 4, rating: 1, tons: 4, cost: 0.5, tl: 12 }
   - { name: Low Berth, kind: stateroom, quantity: 8, rating: 1, tons: 0.5, cost: 0.05, tl: 12 }
+  - { name: Life Support, power: 10, tl: 12 }
   - { name: Common Areas, kind: common, rating: 10, tons: 10, cost: 1, tl: 12 }
   - { name: Cargo Hold, kind: cargo, rating: 61, tl: 7 }
 software:
