@@ -16,8 +16,8 @@ approvalStatus: approved
 knownToPlayers: true
 keyLinks:
   - "[[Moriarty's Maelstrom]]"
-  - "[[Pilgrim]]"
-  - "[[Film]]"
+  - "[[Pilgham]]"
+  - "[[Alizarin]]"
   - "[[Edmund Price]]"
   - "[[Umbrella Bird]]"
   - "[[Emile Voltron]]"
@@ -41,11 +41,11 @@ The ship's computer registers the crew, and everyone agrees that [[Cass Pien (Ko
 
 The vessel is young by starship standards, with less than five years of active duty, but Naval Intelligence has erased its old logs and replaced its computer array. Its former military name was **Raven**. The table's ship actor and later dialogue call it **Moriarty's Maelstrom**; "Nevermore" is also suggested after the Raven reference. This record uses Moriarty's Maelstrom as the operational name while preserving that naming discussion, rather than creating multiple vessels.
 
-Four beds and five low berths force an immediate conversation about sleeping arrangements, watches, and buying bunk beds. The crew tours the stealth compromises: manual airtight doors, magnetic floor locks, emergency suits near consoles and beds, and no automatic room-sealing or piped fire-suppression system. The ship is fueled and service-tested, has no turrets, and is a Jump-2 vessel. The plan is to head through [[Pilgrim]] and a better-equipped onward port toward [[Krypton]], earning money and learning the ship along the way.
+Four beds and five low berths force an immediate conversation about sleeping arrangements, watches, and buying bunk beds. The crew tours the stealth compromises: manual airtight doors, magnetic floor locks, emergency suits near consoles and beds, and no automatic room-sealing or piped fire-suppression system. The ship is fueled and service-tested, has no turrets, and is a Jump-2 vessel. The plan is to head through [[Pilgham]] and [[Alizarin]] toward [[Krypton]], earning money and learning the ship along the way.
 
-A successful mail search produces a five-ton consignment worth **Cr250,000 on delivery**, due within a month. The initial destination is transcribed as Alcazar/Alizarin; later dialogue also says Luzon, so the precise booking needs checking before a future delivery is recorded. The mail is loaded, but no delivery or payment occurs this game. Varian gets the ship off Jardin cleanly, Dan makes the successful astrogation calculation and initiates the jump, and the crew experiences its remarkably gentle entry into jump space. A week passes in transit, opening study time rather than granting instant skill increases.
+A successful mail search produces a five-ton consignment worth **Cr250,000 on delivery**, due within a month. The confirmed destination is [[Alizarin]]. The mail is loaded, but no delivery or payment occurs this game. Varian gets the ship off Jardin cleanly, Dan makes the successful astrogation calculation and initiates the jump, and the crew experiences its remarkably gentle entry into jump space. A week passes in transit, opening study time rather than granting instant skill increases.
 
-At the Pilgrim system, the Travellers choose the main port world, [[Film]], over a scavenging stop or more industrial facilities elsewhere. During their approach, [[Edmund Price]] of **We Price for Less** offers repair/refit discounts for recovered transponders, computers, and a captain's locked box from a ship graveyard near [[Atlas]]. The crew accepts the detour. Varian makes an impressive high-speed slingshot approach, but the acceleration leaves Victor vomiting and unconscious and Zoy too dizzy to walk. Emma's scan finds radiation away from the target wrecks and identifies the field as the aftermath of an antimatter-missile accident among Transstar cargo vessels.
+In the [[Pilgham]] system, the Travellers choose the mainworld's port over a scavenging stop or more industrial facilities elsewhere. During their approach, [[Edmund Price]] of **We Price for Less** offers repair/refit discounts for recovered transponders, computers, and a captain's locked box from a ship graveyard near [[Atlas]]. The crew accepts the detour. Varian makes an impressive high-speed slingshot approach, but the acceleration leaves Victor vomiting and unconscious and Zoy too dizzy to walk. Emma's scan finds radiation away from the target wrecks and identifies the field as the aftermath of an antimatter-missile accident among Transstar cargo vessels.
 
 The danger is not over when they arrive. A failed attempt to match the tumbling wrecks' motion lets a second ship slam into Moriarty's Maelstrom. A second failed attempt to stabilize it causes another collision. Artificial gravity fails; crewmembers tumble through the ship, and a hull breach gives them only a few turns to get into vacc suits. The ship takes **39 damage, leaving 41 of 80 Hull**. The crew gets everyone suited before the last air escapes, with Cass helping the incapacitated Dan. Dan restores the magnetic floor locks, letting the team work despite the spin.
 
@@ -59,7 +59,7 @@ At Price's yard the crew chooses repairs instead of the **Cr500,000 cash alterna
 
 The rescued sleeper is taken to the local medical facility, where Transstar employee coverage offers a route to treatment. After recovery in a tank and roughly ten hours before speaking, he identifies himself as [[Emile Voltron]], a Transstar executive-class auditor who has spent **22 years in stasis**. He claims he discovered fraudulent fuel billing: scrapped or destroyed vessels continued receiving allocations charged to the Solomani state. He believes Transstar failed to rescue him after that discovery. This is an important witness allegation, not proof that the wreck explosion was an assassination attempt or that the scheme remains active today.
 
-Emile's return notice is only Cr50,000; the crew does not collect it or hand him over. His wife remarried and later died after the life-insurance payout, and his daughter, now 51, lives on [[Twylo]]. Shaken and unsure what to do next, he accepts passage with the Travellers while he recovers. He offers Admin 2 and knowledge of life support and M-drive operation. The game ends in the Pilgrim/Film area, with the ship repaired, a new companion aboard, an undelivered mail contract, and new leads to pursue before continuing toward Krypton.
+Emile's return notice is only Cr50,000; the crew does not collect it or hand him over. His wife remarried and later died after the life-insurance payout, and his daughter, now 51, lives on [[Twylo]]. Shaken and unsure what to do next, he accepts passage with the Travellers while he recovers. He offers Admin 2 and knowledge of life support and M-drive operation. The game ends on [[Pilgham]], with the ship repaired, a new companion aboard, an undelivered mail contract, and new leads to pursue before continuing toward Krypton.
 
 ## Scene Notes
 
@@ -74,7 +74,7 @@ Emile's return notice is only Cr50,000; the crew does not collect it or hand him
 - A jump-control program and an evade program are described. A library/training line is internally awkward in the transcription; no specific new program installation is inferred.
 
 ### A Working Passage (00:26-00:59)
-- Pilgrim is preferred over Luzon for its better port on the initial leg; onward discussion favors Alizarin before Krypton.
+- Pilgham is preferred over Luzon for its better port on the initial leg; onward discussion favors Alizarin before Krypton.
 - Emma's naval background/social modifier contributes to a mail-search total of 13. The GM corrects the container size to five tons and payment to Cr250,000.
 - The one-month delivery clock starts at loading. One week is spent on the first jump; the exact remaining deadline must include subsequent local travel and yard time.
 - Varian's departure succeeds by a large margin. Dan's astrogation is the roll actually used, even though Victor registered in that role.
@@ -83,7 +83,7 @@ Emile's return notice is only Cr50,000; the crew does not collect it or hand him
 - The GM corrects the shotgun-guitar assignment to Varian after discovering it had been placed on Peter's actor by mistake. This is an equipment administration correction, not an in-world theft.
 
 ### A Discount with Teeth (00:59-01:22)
-- Victor makes the arrival sensor sweep. The party chooses Film's port rather than St. Bartholomew's scavenging possibilities or Atlas's industrial facilities.
+- Victor makes the arrival sensor sweep. The party chooses Pilgham's port rather than St. Bartholomew's scavenging possibilities or Atlas's industrial facilities.
 - Price supplies coordinates and a recovery list; the initial briefing mentions four ships, while later completion is described as two of three requirements. The accurate final result is partial recovery, not four cleared wrecks.
 - Varian's hard acceleration/slingshot works, but the table rules that the effective G6 transit exceeds comfortable compensation. Victor loses consciousness; Zoy is incapacitated by dizziness. Cass is exempt from that endurance check.
 - Zoy subsequently helps revive Victor with a medical attempt, narrated with tea and reassurance.
@@ -128,7 +128,7 @@ Emile's return notice is only Cr50,000; the crew does not collect it or hand him
 
 ## Major Events
 - Chapter 2 begins; Cass becomes captain and the crew moves into its mobile home.
-- The first successful Jump-2 passage reaches Pilgrim.
+- The first successful Jump-2 passage reaches Pilgham.
 - A paid mail job is accepted but remains outstanding.
 - Salvage collisions nearly cost the new ship; teamwork prevents decompression casualties.
 - Proper yard work restores hull and stealth; the party receives Cr600,000 from separate salvage sales.
@@ -140,7 +140,7 @@ Emile's return notice is only Cr50,000; the crew does not collect it or hand him
 - Emile's daughter: unnamed, age 51, on [[Twylo]]. His wife remarried and has since died.
 
 ## Places
-[[Jardin]]; [[Pilgrim]]; [[Film]]; [[Atlas]] and its distant [[Transstar Ship Graveyard]]; [[Umbrella Bird]]; Price's yard and the local medical facility. [[Alizarin]], [[Luzon]], [[Krypton]], [[Twylo]], and [[Phantom Healing Centre]] are discussed destinations/leads, not visited worlds or facilities this game.
+[[Jardin]]; [[Pilgham]]; [[Atlas]] and its distant [[Transstar Ship Graveyard]]; [[Umbrella Bird]]; Price's yard and the local medical facility. [[Alizarin]], [[Luzon]], [[Krypton]], [[Twylo]], and [[Phantom Healing Centre]] are discussed destinations/leads, not visited worlds or facilities this game.
 
 ## Organizations
 [[Transstar]] is the wreck fleet's operator and Emile's former/current claimed employer. Naval Intelligence provided the ship. [[SolSec]] and [[Social Solidarity]] remain outside the independent team; neither is encountered in person here.
@@ -158,12 +158,12 @@ Emile's return notice is only Cr50,000; the crew does not collect it or hand him
 | [[Oduya|Two-Ton Tony]] | Carried the boarding party, salvage, and rescue pod; no separate damage recorded. |
 | Contract salvage | Partial recovery traded for repairs, in place of Cr500,000 cash. |
 | Terran antiques + jump-drive components | Sold for Cr600,000 combined; not a second sale of the contracted captain's box. |
-| [[Jardin-Onward Mail Contract]] | Five tons aboard; Cr250,000 payable on delivery, not yet earned. |
+| [[Jardin-Onward Mail Contract]] | Five tons aboard for delivery to [[Alizarin]] within one month of loading; Cr250,000 payable on delivery, not yet earned. |
 | Emile's return notice | Cr50,000 listed; not collected. Emile accompanies the party voluntarily. |
 | Personal upgrades | No completed training increase or confirmed Admin-wafer purchase. |
 
 ## Open Threads
-1. Confirm the mail destination and meet the one-month deadline; the accepted job is not yet complete.
+1. Deliver the five-ton mail consignment to [[Alizarin]] before the one-month deadline; the crew has only a few days left on Pilgham before it must depart.
 2. Investigate local information and possible SolSec involvement before continuing toward Alizarin/Krypton, as previewed at the close.
 3. Obtain and test records supporting Emile's fraud allegation; decide how to protect him from any implicated corporate interests.
 4. Help Emile recover and decide whether/how to reunite with his daughter on Twylo.
@@ -172,4 +172,4 @@ Emile's return notice is only Cr50,000; the crew does not collect it or hand him
 7. Return to the GL15/crystal mission. No Krypton arrival, crystal discovery, or Imperial border crossing happens in Game 11.
 
 ## Record-Keeping Notes
-Spellings of Film, Alizarin, Price, Voltron, and Twylo follow the clearest transcript renderings and remain provisional until checked against GM/map material. The arrival region is Pilgrim; no external map is used to silently replace names. The initial multi-ship salvage list and final fractional accounting differ, so this entry records the recoveries actually resolved. The ship's earlier Game 10 description remains historical; this session establishes its first boarding, Jump-2 capability, damage, and repair.
+The GM confirmed Pilgham as the system and mainworld (correcting the transcript renderings Pilgrim and Film), and Alizarin as the mail destination. The spellings of Price, Voltron, and Twylo follow the clearest transcript renderings. The initial multi-ship salvage list and final fractional accounting differ, so this entry records the recoveries actually resolved. The ship's earlier Game 10 description remains historical; this session establishes its first boarding, Jump-2 capability, damage, and repair.
