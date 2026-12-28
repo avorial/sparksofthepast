@@ -2,13 +2,19 @@
 category: location
 type: location
 name: Jardin System
-summary: System directory for Jardin, Providence, North Meridian, Free Arden, and their known local sites.
-tags: [location, system, directory]
+summary: System directory for Jardin, Providence, North Meridian, Free Arden,
+  and their known local sites.
+tags:
+  - location
+  - system
+  - directory
 visibility: players
-approvalStatus: approved
+approvalStatus: unapproved
 knownToPlayers: true
-aliases: [Jardinian System]
-lastEditedBy: Codex
+keyLinks: []
+aliases:
+  - Jardinian System
+lastEditedBy: AI via MCP
 ---
 
 # Jardin System
