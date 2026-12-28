@@ -15,6 +15,7 @@ aliases:
   - Shadow Trader
   - Moriartys Maelstrom
   - Raven
+  - Moriatry's Maelstrom
 lastEditedBy: GM review via MCP
 ---
 
@@ -64,3 +65,56 @@ The crew may earn money through trade, mail, or other suitable work while invest
 
 The image/stat block was shared outside the supplied recording. Hull tonnage, armament mounts, detailed computer loadout, deckplan, and full maintenance cost are not reconstructed from guesses.
 
+## Ship Stats
+
+```traveller-ship
+name: Moriarty's Maelstrom
+class: A2S
+tl: 12
+tons: 200
+configuration: streamlined
+options: improved stealth
+hull: 80
+armour: 4
+thrust: 3
+jump: 2
+power: 150
+powerUsed: 145
+fuel: 42
+cargo: 61
+computer: Computer/15fib
+cost: 100.085
+systems:
+  - { name: Aerofins, tons: 10, cost: 1, tl: 12 }
+  - { name: Crystaliron Armour, kind: armour, rating: 4, tons: 10, cost: 2, tl: 10 }
+  - { name: M-Drive, kind: m-drive, rating: 3, tons: 6, power: 60, cost: 12, tl: 10 }
+  - { name: J-Drive (Stealth Jump), kind: j-drive, rating: 2, tons: 15, power: 40, cost: 28.125, tl: 13, advantages: stealthJump 1 }
+  - { name: Fusion (TL12), kind: power, rating: 150, tons: 10, power: 150, cost: 10, tl: 12 }
+  - { name: Fuel Tanks, kind: fuel, rating: 42, tons: 42, tl: 7 }
+  - { name: Bridge, kind: bridge, tons: 10, cost: 1, tl: 12 }
+  - { name: Computer/15fib, kind: computer, rating: 15, cost: 3, tl: 11 }
+  - { name: Improved Sensors, kind: sensor, rating: 1, tons: 3, power: 4, cost: 4.3, tl: 12 }
+  - { name: Fuel Processor, rating: 20, tons: 1, power: 1, cost: 0.05, tl: 12 }
+  - { name: Fuel Scoops, tl: 12 }
+  - { name: Loading Belt, tons: 1, cost: 0.01, tl: 12 }
+  - { name: Grav Screen, tons: 1, cost: 1, tl: 12 }
+  - { name: Standard Stateroom, kind: stateroom, quantity: 4, rating: 1, tons: 4, cost: 0.5, tl: 12 }
+  - { name: Low Berth, kind: stateroom, quantity: 8, rating: 1, tons: 0.5, cost: 0.05, tl: 12 }
+  - { name: Common Areas, kind: common, rating: 10, tons: 10, cost: 1, tl: 12 }
+  - { name: Cargo Hold, kind: cargo, rating: 61, tl: 7 }
+software:
+  - { name: Manoeuvre, tl: 8 }
+  - { name: Jump Control/2, bandwidth: 10, tl: 11, cost: 200000 }
+  - { name: Intellect, tl: 11 }
+  - { name: Library, tl: 8 }
+  - { name: Evade/2, bandwidth: 15, tl: 11, cost: 2000000 }
+crew:
+  - Pilot
+  - Astrogator
+  - Engineer
+  - Steward
+  - Sensor Op
+  - Mechanic
+  - Medic
+  - Broker
+```
