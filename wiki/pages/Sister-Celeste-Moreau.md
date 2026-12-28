@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Civilians-and-Media
 type: npc
 name: Sister Celeste Moreau
 summary: Community Organizer at Arcosphere Rousseau.

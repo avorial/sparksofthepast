@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Solomani-Military-Personnel
 type: npc
 name: "General Gruard"
 summary: "Robespierre general who summons the apparent SolSec ship for a secure pirate debrief and is suspected compromised by the president."

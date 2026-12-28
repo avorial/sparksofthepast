@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Independent-and-Underworld-Contacts
 type: npc
 name: Colette Moreau
 summary: President, Liberty Merchants Association at Quartier Sainte-Liberté.

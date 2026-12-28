@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Free-Arden-Research-Personnel
 type: npc
 name: "Dr. Élodie Vasseur"
 summary: "Research chief associated with advanced cloning and remote alteration of living hosts."

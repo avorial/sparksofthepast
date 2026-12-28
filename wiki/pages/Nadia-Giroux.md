@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Civilians-and-Media
 type: npc
 name: Nadia Giroux
 summary: Investigative Journalist at Arcosphere Rousseau.

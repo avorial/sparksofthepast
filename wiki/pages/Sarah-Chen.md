@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Sarah Chen
 summary: Route Intelligence Analyst at Transstar.

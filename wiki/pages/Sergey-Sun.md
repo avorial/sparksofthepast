@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Independent-and-Underworld-Contacts
 type: npc
 name: Sergey Sun
 summary: Emma Colbert contact with a loose smuggling network that can move restricted goods, records, and occasionally people.

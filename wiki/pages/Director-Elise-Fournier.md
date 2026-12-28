@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Science-and-Education-Personnel
 type: npc
 name: Director Elise Fournier
 summary: Administrator of District 14 at Crèche District 14.

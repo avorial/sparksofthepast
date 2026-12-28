@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Free-Arden-Research-Personnel
 type: npc
 name: "Commandant Rémi Leduc"
 summary: "Former SolSec black-site specialist overseeing security at the Free Arden research installation."

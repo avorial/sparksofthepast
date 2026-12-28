@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Civilians-and-Media
 type: npc
 name: Roman Juma
 summary: Cass Pien's crusading journalist ally and planned dead-man-switch disclosure channel.

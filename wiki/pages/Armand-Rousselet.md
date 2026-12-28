@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Armand Rousselet
 summary: Senior Customs Liaison at Transstar.

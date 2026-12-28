@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Civilians-and-Media
 type: npc
 name: Pierre Gauthier
 summary: Student Activist at Quartier Danton.

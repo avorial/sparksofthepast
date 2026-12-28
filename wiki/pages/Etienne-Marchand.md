@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Jardin-Government-and-Customs
 type: npc
 name: Étienne Marchand
 summary: Customs Commissioner at Port Sainte-Jeanne Downport.

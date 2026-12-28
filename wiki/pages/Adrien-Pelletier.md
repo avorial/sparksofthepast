@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Jardin-Government-and-Customs
 type: npc
 name: Adrien Pelletier
 summary: Governor of Rousseau at Arcosphere Rousseau.

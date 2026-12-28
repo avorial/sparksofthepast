@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: SolSec-Personnel
 type: npc
 name: Lieutenant Baxter
 summary: SolSec lieutenant in Adrian Beaumont's private security detail who intercepts and escorts the Travellers on Providence.

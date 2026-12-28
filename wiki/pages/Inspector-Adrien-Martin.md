@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Social-Solidarity-Personnel
 type: npc
 name: Inspector Adrien Martin
 summary: Social Solidarity Liaison at Quartier Sainte-Liberté.

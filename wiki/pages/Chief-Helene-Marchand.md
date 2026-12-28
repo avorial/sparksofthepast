@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Jardin-Government-and-Customs
 type: npc
 name: Chief Helene Marchand
 summary: President's Chief of Staff whose secured residence received Lucin's covert delivery.

@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Free-Arden-Research-Personnel
 type: npc
 name: "Julien Arnaud, Subject D-114"
 summary: "Continuity Subject in the original Domirina research-facility preparation; not encountered in Game 9."

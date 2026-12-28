@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Jardin-Government-and-Customs
 type: npc
 name: Mercier Lookalike Survivor
 summary: Initial name for the Hadal survivor before he woke and identified himself as the restored Alain Mercier.

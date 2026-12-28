@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Amelia Torres
 summary: Special Projects Coordinator at Transstar.

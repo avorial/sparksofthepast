@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Commissioner Isabelle Fournier
 summary: Chief Commissioner, Exchange Security Bureau at Transstar Sector Exchange.

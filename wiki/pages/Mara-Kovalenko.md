@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Mara Kovalenko
 summary: Director of Foreign Trade Relations at Transstar Sector Exchange.

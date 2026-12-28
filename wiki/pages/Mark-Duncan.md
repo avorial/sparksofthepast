@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Independent-and-Underworld-Contacts
 type: npc
 name: Mark Duncan
 summary: Emma's compartmentalized travel-clearance contact who identified Camille Dufour from Mercier's Providence ticket.

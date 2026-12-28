@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Independent-and-Underworld-Contacts
 type: npc
 name: Lucin
 summary: Armored Sainte-Liberte data broker who gave the group a trike in exchange for a daylight delivery.

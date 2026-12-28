@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Social-Solidarity-Personnel
 type: npc
 name: "Sabine Delacroix"
 summary: "Social Solidarity psychic trainer explicitly documented in the research-facility records."

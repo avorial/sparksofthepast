@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Science-and-Education-Personnel
 type: npc
 name: Professor Émile Laurent
 summary: Political Theorist at Quartier Danton.

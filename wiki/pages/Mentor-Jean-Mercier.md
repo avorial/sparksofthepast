@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Science-and-Education-Personnel
 type: npc
 name: Mentor Jean Mercier
 summary: Senior Creche Mentor at Crèche District 14.

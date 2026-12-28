@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Free-Arden-Research-Personnel
 type: npc
 name: "Dr. Anaïs Bellanger"
 summary: "Molecular biologist extracted from Free Arden with research and alleged direct evidence of the genetic-manipulation conspiracy."

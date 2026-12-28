@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: SolSec-Personnel
 type: npc
 name: Director Adrian Beaumont
 summary: Endangered SolSec director on Providence who gives the crew a route to expose the psychic splinter faction and clear their names.

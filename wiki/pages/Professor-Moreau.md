@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Free-Arden-Research-Personnel
 type: npc
 name: "Professor Lucien Moreau"
 summary: "Research-facility scientist deceived by Cass's new-arrival cover and linked to an incinerator clue."

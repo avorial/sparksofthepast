@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Solomani-Military-Personnel
 type: npc
 name: Admiral Henri Duval
 summary: Commander, Jardin Naval Command at Fort Robespierre Naval Annex.

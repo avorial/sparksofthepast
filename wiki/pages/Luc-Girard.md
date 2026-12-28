@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Luc Girard
 summary: Labor Coordinator at Transstar.

@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Independent-and-Underworld-Contacts
 type: npc
 name: Nico Gay
 summary: Emma Colbert's smuggler contact; a mid-tier smuggler loyal to Emma within limits.

@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Science-and-Education-Personnel
 type: npc
 name: Dr. Gabriel Laurent
 summary: Director of Xenobiology at Les Jardins Fermés.

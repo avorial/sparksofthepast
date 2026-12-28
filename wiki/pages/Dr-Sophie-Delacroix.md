@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Science-and-Education-Personnel
 type: npc
 name: Dr. Sophie Delacroix
 summary: Director-General of the Gardens at Les Jardins Fermés.

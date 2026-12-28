@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Claire Bouchard
 summary: Transstar Highport Operations Manager who processed the party after their employment tests.

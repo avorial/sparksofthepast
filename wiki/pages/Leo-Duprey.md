@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Jardin-Government-and-Customs
 type: npc
 name: Leo Duprey
 summary: Supreme President of Jardin at Le Palais de Continuité.

@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Solomani-Military-Personnel
 type: npc
 name: Colonel Victor Almeida
 summary: Commandant, Mech Combat Academy at Fort Robespierre Naval Annex.

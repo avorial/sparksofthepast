@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Free-Arden-Research-Personnel
 type: npc
 name: "Mireille Fournier"
 summary: "Caretaker responsible for feeding, waking, and tending research subjects and clones."

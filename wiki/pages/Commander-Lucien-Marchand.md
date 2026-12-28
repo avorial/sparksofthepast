@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Solomani-Military-Personnel
 type: npc
 name: Commander Lucien Marchand
 summary: Director, Orbital Transfer Operations at Fort Robespierre Naval Annex.

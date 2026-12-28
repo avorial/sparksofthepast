@@ -13,6 +13,7 @@ The goal is to update the working files, publish the wiki, and verify the live s
 - Game pages belong in `category: game` and `type: game`, not `session`.
 - Player-visible pages need `visibility: players`, `approvalStatus: approved`, and `knownToPlayers: true`.
 - Every page created for the session must be reachable from at least one obvious navigation point: the session page, the Campaign page, a category list, or a key linked page.
+- Keep NPCs in `category: npc` and `type: npc`, and assign `parent` to an existing NPC roster using its page slug. Add the NPC to that roster, keeping GM-only entries inside a GM block. Preserve the nested `Transstar-Personnel` -> `Crew-of-TSS-Profondeur` -> individual crew hierarchy. Do not create new top-level categories for affiliations or change character pages into NPCs.
 
 ## Weekly Flow
 

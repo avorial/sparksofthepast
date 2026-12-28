@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Crew of TSS Profondeur
 summary: Small Transstar submersible crew operating the TSS Profondeur during the Aquatic Salvage Project.

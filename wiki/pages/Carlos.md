@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Solomani-Military-Personnel
 type: npc
 name: Carlos
 summary: Old Navy acquaintance associated with a poker game on the Venture; possibly connected to future jump contacts.

@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Social-Solidarity-Personnel
 type: npc
 name: Elena Verona
 summary: Social Solidarity commissar who responded to the Mercier assassination scene and survived the group's escape.

@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Philippe Laurent
 summary: Fleet Maintenance Director at Transstar.

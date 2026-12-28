@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Social-Solidarity-Personnel
 type: npc
 name: Director-General Camille Fournier
 summary: Head of the Ministry of Social Solidarity.

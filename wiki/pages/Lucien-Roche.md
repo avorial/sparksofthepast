@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Independent-and-Underworld-Contacts
 type: npc
 name: Lucien Roche
 summary: Information Broker at Quartier Sainte-Liberté.

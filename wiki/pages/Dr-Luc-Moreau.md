@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Science-and-Education-Personnel
 type: npc
 name: Dr. Luc Moreau
 summary: Nervous Hall scientist who tried to move Mercier-linked data out through a mobile pipe courier.

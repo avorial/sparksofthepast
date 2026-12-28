@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Captain Victor Mendes
 summary: Senior Transstar Freight Captain at Port Sainte-Jeanne Downport.

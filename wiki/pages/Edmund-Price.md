@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Independent-and-Underworld-Contacts
 type: npc
 name: Edmund Price
 summary: Pilgrim-area salvage and refit operator who hires the crew and repairs their stealth ship.

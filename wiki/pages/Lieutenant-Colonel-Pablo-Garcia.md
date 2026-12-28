@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Solomani-Military-Personnel
 type: npc
 name: Lieutenant Colonel Pablo Garcia
 summary: North Meridian officer who accepts the crew's military inspection cover and provides escorts to the base.

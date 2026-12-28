@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Civilians-and-Media
 type: npc
 name: Juliette Mercier
 summary: Senior Editor, Jardin Today at Quartier Danton.

@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Science-and-Education-Personnel
 type: npc
 name: Dr. Amelie Rousseau
 summary: Chief Developmental Psychologist at Crèche District 14.

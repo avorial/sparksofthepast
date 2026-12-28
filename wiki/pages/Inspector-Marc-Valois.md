@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: SolSec-Personnel
 type: npc
 name: Inspector Marc Valois
 summary: SolSec investigator blocked from the Mercier assassination scene by Social Solidarity.

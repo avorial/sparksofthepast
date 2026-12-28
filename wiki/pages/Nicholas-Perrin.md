@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Free-Arden-Research-Personnel
 type: npc
 name: "Nicolas Perrin"
 summary: "Environmental engineer responsible for the facility's atmosphere and major service systems."

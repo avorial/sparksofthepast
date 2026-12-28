@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: SolSec-Personnel
 type: npc
 name: Camille Dufour
 summary: Encrypted-identity SolSec agent sent by Mercier to Providence shortly before his public assassination.

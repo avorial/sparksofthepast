@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Science-and-Education-Personnel
 type: npc
 name: Dr. Isabelle Fournier
 summary: Director of Medical Botany at Les Jardins Fermés.

@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Lucien Voss
 summary: Senior Freight Broker at Transstar Sector Exchange.

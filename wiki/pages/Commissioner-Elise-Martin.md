@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Social-Solidarity-Personnel
 type: npc
 name: Commissioner Elise Martin
 summary: Directorate of Citizen Integrity at Customs & Immigration Checkpoint Harmony.

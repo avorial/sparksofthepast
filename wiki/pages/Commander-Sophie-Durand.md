@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Jardin-Government-and-Customs
 type: npc
 name: Commander Sophie Durand
 summary: Port Security Directorate at Port Sainte-Jeanne Downport.

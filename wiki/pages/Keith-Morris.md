@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Independent-and-Underworld-Contacts
 type: npc
 name: Keith Morris
 summary: Corporate executive contact of Judith Dumont who advised that direct off-world escape from Jardin is blocked by identity controls.

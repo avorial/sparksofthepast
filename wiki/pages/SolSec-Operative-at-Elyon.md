@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: SolSec-Personnel
 type: npc
 name: SolSec Operative at Elyon
 summary: Unidentified SolSec agent who scans the Mercier lookalike survivor at Undersea Base Elyon.

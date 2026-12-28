@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Jardin-Government-and-Customs
 type: npc
 name: Director Luc Beaumont
 summary: Port Authority Director at Port Sainte-Jeanne Downport.

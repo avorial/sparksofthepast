@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Jardin-Government-and-Customs
 type: npc
 name: Director Simone Laurent
 summary: Chief Administrator, Checkpoint Harmony at Customs & Immigration Checkpoint Harmony.

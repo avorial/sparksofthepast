@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Free-Arden-Research-Personnel
 type: npc
 name: "Claire Montfort"
 summary: "Administrative director controlling staffing, access, funding, and supplies at the research facility."

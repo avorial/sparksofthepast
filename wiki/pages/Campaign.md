@@ -30,6 +30,18 @@ lastEditedBy: Codex
 
 # Sparks From the Past
 
+## NPC Directory
+
+- [[Transstar Personnel]]
+- [[Solomani Military]]
+- [[SolSec Personnel]]
+- [[Social Solidarity Personnel]]
+- [[Jardin Government and Customs]]
+- [[Science and Education]]
+- [[Free Arden Research Personnel]]
+- [[Independent and Underworld Contacts]]
+- [[Civilians and Media]]
+
 ## Session 11 - Salvage in the Maelstrom
 
 [[Session 11 - Salvage in the Maelstrom]]

@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Étienne Moreau
 summary: Regional Director, Jardin Subsector at Transstar.

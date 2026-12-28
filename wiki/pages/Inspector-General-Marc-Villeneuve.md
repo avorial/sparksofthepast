@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Social-Solidarity-Personnel
 type: npc
 name: Inspector-General Marc Villeneuve
 summary: Commander, Directorate of Social Stability at Social Solidarity.

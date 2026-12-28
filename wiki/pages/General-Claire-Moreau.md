@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Solomani-Military-Personnel
 type: npc
 name: General Claire Moreau
 summary: Commander, Marine Forces Jardin at Fort Robespierre Naval Annex.

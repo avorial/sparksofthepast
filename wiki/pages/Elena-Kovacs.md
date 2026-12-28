@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Elena Kovacs
 summary: Taj Mahal Class Purser at Transstar.

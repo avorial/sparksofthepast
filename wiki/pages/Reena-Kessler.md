@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Reena Kessler
 summary: Transstar gate employee who issued work-seeker stamps at the Sector Exchange.

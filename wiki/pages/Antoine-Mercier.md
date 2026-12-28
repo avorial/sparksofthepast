@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Antoine Mercier
 summary: Executive Director, Solomani Front Operations at Transstar Sector Exchange.

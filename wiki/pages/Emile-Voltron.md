@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Emile Voltron
 summary: Transstar auditor rescued after 22 years in a failing low berth, carrying an allegation of fraudulent fuel allocations.

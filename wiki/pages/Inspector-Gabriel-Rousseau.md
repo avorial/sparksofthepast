@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Jardin-Government-and-Customs
 type: npc
 name: Inspector Gabriel Rousseau
 summary: Senior Customs Officer at Customs & Immigration Checkpoint Harmony.

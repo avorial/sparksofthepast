@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Science-and-Education-Personnel
 type: npc
 name: Professor Lucien Morel
 summary: Chief Ecological Systems Analyst at Les Jardins Fermés.

@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: SolSec-Personnel
 type: npc
 name: Agent Luc Deschamps
 summary: SolSec Liaison Officer at Customs & Immigration Checkpoint Harmony.

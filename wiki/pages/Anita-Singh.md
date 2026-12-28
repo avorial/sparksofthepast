@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Independent-and-Underworld-Contacts
 type: npc
 name: Anita Singh
 summary: Emma Colbert contact who can convert illegal cargo into ship repair services through logistics channels.

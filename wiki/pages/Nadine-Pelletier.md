@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Transstar-Personnel
 type: npc
 name: Nadine Pelletier
 summary: Passenger Services Director at Transstar.

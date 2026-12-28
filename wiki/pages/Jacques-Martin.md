@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: Independent-and-Underworld-Contacts
 type: npc
 name: Jacques Martin
 summary: Business Executive at Arcosphere Rousseau.

@@ -1,5 +1,6 @@
 ---
 category: npc
+parent: SolSec-Personnel
 type: npc
 name: Francis Adams
 summary: Emma's former SolSec recruiter, presumed killed in a car explosion, encountered as a psychologist in the hidden clone community.
