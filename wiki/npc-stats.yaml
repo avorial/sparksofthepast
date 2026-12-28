@@ -144,3 +144,16 @@ npcs:
   Kenji-Takahashi: { is: broker veteran ordinary, add: { Mechanic: 1 } }
   Miriam-Rosenfeld: lawyer veteran ordinary
   Rafael-Montenegro: broker regular ordinary
+
+  # Regional contacts, beyond Jardin
+  Alice-Thornton: journalist regular ordinary
+  Anton-Weber: { is: broker veteran ordinary, add: { Tactics (Military): 1, Gun Combat (Slug): 1 } }
+  Captain-Bernard-Delacroix: { is: captain regular ordinary, add: { Broker: 2 } }
+  Captain-Ingrid-Falk: { is: captain veteran ordinary, add: { Mechanic: 2, Vacc Suit: 1 } }
+  Commander-Peter-Wainwright: { is: naval-officer veteran senior, add: { Diplomat: 1 } }
+  Conrad-Bishop: { is: civilian rookie senior, add: { Science (History): 2, Broker: 1 } }
+  Dr-Emil-Novak: { is: doctor veteran ordinary, age: 45 }
+  Evelyn-Mortimer: { is: investigator veteran ordinary, weapons: {} }
+  Madeleine-Girard: activist regular ordinary
+  Rene-Charpentier: { is: civilian regular ordinary, add: { Gambler: 2, Deception: 1 } }
+  Rosalie-Beaumont: { is: broker veteran senior, add: { Carouse: 2 } }
