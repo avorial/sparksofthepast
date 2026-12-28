@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Jardin-Undersea
 type: location
 name: Undersea Base Elyon
 summary: Transstar-owned undersea base with ship airlock, repair capacity, and emergency medical response.

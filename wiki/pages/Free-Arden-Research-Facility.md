@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Domirina
 type: location
 name: Institut de Continuité Biologique
 summary: Subsurface experimental cloning and psychic-research installation

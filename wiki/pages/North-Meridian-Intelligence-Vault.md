@@ -1,5 +1,6 @@
 ---
 category: location
+parent: North-Meridian
 type: location
 name: North Meridian Intelligence Vault
 summary: Guarded archive where the crew copies personnel-continuity records and additional sensitive dossiers under inspection cover.

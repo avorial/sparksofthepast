@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Crushed-Trench
 type: location
 name: Hidden Clone Community
 summary: A concealed Crushed Trench settlement of discarded and rescued clones, discovered during Game 7.

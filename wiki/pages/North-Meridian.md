@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Jardin-System
 type: location
 name: North Meridian
 summary: Volcanically active Jardin-system world with an unbreathable atmosphere and a guarded military intelligence vault.

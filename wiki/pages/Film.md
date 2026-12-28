@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Pilgrim
 type: location
 name: Film
 summary: Pilgrim's chosen port world, where the crew finds salvage work, repair access, and medical treatment for Emile.

@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Jardin
 type: location
 name: Mercier Penthouse
 summary: Alain Mercier's high-rise residence where the party fought apparent Home Guard and recovered his hidden evidence cache.

@@ -30,6 +30,13 @@ lastEditedBy: Codex
 
 # Sparks From the Past
 
+## Location Directory
+
+- [[Jardin System]] - Jardin, Providence, North Meridian, Free Arden, and their local sites.
+- [[Pilgrim]] - Film, Atlas, and the Transstar wreck field.
+- Other destinations: [[Alizarin]], [[Krypton]], [[Luzon]], [[Miasma]], and [[Twylo]].
+- [[Unplaced Locations]] - leads without an established planet or system.
+
 ## NPC Directory
 
 - [[Transstar Personnel]]

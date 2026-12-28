@@ -16,7 +16,7 @@ keyLinks:
 aliases:
   - The Wallet
 lastEditedBy: Codex
-parent: Quartier-Sainte-Liberte
+parent: Quartier-Sainte-Libert
 ---
 
 # La Porte Fiel

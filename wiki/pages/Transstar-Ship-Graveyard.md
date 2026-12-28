@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Atlas
 type: location
 name: Transstar Ship Graveyard
 summary: Seven destroyed cargo ships near Atlas, visited for a hazardous partial salvage and a low-berth rescue.

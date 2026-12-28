@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Jardin-System
 type: location
 name: Free Arden
 summary: Jardin-system gas giant whose moon hosts the biological-research lead selected after the North Meridian vault mission.

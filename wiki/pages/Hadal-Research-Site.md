@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Jardin-Undersea
 type: location
 name: Hadal Research Site
 summary: Damaged Transstar undersea research facility attacked before the party's first salvage mission.

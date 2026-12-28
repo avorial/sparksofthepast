@@ -14,6 +14,7 @@ The goal is to update the working files, publish the wiki, and verify the live s
 - Player-visible pages need `visibility: players`, `approvalStatus: approved`, and `knownToPlayers: true`.
 - Every page created for the session must be reachable from at least one obvious navigation point: the session page, the Campaign page, a category list, or a key linked page.
 - Keep NPCs in `category: npc` and `type: npc`, and assign `parent` to an existing NPC roster using its page slug. Add the NPC to that roster, keeping GM-only entries inside a GM block. Preserve the nested `Transstar-Personnel` -> `Crew-of-TSS-Profondeur` -> individual crew hierarchy. Do not create new top-level categories for affiliations or change character pages into NPCs.
+- Keep geographic entries in `category: location` and `type: location`. Use `parent` slugs for system -> world/moon -> site nesting; Jardin the world belongs under `Jardin-System`, while Film and Atlas belong under `Pilgrim`. Put leads with unknown geography under `Unplaced-Locations` rather than inventing a system assignment. A world/system page can remain a root when no larger geographic parent is established. Preserve page slugs and check for unresolved parent references or cycles.
 
 ## Weekly Flow
 

@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Jardin-System
 type: location
 name: Jardin
 summary: >

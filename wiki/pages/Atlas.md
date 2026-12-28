@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Pilgrim
 type: location
 name: Atlas
 summary: Pilgrim-system world associated with industrial facilities and a distant Transstar ship graveyard.

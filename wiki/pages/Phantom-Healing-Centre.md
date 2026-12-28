@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Unplaced-Locations
 type: location
 name: Phantom Healing Centre
 summary: Off-chart healing-centre lead encountered through a radio signal during the Umbrella Bird salvage.

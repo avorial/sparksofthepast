@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Jardin-System
 type: location
 name: Providence
 summary: Inner Jardinian-system world where Mercier sent Camille Dufour to confront a Social Solidarity executive.

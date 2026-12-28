@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Jardin-Undersea
 type: location
 name: Crushed Trench
 summary: Deep chasm beyond Profondeur's operating depth containing concealed caves, armed patrols, and a civilian clone settlement.

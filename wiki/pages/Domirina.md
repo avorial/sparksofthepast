@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Free-Arden
 type: location
 name: Domirina
 summary: Biological-research destination on a moon of Free Arden selected as the party's next lead after North Meridian.

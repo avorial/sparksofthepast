@@ -1,5 +1,6 @@
 ---
 category: location
+parent: Jardin-Undersea
 type: location
 name: Relay Station 932
 summary: Primary undersea communications relay used by Transstar ships and orbital links.
