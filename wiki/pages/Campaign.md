@@ -48,6 +48,7 @@ lastEditedBy: Codex
 - [[Science and Education]]
 - [[Free Arden Research Personnel]]
 - [[Independent and Underworld Contacts]]
+- [[Regional Contacts]] - Prepared recurring regional NPCs and portraits.
 - [[Civilians and Media]]
 
 ## Game 12 Preparation

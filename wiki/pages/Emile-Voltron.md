@@ -14,6 +14,8 @@ lastEditedBy: Codex
 
 # Emile Voltron
 
+![Emile Voltron](/wiki/media/Emile-Voltron.jpg)
+
 ## Rescue
 In [[Session 11 - Salvage in the Maelstrom]], [[Dan Araujo (Josh)]] finds a still-powered low berth aboard [[Umbrella Bird]] in the [[Transstar Ship Graveyard]]. Its power has fluctuated, and its occupant has serious decompression-related injuries. [[0-31 Saichi Maru (Annette)]] powers the intact pod during transfer to [[Oduya|Two-Ton Tony]]. The crew does not wake him in vacuum.
 
