@@ -9,12 +9,12 @@ tags:
   - system
   - directory
 visibility: players
-approvalStatus: unapproved
+approvalStatus: approved
 knownToPlayers: true
 keyLinks: []
 aliases:
   - Jardinian System
-lastEditedBy: AI via MCP
+lastEditedBy: GM review via MCP
 ---
 
 # Jardin System
