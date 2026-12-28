@@ -1,15 +1,17 @@
 ---
 category: npc
 type: npc
-name: "Transstar Personnel"
+name: Transstar Personnel
 summary: "NPC roster: Transstar Personnel."
-tags: [npc, roster]
+tags:
+  - npc
+  - roster
 visibility: players
-approvalStatus: approved
+approvalStatus: unapproved
 knownToPlayers: true
 keyLinks: []
 aliases: []
-lastEditedBy: Codex
+lastEditedBy: AI via MCP
 ---
 
 # Transstar Personnel
