@@ -1,0 +1,84 @@
+{
+  "name": "Pilgham",
+  "image": "Pilgham_System_Map.jpg",
+  "pins": [
+    {
+      "x": 0.392333984375,
+      "y": 0.4791666666666667,
+      "pageSlug": "Caldera",
+      "label": "Caldera"
+    },
+    {
+      "x": 0.27783203125,
+      "y": 0.5642361111111112,
+      "pageSlug": "Leviathan",
+      "label": "Leviathan"
+    },
+    {
+      "x": 0.296630859375,
+      "y": 0.3884548611111111,
+      "pageSlug": "St-Bartholomew",
+      "label": "St. Bartholomew"
+    },
+    {
+      "x": 0.497802734375,
+      "y": 0.6284722222222222,
+      "pageSlug": "Atlas",
+      "label": "Atlas"
+    },
+    {
+      "x": 0.514892578125,
+      "y": 0.6371527777777778,
+      "pageSlug": "Rivet",
+      "label": "Rivet"
+    },
+    {
+      "x": 0.537841796875,
+      "y": 0.3975694444444444,
+      "pageSlug": "Boreas",
+      "label": "Boreas"
+    },
+    {
+      "x": 0.163818359375,
+      "y": 0.7235243055555556,
+      "pageSlug": "Pilgrim",
+      "label": "Pilgham"
+    },
+    {
+      "x": 0.084228515625,
+      "y": 0.3719618055555556,
+      "pageSlug": "Flint",
+      "label": "Flint"
+    },
+    {
+      "x": 0.264404296875,
+      "y": 0.1701388888888889,
+      "pageSlug": "Gannet",
+      "label": "Gannet"
+    },
+    {
+      "x": 0.5556640625,
+      "y": 0.24696180555555555,
+      "pageSlug": "Kestrel",
+      "label": "Kestrel"
+    },
+    {
+      "x": 0.653076171875,
+      "y": 0.5546875,
+      "pageSlug": "Cairn",
+      "label": "Cairn"
+    },
+    {
+      "x": 0.2744140625,
+      "y": 0.87890625,
+      "pageSlug": "Lodestone",
+      "label": "Lodestone"
+    },
+    {
+      "x": 0.552490234375,
+      "y": 0.6931423611111112,
+      "pageSlug": "Transstar-Ship-Graveyard",
+      "label": "Transstar Ship Graveyard"
+    }
+  ]
+}

@@ -14,6 +14,10 @@ lastEditedBy: Codex
 
 # Transstar Ship Graveyard
 
+![Atlas salvage-field schematic](/wiki/media/Atlas_Transstar_Graveyard.jpg)
+
+*Seven wrecks and the radiation area. Relative positions are illustrative; only Umbrella Bird's name is established.*
+
 ## Session 11 - Salvage in the Maelstrom
 [[Session 11 - Salvage in the Maelstrom]]
 
