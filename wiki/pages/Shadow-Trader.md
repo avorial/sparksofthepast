@@ -29,7 +29,7 @@ Thirty days after the award, the crew boards at a naval yard on [[Jardin]]. [[Od
 
 ### Crew and Layout
 - Cass is unanimously accepted as captain; Varian registers as pilot, Victor as astronavigator, Emma for electronics, Zoy as mechanic, and Saichi as gunner. Dan handles the astrogation/jump rolls actually used and discusses engineering responsibility alongside Zoy's chief-mechanic role.
-- **Jump-2**, normal maneuvering up to **3G**, **80 Hull**, four initial beds, and five low berths. No installed weapons or turrets.
+- **Jump-2**, normal maneuvering up to **3G**, **80 Hull**, four initial beds, and eight low berths. No installed weapons or turrets.
 - Less than five years of active duty; previous logs wiped and computer array replaced by Naval Intelligence. Tanks relined and filtering tested. No exhaustive destructive tracker search is completed.
 - Manual wheel-sealed doors; floor magnetic locks; emergency vacc suits by control stations and beds; basic firefighting/welding gear. No automatic room sealing or piped fire-suppression system.
 - Communications can be routed to berth screens, but not all electronic/jump/astrogation work can be done from those screens.
@@ -63,7 +63,7 @@ The group accepts the offer. Around a month of preparation on Jardin follows bef
 
 The crew may earn money through trade, mail, or other suitable work while investigating. One mail roll per month automatically succeeds for official support deliveries; actually performing the delivery still matters. Emergency Naval Intelligence lieutenant identities can be used if cover must be broken.
 
-The image/stat block was shared outside the supplied recording. Hull tonnage, armament mounts, detailed computer loadout, deckplan, and full maintenance cost are not reconstructed from guesses.
+The ship's figures below come from its Foundry sheet, which is the current record. Maintenance is Cr8,340 per month. No deckplan is recorded.
 
 ## Ship Stats
 
