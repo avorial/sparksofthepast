@@ -9,12 +9,12 @@ tags:
   - system
   - session-11
 visibility: players
-approvalStatus: unapproved
+approvalStatus: approved
 knownToPlayers: true
 keyLinks: []
 aliases:
   - Pilgrim
-lastEditedBy: AI via MCP
+lastEditedBy: GM review via MCP
 ---
 
 # Pilgham
