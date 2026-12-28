@@ -2,13 +2,19 @@
 category: location
 type: location
 name: Pilgham
-summary: Pilgham system and mainworld, the crew's first Chapter 2 destination, with a Class B port and a distant Transstar wreck field near Atlas.
-tags: [location, system, session-11]
+summary: Pilgham system and mainworld, the crew's first Chapter 2 destination,
+  with a Class B port and a distant Transstar wreck field near Atlas.
+tags:
+  - location
+  - system
+  - session-11
 visibility: players
-approvalStatus: approved
+approvalStatus: unapproved
 knownToPlayers: true
-aliases: [Pilgrim]
-lastEditedBy: Codex
+keyLinks: []
+aliases:
+  - Pilgrim
+lastEditedBy: AI via MCP
 ---
 
 # Pilgham
