@@ -17,7 +17,7 @@ lastEditedBy: Codex
 ## Session 11 - Salvage in the Maelstrom
 [[Session 11 - Salvage in the Maelstrom]]
 
-[[Edmund Price]] supplies coordinates to a distant wreck cluster near [[Atlas]] in [[Pilgrim]]. The GM describes seven [[Transstar]] ships destroyed when an antimatter missile detonated during cargo transfers outside the planetary taxation zone, causing cascading power-system explosions. The full responsibility and cargo chain are unknown.
+[[Edmund Price]] supplies coordinates to a distant wreck cluster near [[Atlas]] in [[Pilgham]]. The GM describes seven [[Transstar]] ships destroyed when an antimatter missile detonated during cargo transfers outside the planetary taxation zone, causing cascading power-system explosions. The full responsibility and cargo chain are unknown.
 
 The wrecks have lost air and power, with broken drives, missing hull sections, frozen bodies, and dangerous tumbling motion. Radiation is detectable but not close enough to prevent visiting Price's named targets. The wrecks' motion remains dangerous even where radiation is not.
 

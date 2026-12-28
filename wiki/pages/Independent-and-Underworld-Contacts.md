@@ -19,7 +19,7 @@ Independent traders, brokers, service providers, personal contacts, and underwor
 ## Roster
 
 - [[Colette Moreau]] - President, Liberty Merchants Association at Quartier Sainte-Liberté.
-- [[Edmund Price]] - Pilgrim-area salvage and refit operator who hires the crew and repairs their stealth ship.
+- [[Edmund Price]] - Pilgham-area salvage and refit operator who hires the crew and repairs their stealth ship.
 - [[Jacques Martin]] - Business Executive at Arcosphere Rousseau.
 - [[Keith Morris]] - Corporate executive contact of Judith Dumont who advised that direct off-world escape from Jardin is blocked by identity controls.
 - [[Lucien Roche]] - Information Broker at Quartier Sainte-Liberté.

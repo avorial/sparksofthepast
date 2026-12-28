@@ -19,7 +19,7 @@ lastEditedBy: patricthomas via GM review
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-- Performs the successful astrogation and jump activation for the first passage to [[Pilgrim]].
+- Performs the successful astrogation and jump activation for the first passage to [[Pilgham]].
 - Begins studying power during the week in jump; no completed new skill level is awarded.
 - Is knocked down during the collision crisis; Cass helps him into a vacc suit.
 - Restores the magnetic floor locks with a power roll, allowing the crew to work safely despite the uncontrolled spin.

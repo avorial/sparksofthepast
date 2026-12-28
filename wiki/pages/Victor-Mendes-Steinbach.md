@@ -19,7 +19,7 @@ lastEditedBy: patricthomas via GM review
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-- Registers as astronavigator and performs the Pilgrim arrival sensor sweep; Dan's astrogation roll is the one actually used on departure.
+- Registers as astronavigator and performs the Pilgham arrival sensor sweep; Dan's astrogation roll is the one actually used on departure.
 - Suffers severe acceleration sickness, vomiting and passing out; Zoy's medical help brings him around.
 - Contributes leadership support during the salvage crisis and suits up successfully before decompression.
 - Remains aboard [[Moriarty's Maelstrom]] with Emma during the Umbrella Bird boarding.

@@ -20,7 +20,7 @@ cover: wiki/media/Transstar-Logo.png
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-The crew visits a seven-ship [[Transstar Ship Graveyard]] near [[Atlas]] in [[Pilgrim]] and rescues corporate auditor [[Emile Voltron]] from [[Umbrella Bird]]. He alleges [[Transstar Ghost-Ship Fuel Fraud]]: destroyed or scrapped ships still received fuel allocations billed to the state. The current scheme and his suspicion of deliberate abandonment are unverified. A Cr50,000 return notice is found but not collected; Emile travels with the party voluntarily. The crew does not rejoin Transstar.
+The crew visits a seven-ship [[Transstar Ship Graveyard]] near [[Atlas]] in [[Pilgham]] and rescues corporate auditor [[Emile Voltron]] from [[Umbrella Bird]]. He alleges [[Transstar Ghost-Ship Fuel Fraud]]: destroyed or scrapped ships still received fuel allocations billed to the state. The current scheme and his suspicion of deliberate abandonment are unverified. A Cr50,000 return notice is found but not collected; Emile travels with the party voluntarily. The crew does not rejoin Transstar.
 
 ## Session 10 - Cleared for Shadow Work
 

@@ -40,7 +40,7 @@ Two collisions in the [[Transstar Ship Graveyard]] cause 39 damage, leaving Hull
 [[Edmund Price]] exchanges repairs for the recovered contract salvage in place of a Cr500,000 cash payment. Final condition: **Hull 80, improved stealth restored**, bunk beds installed at the former bed locations, and a coffee maker added. The ship is still unarmed. Repair work takes time; no exact total schedule is established. No permanent battle damage or unpaid repair balance is stated at the close.
 
 ### Cargo, Funds, and Passenger
-The outstanding [[Jardin-Onward Mail Contract]] occupies five tons and promises Cr250,000 on delivery; no payment is made this session. Separate antiques and jump-drive components sell for Cr600,000. [[Emile Voltron]] joins voluntarily while recovering; his Cr50,000 return notice is not collected. The crew remains in [[Pilgrim]], not Krypton, at the end.
+The outstanding [[Jardin-Onward Mail Contract]] occupies five tons and promises Cr250,000 on delivery; no payment is made this session. Separate antiques and jump-drive components sell for Cr600,000. [[Emile Voltron]] joins voluntarily while recovering; his Cr50,000 return notice is not collected. The crew remains in [[Pilgham]], not Krypton, at the end.
 
 ## Acquisition
 

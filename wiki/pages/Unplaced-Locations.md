@@ -15,4 +15,4 @@ lastEditedBy: Codex
 
 ## Leads
 
-- [[Phantom Healing Centre]] - off-chart facility mentioned by a signal found during the Umbrella Bird salvage. Its planet and system are unknown; finding the signal in [[Pilgrim]] does not establish that the facility is there.
+- [[Phantom Healing Centre]] - off-chart facility mentioned by a signal found during the Umbrella Bird salvage. Its planet and system are unknown; finding the signal in [[Pilgham]] does not establish that the facility is there.

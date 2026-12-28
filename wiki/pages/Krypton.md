@@ -17,7 +17,7 @@ lastEditedBy: Codex
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-The crew starts the onward journey aboard its Jump-2 [[Moriarty's Maelstrom]]. It chooses [[Pilgrim]] as the first stop and discusses [[Alizarin]] on the way. The session's route discussion describes Krypton as four parsecs away from Jardin, requiring intermediate travel with this ship; earlier rough jump estimates are not a completed itinerary. The crew remains in Pilgrim at the end, with the crystal investigation still ahead.
+The crew starts the onward journey aboard its Jump-2 [[Moriarty's Maelstrom]]. It chooses [[Pilgham]] as the first stop and discusses [[Alizarin]] on the way. The session's route discussion describes Krypton as four parsecs away from Jardin, requiring intermediate travel with this ship; earlier rough jump estimates are not a completed itinerary. The crew remains in Pilgham at the end, with the crystal investigation still ahead.
 
 ## Session 10 - Cleared for Shadow Work
 

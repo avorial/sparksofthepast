@@ -13,7 +13,7 @@ lastEditedBy: Codex
 
 # Alizarin
 
-In [[Session 11 - Salvage in the Maelstrom]], the group discusses Alizarin as an onward destination after [[Pilgrim]] and before [[Krypton]]. The GM describes a binary pair of red dwarfs and a high-population, high-technology area; its Class A port is expected to support refits and onward travel options.
+In [[Session 11 - Salvage in the Maelstrom]], the group discusses Alizarin as an onward destination after [[Pilgham]] and before [[Krypton]]. The GM describes a binary pair of red dwarfs and a high-population, high-technology area; its Class A port is expected to support refits and onward travel options.
 
 The [[Jardin-Onward Mail Contract]] is initially assigned here, although later dialogue gives an inconsistent Luzon destination. Confirm the booking rather than assuming delivery.
 

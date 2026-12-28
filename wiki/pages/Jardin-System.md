@@ -28,4 +28,4 @@ The system containing [[Jardin]], the campaign's starting world, and the nearby 
 - [[North Meridian]] - volcanic world containing [[North Meridian Intelligence Vault]].
 - [[Free Arden]] - gas giant whose moon [[Domirina]] contains [[Free Arden Research Facility]].
 
-These are the locations with existing individual wiki entries, not a complete planetary census. [[Pilgrim]], [[Alizarin]], [[Krypton]], [[Luzon]], [[Miasma]], and [[Twylo]] are separate travel destinations, not moons or planets assigned to this system.
+These are the locations with existing individual wiki entries, not a complete planetary census. [[Pilgham]], [[Alizarin]], [[Krypton]], [[Luzon]], [[Miasma]], and [[Twylo]] are separate travel destinations, not moons or planets assigned to this system.

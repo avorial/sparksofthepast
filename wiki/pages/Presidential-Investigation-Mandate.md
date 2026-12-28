@@ -17,7 +17,7 @@ lastEditedBy: Codex
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-Thirty days after the audience, the crew boards the [[Moriarty's Maelstrom]], begins independent operations, and reaches [[Pilgrim]]. Paid mail/salvage work funds its travel. [[Emile Voltron]] brings a corporate fuel-fraud lead, but no connection to [[GL15]] or psychic operations is proved. [[Krypton]] and possible Imperial travel remain future objectives; the session closes before either.
+Thirty days after the audience, the crew boards the [[Moriarty's Maelstrom]], begins independent operations, and reaches [[Pilgham]]. Paid mail/salvage work funds its travel. [[Emile Voltron]] brings a corporate fuel-fraud lead, but no connection to [[GL15]] or psychic operations is proved. [[Krypton]] and possible Imperial travel remain future objectives; the session closes before either.
 
 ## Agreement
 
