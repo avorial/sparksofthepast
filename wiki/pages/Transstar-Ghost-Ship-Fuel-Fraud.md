@@ -25,3 +25,9 @@ His information predates 22 years in stasis. He suggests the practice may still 
 - Determine whether any current SolSec activity or the wider [[Presidential Investigation Mandate]] intersects with this case. No link to [[GL15]] or psychic clones is yet proved.
 
 The crew offers Emile voluntary passage rather than collecting the Cr50,000 return notice.
+
+:::gm
+## Proposed Game 12 investigation
+
+See [[Game 12 Prep - Ships That Never Died]] and [[Transstar Historical Audit]] for optional leads. The underlying accident was genuine under the proposed referee outline; historical corruption may have been exploited to supply an undocumented fleet. Who operates it and any connection to GL15 remain unresolved. No proposed clue is evidence of a discovery until the crew obtains it.
+:::

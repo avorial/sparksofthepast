@@ -1,0 +1,54 @@
+{
+  "name": "Alizarin",
+  "image": "Alizarin_System_Map.png",
+  "pins": [
+    {
+      "x": 0.2234375,
+      "y": 0.40925925925925927,
+      "pageSlug": "Vermilion",
+      "label": "Vermilion"
+    },
+    {
+      "x": 0.2989583333333333,
+      "y": 0.6398148148148148,
+      "pageSlug": "Saffron",
+      "label": "Saffron"
+    },
+    {
+      "x": 0.31927083333333334,
+      "y": 0.6398148148148148,
+      "pageSlug": "Vesper",
+      "label": "Vesper"
+    },
+    {
+      "x": 0.6786458333333333,
+      "y": 0.4601851851851852,
+      "pageSlug": "Cinnabar",
+      "label": "Cinnabar"
+    },
+    {
+      "x": 0.7614583333333333,
+      "y": 0.5861111111111111,
+      "pageSlug": "Carmine",
+      "label": "Carmine"
+    },
+    {
+      "x": 0.7640625,
+      "y": 0.6157407407407407,
+      "pageSlug": "Ember",
+      "label": "Ember"
+    },
+    {
+      "x": 0.784375,
+      "y": 0.3962962962962963,
+      "pageSlug": "Scarlet",
+      "label": "Scarlet"
+    },
+    {
+      "x": 0.5651041666666666,
+      "y": 0.6064814814814815,
+      "pageSlug": "Alizarin",
+      "label": "Alizarin"
+    }
+  ]
+}

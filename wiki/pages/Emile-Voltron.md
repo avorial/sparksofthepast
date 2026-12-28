@@ -17,7 +17,7 @@ lastEditedBy: Codex
 ## Rescue
 In [[Session 11 - Salvage in the Maelstrom]], [[Dan Araujo (Josh)]] finds a still-powered low berth aboard [[Umbrella Bird]] in the [[Transstar Ship Graveyard]]. Its power has fluctuated, and its occupant has serious decompression-related injuries. [[0-31 Saichi Maru (Annette)]] powers the intact pod during transfer to [[Oduya|Two-Ton Tony]]. The crew does not wake him in vacuum.
 
-[[Zoy (Damon)]] diagnoses a need for proper emergency care. The crew takes him to the local [[Film]] medical facility, where he is placed in a recovery tank. After roughly ten hours he can speak. Transstar employment coverage is invoked; no personal medical bill is assigned to the party.
+[[Zoy (Damon)]] diagnoses a need for proper emergency care. The crew takes him to the local [[Pilgham]] medical facility, where he is placed in a recovery tank. After roughly ten hours he can speak. Transstar employment coverage is invoked; no personal medical bill is assigned to the party.
 
 ## Identity and Skills
 - Transstar auditor of executive-class standing; he has spent **22 years in stasis**.
@@ -32,3 +32,9 @@ He says he discovered [[Transstar Ghost-Ship Fuel Fraud]]: destroyed/scrapped ve
 His wife received life insurance, remarried, and later died. His daughter is now 51 and lives on [[Twylo]]; her name is not supplied. He accepts voluntary passage with the crew while he recovers and considers his options. Their course toward [[Alizarin]]/[[Krypton]] may let him arrange travel to her. No reunion or permanent employment contract has yet occurred.
 
 His name's spelling is provisional from the transcript. Do not merge him with existing NPCs on name similarity alone.
+
+:::gm
+## Game 12 preparation
+
+See [[Game 12 Prep - Ships That Never Died]]. Proposed former colleagues include [[Alistair Wycliffe]] and [[Anjali Deshmukh]]. The proposed name of his daughter is [[Isabelle Voltron]], subject to GM confirmation before use. No further investigation or reunion is recorded here.
+:::

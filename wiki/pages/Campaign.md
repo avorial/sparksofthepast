@@ -33,8 +33,9 @@ lastEditedBy: Codex
 ## Location Directory
 
 - [[Jardin System]] - Jardin, Providence, North Meridian, Free Arden, and their local sites.
-- [[Pilgham]] - Film, Atlas, and the Transstar wreck field.
-- Other destinations: [[Alizarin]], [[Krypton]], [[Luzon]], [[Miasma]], and [[Twylo]].
+- [[Pilgham]] - Class B mainworld, Atlas, and the Transstar wreck field.
+- [[Alizarin]] - binary system map, mainworld, secondary planets and commercial locations.
+- Other destinations: [[Krypton]], [[Luzon]], [[Miasma]], and [[Twylo]].
 - [[Unplaced Locations]] - leads without an established planet or system.
 
 ## NPC Directory
@@ -49,11 +50,16 @@ lastEditedBy: Codex
 - [[Independent and Underworld Contacts]]
 - [[Civilians and Media]]
 
+## Game 12 Preparation
+
+- [[Game 12 Prep - Ships That Never Died]] (GM-only; not a played session)
+- [[Alizarin]] system map and locations
+
 ## Session 11 - Salvage in the Maelstrom
 
 [[Session 11 - Salvage in the Maelstrom]]
 
-Chapter 2 begins thirty days after the presidential audience. In [[Session 11 - Salvage in the Maelstrom]], the crew boards [[Moriarty's Maelstrom]], accepts an outstanding [[Jardin-Onward Mail Contract]], and jumps to [[Pilgham]]. A salvage job for [[Edmund Price]] nearly destroys the new ship, but emergency teamwork and a yard repair restore Hull 80 and improved stealth. Separate salvage sells for Cr600,000. [[Emile Voltron]] is rescued from [[Umbrella Bird]] after 22 years in stasis and brings a [[Transstar Ghost-Ship Fuel Fraud|fuel-fraud allegation]]. He accompanies the party voluntarily; Krypton and the onward mail delivery remain ahead.
+Chapter 2 begins thirty days after the presidential audience. In [[Session 11 - Salvage in the Maelstrom]], the crew boards [[Moriarty's Maelstrom]], accepts an outstanding [[Jardin-Onward Mail Contract]], and jumps to [[Pilgham]]. A salvage job for [[Edmund Price]] nearly destroys the new ship, but emergency teamwork and a yard repair restore Hull 80 and improved stealth. Separate salvage sells for Cr600,000. [[Emile Voltron]] is rescued from [[Umbrella Bird]] after 22 years in stasis and brings a [[Transstar Ghost-Ship Fuel Fraud|fuel-fraud allegation]]. He accompanies the party voluntarily; Delivery to Alizarin and the later Krypton investigation remain ahead.
 
 ## Session 10 - Cleared for Shadow Work
 
