@@ -18,6 +18,10 @@ After his rescue in [[Session 11 - Salvage in the Maelstrom]], [[Emile Voltron]]
 
 His information predates 22 years in stasis. He suggests the practice may still be operating if nobody exposed it, but that is a possibility, not a present-day verified finding.
 
+## Game 12 evidence
+
+In [[Session 12 - Ships That Never Died]], Emile's updated records show allocations continuing after reported vessel destruction. The TSS Argonaut, described as a Far Trader reportedly scrapped at Edmund Price's yard, received physical government fuel at a Krypton military base nineteen days earlier and broadcast its identity. Emma's research finds an active Transstar registry entry for a Solomani Gig instead. Different authorization personnel appear in the records. The fueling footage is still required; registration reuse, fuel-privilege trafficking and executive corruption are competing explanations. The actual operator and any GL15 connection remain unknown.
+
 ## Unresolved
 - Obtain the records or surviving copies and identify the billed vessels, dates, and approving officials.
 - Check whether physical fuel was diverted, accounts were fabricated, or another mechanism was used; the testimony alone does not establish the exact method.

@@ -3,7 +3,7 @@ category: location
 type: location
 parent: Alizarin
 name: "Transstar Regional Headquarters"
-summary: "Transstar's regional corporate offices on Alizarin."
+summary: "Former Transstar regional corporate offices on Alizarin, closed by Game 12."
 tags: ["location","alizarin","chapter-2","site"]
 visibility: players
 approvalStatus: approved
@@ -16,12 +16,12 @@ lastEditedBy: GM preparation via Codex
 
 ## Overview
 
-A large corporate complex administering freight, fuel contracts, legal affairs and employee services across neighboring systems.
+A former corporate complex that administered freight, fuel contracts, legal affairs and employee services. In [[Session 12 - Ships That Never Died]], the GM confirms it is shut down, not merely closed for the day. Transstar has occasional shipping visits but no active operational base in Alizarin. The Travellers consider entering the abandoned offices but decide against it.
 
 **System:** [[Alizarin]]
 
 :::gm
 ## Referee notes
 
-[[Ingrid Söderberg]] may contact the crew. [[Alistair Wycliffe]] is retired and no longer works here. The company is not uniformly complicit; employees have different interests.
+Earlier optional contacts remain preparation only; [[Ingrid Söderberg]] was not encountered here. [[Alistair Wycliffe]] is retired and no longer works here. The company is not uniformly complicit; employees have different interests.
 :::

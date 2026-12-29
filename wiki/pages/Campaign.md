@@ -51,10 +51,16 @@ lastEditedBy: Codex
 - [[Regional Contacts]] - Prepared recurring regional NPCs and portraits.
 - [[Civilians and Media]]
 
-## Game 12 Preparation
+## Game 12 Preparation (historical)
 
 - [[Game 12 Prep - Ships That Never Died]] (GM-only; not a played session)
 - [[Alizarin]] system map and locations
+
+## Session 12 - Ships That Never Died
+
+[[Session 12 - Ships That Never Died]]
+
+The crew returns to the graveyard for a jump-space repair drone, spare stealth panels and pirate bounty transponders. Emma traces the Argonaut's fuel privileges to Krypton; Victor identifies the Ventura Fortuna. Mail is delivered at Alizarin, and the Travellers carry freight and musician Sasha Varga to Krypton. A stealth arrival reveals a Solomani naval force jumping toward Imperial Kadishi. The crew is now at Krypton's highport, ready to investigate GL15.
 
 ## Session 11 - Salvage in the Maelstrom
 

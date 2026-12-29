@@ -15,6 +15,12 @@ lastEditedBy: Codex
 
 ![Krypton system survey](/wiki/media/Krypton_System_Map.jpg)
 
+## Session 12 - Ships That Never Died
+
+[[Session 12 - Ships That Never Died]]
+
+Moriarty's Maelstrom arrives from Alizarin by Jump-1. While undetected, the crew observes three Solomani military vessels and calculates their probable destination as Kadishi in Imperial space. The military's objective and authority remain unknown. The group reaches Krypton's highport, where the next session will begin. Emma has identified a recent Argonaut fuel delivery at a military base here; footage remains to be obtained. Victor has identified [[Ventura Fortuna]] as the mystery passenger liner. The Travellers have not yet visited the GL15 excavation or recovered a sample.
+
 ## Session 11 - Salvage in the Maelstrom
 
 [[Session 11 - Salvage in the Maelstrom]]
@@ -86,5 +92,5 @@ The GM-supplied map shows one star, an inner roasting planetoid belt, four gas g
 :::gm
 ## Upcoming investigation
 
-The players chose to go directly to Krypton rather than Alizarin. Their outstanding mail deadline still applies. The previously unnamed excavation moon is assigned to [[Nansen]] (Herschel E III) for upcoming play; the original deposit's origin is still a question. The presidential mandate, GL15 shortage, the anonymous pleasure cruiser and Emile's Transstar allegations are separate threads until evidence connects them. Provide ordinary local commerce and a chance to follow the industrial records rather than force a single investigation path.
+The session confirms the crew delivered the mail at Alizarin before arriving on Krypton; the mail contract is complete. The previously unnamed excavation moon is assigned to [[Nansen]] (Herschel E III) for upcoming play; the original deposit's origin is still a question. The presidential mandate, GL15 shortage, the anonymous pleasure cruiser and Emile's Transstar allegations are separate threads until evidence connects them. Provide ordinary local commerce and a chance to follow the industrial records rather than force a single investigation path.
 :::

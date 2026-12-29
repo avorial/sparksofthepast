@@ -68,3 +68,7 @@ notes: Admin 2 is his own figure. He knows life support and M-drives, at levels 
 
 <!-- npc-stats c1c028cc53 -->
 :::
+
+## Session 12 - Ships That Never Died
+
+In [[Session 12 - Ships That Never Died]], Emile shares remembered ship names and current fuel-allocation data he accessed after recovery. The Argonaut's registry and recent physical fueling on Krypton become a new lead. Transstar receives his medical bill and initiates an audit; the crew fears bounty hunters, but none is encountered. He accepts discreet travel and offers possible facial surgery if needed. The crew keeps him off the manifest; no specific new name or surgery is established.

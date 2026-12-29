@@ -61,7 +61,7 @@ The system diagram is schematic: positions, distances, binary separation and pla
 ## Points of interest
 
 - [[Alizarin Downport]]: interstellar freight, passengers, fuel and ship services.
-- [[Transstar Regional Headquarters]]: regional commercial and logistics administration.
+- [[Transstar Regional Headquarters]]: former regional offices; closed by Game 12.
 - [[Meridian Financial District]]: banks, insurance companies and legal offices.
 - [[Port Phoenix]]: independent orbital commerce.
 - [[Takahashi Ship Brokerage]]: surplus spacecraft, brokers and refits.
@@ -69,6 +69,9 @@ The system diagram is schematic: positions, distances, binary separation and pla
 - [[The Imperial Exchange]]: business hotel and private diplomatic club.
 
 ## Campaign history
+
+In [[Session 12 - Ships That Never Died]], the crew reaches Alizarin, delivers the five-ton mail consignment and receives Cr250,000. The GM describes a cold, tidally locked mainworld, artificial daytime lighting and inexpensive hydrogen harvested from melting glaciers. Transstar's former operational headquarters is closed; occasional Transstar ships still visit. The crew finds a pop-up turret offer, meets [[Sasha Varga]], takes cargo and departs for Krypton.
+
 
 In [[Session 11 - Salvage in the Maelstrom]], the crew selected Alizarin as its next destination from [[Pilgham]], en route toward [[Krypton]]. The five-ton [[Jardin-Onward Mail Contract]] is due here within one month of loading and pays Cr250,000 on delivery. No arrival or payment occurred in Game 11. [[Emile Voltron]] is traveling voluntarily aboard the ship while recovering.
 
