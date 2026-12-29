@@ -1,0 +1,66 @@
+{
+  "name": "Krypton",
+  "image": "Krypton_System_Map.jpg",
+  "pins": [
+    {
+      "x": 0.265625,
+      "y": 0.5603298611111112,
+      "pageSlug": "Vulcan",
+      "label": "Vulcan"
+    },
+    {
+      "x": 0.31884765625,
+      "y": 0.3637152777777778,
+      "pageSlug": "Tantalus",
+      "label": "Tantalus"
+    },
+    {
+      "x": 0.537109375,
+      "y": 0.5716145833333334,
+      "pageSlug": "Krypton",
+      "label": "Krypton"
+    },
+    {
+      "x": 0.181396484375,
+      "y": 0.7265625,
+      "pageSlug": "Herschel",
+      "label": "Herschel"
+    },
+    {
+      "x": 0.60400390625,
+      "y": 0.3142361111111111,
+      "pageSlug": "Nereus",
+      "label": "Nereus"
+    },
+    {
+      "x": 0.3115234375,
+      "y": 0.4861111111111111,
+      "pageSlug": "Scoria",
+      "label": "Scoria"
+    },
+    {
+      "x": 0.357666015625,
+      "y": 0.4600694444444444,
+      "pageSlug": "Vesta",
+      "label": "Vesta"
+    },
+    {
+      "x": 0.402099609375,
+      "y": 0.4982638888888889,
+      "pageSlug": "Sinter",
+      "label": "Sinter"
+    },
+    {
+      "x": 0.38720703125,
+      "y": 0.5672743055555556,
+      "pageSlug": "Crucible",
+      "label": "Crucible"
+    },
+    {
+      "x": 0.320068359375,
+      "y": 0.5668402777777778,
+      "pageSlug": "Redoubt",
+      "label": "Redoubt"
+    }
+  ]
+}

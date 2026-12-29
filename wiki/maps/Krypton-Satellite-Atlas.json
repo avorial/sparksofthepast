@@ -1,0 +1,84 @@
+{
+  "name": "Krypton Satellite Atlas",
+  "image": "Krypton_Satellite_Atlas.jpg",
+  "pins": [
+    {
+      "x": 0.176025390625,
+      "y": 0.3229166666666667,
+      "pageSlug": "Pyr",
+      "label": "Pyr"
+    },
+    {
+      "x": 0.14013671875,
+      "y": 0.4596354166666667,
+      "pageSlug": "Anvil",
+      "label": "Anvil"
+    },
+    {
+      "x": 0.661865234375,
+      "y": 0.3229166666666667,
+      "pageSlug": "Surtur",
+      "label": "Surtur"
+    },
+    {
+      "x": 0.176025390625,
+      "y": 0.7274305555555556,
+      "pageSlug": "Bering",
+      "label": "Bering"
+    },
+    {
+      "x": 0.1474609375,
+      "y": 0.7973090277777778,
+      "pageSlug": "Amundsen",
+      "label": "Amundsen"
+    },
+    {
+      "x": 0.120849609375,
+      "y": 0.6996527777777778,
+      "pageSlug": "Nansen",
+      "label": "Nansen"
+    },
+    {
+      "x": 0.21728515625,
+      "y": 0.7638888888888888,
+      "pageSlug": "Svalbard",
+      "label": "Svalbard"
+    },
+    {
+      "x": 0.086669921875,
+      "y": 0.7964409722222222,
+      "pageSlug": "Tundra",
+      "label": "Tundra"
+    },
+    {
+      "x": 0.17578125,
+      "y": 0.6510416666666666,
+      "pageSlug": "Hailstone",
+      "label": "Hailstone"
+    },
+    {
+      "x": 0.2001953125,
+      "y": 0.8515625,
+      "pageSlug": "Frostline",
+      "label": "Frostline"
+    },
+    {
+      "x": 0.661865234375,
+      "y": 0.7274305555555556,
+      "pageSlug": "Rime",
+      "label": "Rime"
+    },
+    {
+      "x": 0.63037109375,
+      "y": 0.82421875,
+      "pageSlug": "Skadi",
+      "label": "Skadi"
+    },
+    {
+      "x": 0.578857421875,
+      "y": 0.65625,
+      "pageSlug": "Wintermere",
+      "label": "Wintermere"
+    }
+  ]
+}

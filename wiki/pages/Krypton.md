@@ -13,6 +13,8 @@ lastEditedBy: Codex
 
 # Krypton
 
+![Krypton system survey](/wiki/media/Krypton_System_Map.jpg)
+
 ## Session 11 - Salvage in the Maelstrom
 
 [[Session 11 - Salvage in the Maelstrom]]
@@ -39,4 +41,50 @@ Beaumont says less than seven percent of the original stabilizing-material suppl
 
 In [[Session 7 - Echoes Beneath the Sea]], [[Francis Adams]] describes Krypton as a planet roughly four jumps north. An old Solomani site on one of its moons yielded the expendable resource used for perfect cloning. Records link shipments to Jardin and the [[Clone Rebirth Program]]. Storehouses are shrinking, encouraging experiments using less material and producing impaired clones.
 
-The moon, site, material, suppliers, and exact route remain unnamed. The red-sun exchange is presented amid table humor, so it is not treated here as a verified astronomical specification. This is a lead from Francis, not a place the party has visited.
+The moon, site, material, suppliers, and exact route remained unnamed in this session. The red-sun exchange is presented amid table humor, so it is not treated here as a verified astronomical specification. This is a lead from Francis, not a place the party has visited.
+
+## System survey
+
+The GM-supplied map shows one star, an inner roasting planetoid belt, four gas giants, one temperate size-9 mainworld and thirteen moons. Exact orbital distances and body dimensions are not to scale. The earlier readout F8 V is retained as a provisional classification; the screenshot does not establish a new spectral type. Names, local industries and settlement descriptions below are campaign preparation, not events played at the table.
+
+| Designation | World | Survey | Notes |
+| --- | --- | --- | --- |
+| Belt 1 | [[Cinder Belt]] | 5 roasting size-0 objects | Inner planetoids |
+| B | [[Vulcan]] | Gas giant | Inner fuel and industrial services |
+| C | [[Tantalus]] | Gas giant | Orbital logistics and refuelling |
+| D | Krypton | Size 9 • temperate | Mainworld • civil administration |
+| E | [[Herschel]] | Gas giant | Outer moon settlements |
+| F | [[Nereus]] | Gas giant | Far outer system |
+
+## Satellites
+
+[[Krypton Satellite Atlas]]
+
+| Designation | Moon | Survey |
+| --- | --- | --- |
+| B I | [[Pyr]] | Size 1; roasting |
+| B II | [[Anvil]] | Size 1; roasting |
+| C I | [[Surtur]] | Size 3; roasting |
+| E I | [[Bering]] | Size 6; frozen |
+| E II | [[Amundsen]] | Size 5; frozen |
+| E III | [[Nansen]] | Size 5; frozen |
+| E IV | [[Svalbard]] | Size 4; frozen |
+| E V | [[Tundra]] | Size 3; frozen |
+| E VI | [[Hailstone]] | Size 1; frozen |
+| E VII | [[Frostline]] | Size 1; frozen |
+| F I | [[Rime]] | Size 2; frozen |
+| F II | [[Skadi]] | Size 2; frozen |
+| F III | [[Wintermere]] | Size 2; frozen |
+
+## Points of interest
+
+- [[Krypton Downport]]
+- [[Krypton Mineral Exchange]]
+- [[Frontier Survey Office]]
+- [[Cinder Belt]]
+
+:::gm
+## Upcoming investigation
+
+The players chose to go directly to Krypton rather than Alizarin. Their outstanding mail deadline still applies. The previously unnamed excavation moon is assigned to [[Nansen]] (Herschel E III) for upcoming play; the original deposit's origin is still a question. The presidential mandate, GL15 shortage, the anonymous pleasure cruiser and Emile's Transstar allegations are separate threads until evidence connects them. Provide ordinary local commerce and a chance to follow the industrial records rather than force a single investigation path.
+:::
