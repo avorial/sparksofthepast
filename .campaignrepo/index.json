@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:24:18.175Z",
+  "generatedAt": "2026-12-29T15:26:59.961Z",
   "pages": [
     {
       "id": "character-0-31-Saichi-Maru-Annette",
@@ -803,7 +803,8 @@
         "npc-Sister-Celeste-Moreau",
         "npc-SolSec-Operative-at-Elyon",
         "npc-Sergey-Sun",
-        "unresolved:table-rules"
+        "unresolved:table-rules",
+        "game-Session-12-Ships-That-Never-Died"
       ],
       "playerLinks": [
         "location-Jardin-System",
@@ -9405,6 +9406,161 @@
       "visibility": "players",
       "approvalStatus": "approved",
       "keyLinks": []
+    },
+    {
+      "id": "game-Session-12-Ships-That-Never-Died",
+      "title": "Session 12 - Ships That Never Died",
+      "path": "wiki/pages/Session-12-Ships-That-Never-Died.md",
+      "type": "game",
+      "tags": [
+        "game",
+        "session-12",
+        "chapter-2",
+        "salvage",
+        "transstar",
+        "krypton"
+      ],
+      "links": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "item-Sunken-Ship-Boat",
+        "location-Atlas",
+        "character-Emma-Colbert-Laura",
+        "character-Victor-Mendes-Steinbach",
+        "lore-Ventura-Fortuna",
+        "character-Zoy-Damon",
+        "unresolved:the-imperial-exchange",
+        "npc-Sasha-Varga",
+        "character-Cass-Pien-Kolb",
+        "character-Varian-Svazz-Allen",
+        "character-Victor-Mendes-Steinbach",
+        "character-Emma-Colbert-Laura",
+        "character-Dan-Araujo-Josh",
+        "character-Zoy-Damon",
+        "character-0-31-Saichi-Maru-Annette"
+      ],
+      "playerLinks": [
+        "game-Session-11-Salvage-in-the-Maelstrom",
+        "item-Sunken-Ship-Boat",
+        "location-Atlas",
+        "character-Emma-Colbert-Laura",
+        "character-Victor-Mendes-Steinbach",
+        "lore-Ventura-Fortuna",
+        "character-Zoy-Damon",
+        "unresolved:the-imperial-exchange",
+        "npc-Sasha-Varga",
+        "character-Cass-Pien-Kolb",
+        "character-Varian-Svazz-Allen",
+        "character-Victor-Mendes-Steinbach",
+        "character-Emma-Colbert-Laura",
+        "character-Dan-Araujo-Josh",
+        "character-Zoy-Damon",
+        "character-0-31-Saichi-Maru-Annette"
+      ],
+      "aliases": [
+        "Game 12",
+        "Chapter 2 Game 2",
+        "Ships That Never Died"
+      ],
+      "summary": "A return to the Transstar graveyard, proof of continuing ghost-ship fuel allocations, the identification of a mysterious cruise liner, and a stealthy arrival at Krypton.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": [
+        "[[Pilgham]]",
+        "[[Transstar Ship Graveyard]]",
+        "[[Emile Voltron]]",
+        "[[Transstar Ghost-Ship Fuel Fraud]]",
+        "[[Ventura Fortuna]]",
+        "[[Alizarin]]",
+        "[[Krypton]]",
+        "[[Sasha Varga]]"
+      ]
+    },
+    {
+      "id": "npc-Sasha-Varga",
+      "title": "Sasha Varga",
+      "path": "wiki/pages/Sasha-Varga.md",
+      "type": "npc",
+      "tags": [
+        "npc",
+        "session-12",
+        "musician"
+      ],
+      "links": [
+        "unresolved:the-imperial-exchange",
+        "location-Alizarin",
+        "game-Session-12-Ships-That-Never-Died",
+        "character-Varian-Svazz-Allen",
+        "location-Krypton"
+      ],
+      "playerLinks": [
+        "unresolved:the-imperial-exchange",
+        "location-Alizarin",
+        "game-Session-12-Ships-That-Never-Died",
+        "character-Varian-Svazz-Allen",
+        "location-Krypton"
+      ],
+      "aliases": [],
+      "summary": "Traveling musician and Varian's guitar teacher and new contact.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
+      "id": "lore-Ventura-Fortuna",
+      "title": "Ventura Fortuna",
+      "path": "wiki/pages/Ventura-Fortuna.md",
+      "type": "lore",
+      "tags": [
+        "ship",
+        "lore",
+        "session-12",
+        "investigation"
+      ],
+      "links": [
+        "game-Session-12-Ships-That-Never-Died",
+        "character-Victor-Mendes-Steinbach",
+        "location-Pilgrim",
+        "lore-GL15"
+      ],
+      "playerLinks": [
+        "game-Session-12-Ships-That-Never-Died",
+        "character-Victor-Mendes-Steinbach",
+        "location-Pilgrim",
+        "lore-GL15"
+      ],
+      "aliases": [],
+      "summary": "Imperial civilian cruise liner identified by Victor during Game 12.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": []
+    },
+    {
+      "id": "location-Transstar-Regional-Headquarters",
+      "title": "Transstar Regional Headquarters",
+      "path": "wiki/pages/Transstar-Regional-Headquarters.md",
+      "type": "location",
+      "tags": [
+        "location",
+        "alizarin",
+        "chapter-2",
+        "site"
+      ],
+      "links": [
+        "game-Session-12-Ships-That-Never-Died",
+        "location-Alizarin",
+        "unresolved:ingrid-s-derberg",
+        "unresolved:alistair-wycliffe"
+      ],
+      "playerLinks": [
+        "game-Session-12-Ships-That-Never-Died",
+        "location-Alizarin"
+      ],
+      "aliases": [],
+      "summary": "Former Transstar regional corporate offices on Alizarin, closed by Game 12.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": [],
+      "parent": "Alizarin"
     }
   ]
 }
